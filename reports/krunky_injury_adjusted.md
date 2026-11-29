@@ -1,6 +1,6 @@
 # Krunky — Injury-Adjusted Team Impact
 
-Updated 2026-11-29T07:43:38.901391+00:00; through Week 12.
+Updated 2026-11-29T20:43:00.474753+00:00; through Week 12.
 ## Temporary waiver coverage
 
 Use rostered players with recorded game participation first. Fill remaining legal slots with a temporary waiver estimate: the mean of the five highest-scoring available players at that position that week (fewer if fewer exist). Availability is reconstructed from the draft and completed league transactions: unowned at the first NFL game's calendar-day start, clear of the league's drop-to-waiver delay, and not acquired by any team during that NFL week. Exclude players already in the hypothetical roster. Multiple replacement slots use distinct candidates from that sample, each valued at the sample mean; a sample player cannot cover two slots. Use actual league scoring, not top-12/24 starter averages. Replacements do not persist to future weeks or count as real transactions. This is a hindsight, optimistic pickup assumption, not guaranteed claim success or a forecast. Nonparticipation can reflect injury, bye or another absence; no injury diagnosis is inferred. No auto-upgrade for a participating starter who scored poorly. Partial weeks get no replacement estimates until complete. All roster scenarios use this same rule. No cap/FAAB constraints or changes to other managers' choices are simulated.
@@ -16,9 +16,9 @@ Wire impact = wire-only minus draft. Trade impact = all-moves minus wire-only, i
 
 | Metric | Actual | Injury-adjusted estimate | Adjustment |
 |---|---:|---:|---:|
-| Trade Impact | +105.48 | +105.48 | +0.00 |
-| Wire Impact | +5.15 | +5.15 | +0.00 |
-| Total Impact | +110.63 | +110.63 | +0.00 |
+| Trade Impact | +94.88 | +94.88 | +0.00 |
+| Wire Impact | +5.25 | +5.25 | +0.00 |
+| Total Impact | +100.13 | +100.13 | +0.00 |
 
 ## Estimated absences
 
@@ -40,21 +40,22 @@ These are not classified as injuries; they may be healthy scratches or other abs
 - Week 2: Jayden Higgins.
 - Week 3: Jayden Higgins.
 - Week 4: Jayden Higgins.
-- Week 5: James Conner.
 - Week 5: Jayden Higgins.
-- Week 6: James Conner.
+- Week 5: James Conner.
 - Week 6: Jayden Higgins.
-- Week 7: James Conner.
+- Week 6: James Conner.
 - Week 7: Jayden Higgins.
+- Week 7: James Conner.
 - Week 8: James Conner.
-- Week 9: James Conner.
 - Week 9: Jayden Higgins.
-- Week 10: James Conner.
-- Week 10: Kendre Miller.
+- Week 9: James Conner.
 - Week 10: Jayden Higgins.
-- Week 11: Kendre Miller.
+- Week 10: Kendre Miller.
+- Week 10: James Conner.
 - Week 11: Jayden Higgins.
 - Week 11: James Conner.
+- Week 11: Kendre Miller.
+- Week 12: Jayden Higgins.
 - Week 12: Kendre Miller.
 
 ## Weekly impact
@@ -72,7 +73,7 @@ These are not classified as injuries; they may be healthy scratches or other abs
 | 9 | +16.62 | +16.62 | +23.80 | +23.80 |
 | 10 | -21.70 | -21.70 | +0.47 | +0.47 |
 | 11 | -9.12 | -9.12 | -14.50 | -14.50 |
-| 12 | +30.20 | +30.20 | +30.20 | +30.20 |
+| 12 | +19.60 | +19.60 | +19.70 | +19.70 |
 
 ## Week 1 adjusted optimal lineups
 
@@ -244,12 +245,12 @@ These are not classified as injuries; they may be healthy scratches or other abs
 | Slot | Wire-only player | Points | All-moves player | Points |
 |---|---|---:|---|---:|
 | QB | Caleb Williams | 25.30 | Caleb Williams | 25.30 |
-| RB | Ollie Gordon II | 0.00 | James Conner | 0.00 |
-| RB | James Conner | 0.00 | D'Andre Swift | 25.70 |
-| WR | Adonai Mitchell | 0.00 | Adonai Mitchell | 0.00 |
-| WR | Malik Nabers | 0.00 | Malik Nabers | 0.00 |
+| RB | Jonathan Taylor | 31.40 | D'Andre Swift | 25.70 |
+| RB | Chase Brown | 2.90 | Jonathan Taylor | 31.40 |
+| WR | Adonai Mitchell | 14.00 | Adonai Mitchell | 14.00 |
+| WR | Malik Nabers | 8.00 | Malik Nabers | 8.00 |
 | TE | Travis Kelce | 11.10 | Travis Kelce | 11.10 |
-| FLEX | DJ Moore | 2.50 | Jalen Coker | 0.00 |
+| FLEX | Ollie Gordon II | 10.20 | Jalen Coker | 0.00 |
 | FLEX | DK Metcalf | 11.10 | Amon-Ra St. Brown | 18.10 |
 | K | Brandon Aubrey | 9.00 | Brandon Aubrey | 9.00 |
 | DEF | Tampa Bay Buccaneers | 0.00 | Tampa Bay Buccaneers | 0.00 |

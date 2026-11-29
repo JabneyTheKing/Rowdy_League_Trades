@@ -1,6 +1,6 @@
 # Rowdy League Trades
 
-Updated 2026-11-29T07:43:38.901391+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 12.
+Updated 2026-11-29T20:43:00.474753+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 12.
 
 Player production includes bench points and continues after subsequent trades or drops. Each trade is a separate counterfactual: received minus sent over the same weeks. Repeated players can appear in multiple trades. This is a production leaderboard, not a complete dynasty-value ranking. Picks and FAAB remain listed but unvalued.
 
@@ -12,7 +12,7 @@ First scoring week: **1**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| krunky / Grand Theft Aubrey | Brian Thomas Jr. (41.40), Kenneth Walker III (183.40) | Emeka Egbuka (65.30), Rhamondre Stevenson (101.70) | 224.80 | 167.00 | +57.80 | scored |
+| krunky / Grand Theft Aubrey | Brian Thomas Jr. (42.60), Kenneth Walker III (183.40) | Emeka Egbuka (65.30), Rhamondre Stevenson (101.70) | 226.00 | 167.00 | +59.00 | scored |
 
 ### Trade 1408228309090742272
 
@@ -20,7 +20,7 @@ First scoring week: **3**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| krunky / Grand Theft Aubrey | Marvin Harrison Jr. (28.20) | Brian Thomas Jr. (30.40) | 28.20 | 30.40 | -2.20 | scored |
+| krunky / Grand Theft Aubrey | Marvin Harrison Jr. (30.80) | Brian Thomas Jr. (31.60) | 30.80 | 31.60 | -0.80 | scored |
 
 ### Trade 1410837390251110400
 
@@ -28,7 +28,7 @@ First scoring week: **4**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| krunky / Grand Theft Aubrey | Colston Loveland (86.30), Amon-Ra St. Brown (116.90) | Denzel Boston (50.80), Chase Brown (78.40) | 203.20 | 129.20 | +74.00 | scored |
+| krunky / Grand Theft Aubrey | Colston Loveland (86.30), Amon-Ra St. Brown (116.90) | Denzel Boston (50.80), Chase Brown (81.30) | 203.20 | 132.10 | +71.10 | scored |
 
 ### Trade 1413043102498734080
 
@@ -48,7 +48,7 @@ First scoring week: **6**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| krunky / Grand Theft Aubrey | Stefon Diggs (55.10), D'Andre Swift (104.60) | Ollie Gordon II (51.80), DJ Moore (58.70), Kendre Miller (12.30) | 159.70 | 122.80 | +36.90 | scored |
+| krunky / Grand Theft Aubrey | Stefon Diggs (55.10), D'Andre Swift (104.60) | Ollie Gordon II (62.00), DJ Moore (58.70), Kendre Miller (12.30) | 159.70 | 133.00 | +26.70 | scored |
 
 krunky picks received: 2028 round 16 (original roster 11). Value not included in points.
 
@@ -60,7 +60,7 @@ First scoring week: **7**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| krunky / Grand Theft Aubrey | Kenyon Sadiq (21.00) | Rachaad White (24.60) | 21.00 | 24.60 | -3.60 | scored |
+| krunky / Grand Theft Aubrey | Kenyon Sadiq (23.90) | Rachaad White (24.60) | 23.90 | 24.60 | -0.70 | scored |
 
 krunky picks received: 2027 round 16 (original roster 5). Value not included in points.
 
@@ -106,7 +106,7 @@ First scoring week: **12**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| krunky / Grand Theft Aubrey | — | Kenyon Sadiq (0.00) | 0.00 | 0.00 | +0.00 | scored |
+| krunky / Grand Theft Aubrey | — | Kenyon Sadiq (2.90) | 0.00 | 2.90 | -2.90 | scored |
 
 krunky picks received: 2027 round 9 (original roster 10). Value not included in points.
 
