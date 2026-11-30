@@ -1,6 +1,6 @@
 # Jabney — Injury-Adjusted Team Impact
 
-Updated 2026-11-29T20:43:00.474753+00:00; through Week 12.
+Updated 2026-11-30T08:44:29.164330+00:00; through Week 12.
 ## Temporary waiver coverage
 
 Use rostered players with recorded game participation first. Fill remaining legal slots with a temporary waiver estimate: the mean of the five highest-scoring available players at that position that week (fewer if fewer exist). Availability is reconstructed from the draft and completed league transactions: unowned at the first NFL game's calendar-day start, clear of the league's drop-to-waiver delay, and not acquired by any team during that NFL week. Exclude players already in the hypothetical roster. Multiple replacement slots use distinct candidates from that sample, each valued at the sample mean; a sample player cannot cover two slots. Use actual league scoring, not top-12/24 starter averages. Replacements do not persist to future weeks or count as real transactions. This is a hindsight, optimistic pickup assumption, not guaranteed claim success or a forecast. Nonparticipation can reflect injury, bye or another absence; no injury diagnosis is inferred. No auto-upgrade for a participating starter who scored poorly. Partial weeks get no replacement estimates until complete. All roster scenarios use this same rule. No cap/FAAB constraints or changes to other managers' choices are simulated.
@@ -16,9 +16,9 @@ Wire impact = wire-only minus draft. Trade impact = all-moves minus wire-only, i
 
 | Metric | Actual | Injury-adjusted estimate | Adjustment |
 |---|---:|---:|---:|
-| Trade Impact | +39.46 | +48.51 | +9.05 |
-| Wire Impact | +123.70 | +135.56 | +11.86 |
-| Total Impact | +163.16 | +184.07 | +20.91 |
+| Trade Impact | +26.46 | +35.51 | +9.05 |
+| Wire Impact | +131.10 | +142.96 | +11.86 |
+| Total Impact | +157.56 | +178.47 | +20.91 |
 
 ## Estimated absences
 
@@ -61,20 +61,20 @@ These are not classified as injuries; they may be healthy scratches or other abs
 - Week 1: Zach Charbonnet.
 - Week 2: Josh Jacobs.
 - Week 2: Zach Charbonnet.
-- Week 3: Josh Jacobs.
 - Week 3: Omar Cooper Jr..
+- Week 3: Josh Jacobs.
 - Week 3: Zach Charbonnet.
-- Week 4: Josh Jacobs.
 - Week 4: Omar Cooper Jr..
-- Week 5: Josh Jacobs.
+- Week 4: Josh Jacobs.
 - Week 5: Omar Cooper Jr..
+- Week 5: Josh Jacobs.
 - Week 6: Josh Jacobs.
 - Week 9: Travis Etienne Jr..
 - Week 9: De'Von Achane.
 - Week 10: De'Von Achane.
 - Week 11: De'Von Achane.
-- Week 12: De'Von Achane.
 - Week 12: Davante Adams.
+- Week 12: De'Von Achane.
 
 ## Weekly impact
 
@@ -91,7 +91,7 @@ These are not classified as injuries; they may be healthy scratches or other abs
 | 9 | +29.30 | +25.28 | +36.38 | +36.54 |
 | 10 | +2.44 | +8.07 | +18.84 | +19.75 |
 | 11 | -0.08 | +7.54 | -2.94 | +11.96 |
-| 12 | +16.40 | +16.40 | +38.80 | +38.80 |
+| 12 | +3.40 | +3.40 | +33.20 | +33.20 |
 
 ## Week 1 adjusted optimal lineups
 
@@ -262,16 +262,16 @@ These are not classified as injuries; they may be healthy scratches or other abs
 
 | Slot | Wire-only player | Points | All-moves player | Points |
 |---|---|---:|---|---:|
-| QB | Kirk Cousins | 9.54 | Kirk Cousins | 9.54 |
-| RB | Braelon Allen | 4.40 | Braelon Allen | 4.40 |
-| RB | Quinshon Judkins | 0.00 | Breece Hall | 1.10 |
+| QB | Kirk Cousins | 10.24 | Kirk Cousins | 10.24 |
+| RB | Braelon Allen | 7.90 | Braelon Allen | 7.90 |
+| RB | Quinshon Judkins | 7.60 | Kyren Williams | 14.50 |
 | WR | Luther Burden III | 6.00 | Luther Burden III | 6.00 |
-| WR | Ja'Marr Chase | 2.00 | Germie Bernard | 6.30 |
-| TE | Kenyon Sadiq | 2.90 | Harold Fannin Jr. | 0.00 |
-| FLEX | Jadarian Price | 0.00 | Travis Etienne Jr. | 9.40 |
-| FLEX | Chris Olave | 10.00 | Kyren Williams | 14.50 |
+| WR | Chris Olave | 16.40 | Germie Bernard | 6.30 |
+| TE | Chig Okonkwo | 6.80 | Harold Fannin Jr. | 10.90 |
+| FLEX | Antonio Williams | 5.20 | Travis Etienne Jr. | 9.40 |
+| FLEX | Zach Charbonnet | 8.50 | Chig Okonkwo | 6.80 |
 | K | Spencer Shrader | 14.00 | Spencer Shrader | 14.00 |
-| DEF | Houston Texans | 0.00 | Houston Texans | 0.00 |
+| DEF | Houston Texans | 3.00 | Houston Texans | 3.00 |
 
 ## Source health
 
