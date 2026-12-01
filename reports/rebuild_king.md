@@ -1,22 +1,22 @@
 # Rebuild King
 
-Updated 2026-11-30T08:44:29.164330+00:00. Season 2026; scored through Week 12. Only moves whose first eligible scoring week is Week 2 or later are included.
+Updated 2026-12-01T02:42:32.949798+00:00. Season 2026; scored through Week 12. Only moves whose first eligible scoring week is Week 2 or later are included.
 
 Rebuild King Score = post-Week-1 trade +/- + net waiver improvement + net free-agent improvement. Add/drop transactions subtract the dropped player's production over the added player's ownership window; standalone drops are ignored.
 
 | Rank | Manager | Team | Trade +/- | Waivers | Free agents | Rebuild King Score |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | TheRealNoodleMan | Gibbs of War | +183.02 | 9.04 | 102.98 | +295.04 |
+| 1 | TheRealNoodleMan | Gibbs of War | +187.42 | 7.04 | 102.98 | +297.44 |
 | 2 | JabneyTheKing | Josh Jacobs: Most Wanted | -2.26 | 193.70 | 72.48 | +263.92 |
 | 3 | RollnWithJesus | Breach & Touchdown | +133.68 | -11.20 | 93.20 | +215.68 |
 | 4 | AfootCoronet56 | Suicide Squad (the game) | +11.76 | 55.80 | 133.66 | +201.22 |
-| 5 | DiscipleJack | JEFFERSON'S CREED | +8.00 | 45.92 | 115.82 | +169.74 |
-| 6 | krunky | Grand Theft Aubrey | +58.34 | 53.32 | 53.28 | +164.94 |
-| 7 | lfain20 | Mortal Kombat: DARTside | -86.44 | 114.12 | 133.32 | +161.00 |
+| 5 | lfain20 | Mortal Kombat: DARTside | -77.04 | 114.12 | 135.72 | +172.80 |
+| 6 | DiscipleJack | JEFFERSON'S CREED | +8.00 | 38.92 | 115.82 | +162.74 |
+| 7 | krunky | Grand Theft Aubrey | +48.94 | 56.32 | 53.28 | +158.54 |
 | 8 | therealbulker | MidnightClub Rice Edition | +25.76 | 41.10 | -0.48 | +66.38 |
 | 9 | oneyjb | Bower's Inside Story | +154.64 | -119.42 | 1.30 | +36.52 |
 | 10 | SethLL | Red Dead Zachdemption | -65.92 | -4.34 | 79.02 | +8.76 |
-| 11 | Dawg2003 | The Windhelm Nords  | -284.78 | 108.80 | 181.20 | +5.22 |
+| 11 | Dawg2003 | The Windhelm Nords  | -289.18 | 111.10 | 181.20 | +3.12 |
 | 12 | Potatomain | The Lost Cause Fallacy | -135.80 | 100.10 | 15.20 | -20.50 |
 
 ## Post-Week-1 free-agent transactions
@@ -84,6 +84,7 @@ Rebuild King Score = post-Week-1 trade +/- + net waiver improvement + net free-a
 | krunky | Carolina Panthers | Jacksonville Jaguars | 6–6 | 4.00 | 1.00 | +3.00 | scored |
 | lfain20 | Deshaun Watson | Jacoby Brissett | 12–12 | 17.40 | 14.44 | +2.96 | scored |
 | Potatomain | New York Giants | George Holani | 5–5 | 6.00 | 3.10 | +2.90 | scored |
+| lfain20 | Darren Waller | Chig Okonkwo | 3–12 | 67.80 | 65.10 | +2.70 | scored |
 | JabneyTheKing | Tre' Harris | Joe Mixon | 5–6 | 2.60 | 0.00 | +2.60 | scored |
 | lfain20 | Isaiah Williams | — | 3–3 | 2.60 | 0.00 | +2.60 | scored |
 | lfain20 | Jahan Dotson | — | 9–9 | 2.60 | 0.00 | +2.60 | scored |
@@ -99,7 +100,6 @@ Rebuild King Score = post-Week-1 trade +/- + net waiver improvement + net free-a
 | RollnWithJesus | Cleveland Browns | Indianapolis Colts | 12–12 | 7.00 | 6.00 | +1.00 | scored |
 | Potatomain | Jaylin Noel | — | 7–9 | 0.70 | 0.00 | +0.70 | scored |
 | therealbulker | Buffalo Bills | Adonai Mitchell | 10–12 | 26.00 | 25.40 | +0.60 | scored |
-| lfain20 | Darren Waller | Chig Okonkwo | 3–12 | 65.40 | 65.10 | +0.30 | scored |
 | AfootCoronet56 | Atlanta Falcons | Los Angeles Rams | No completed week | 0.00 | 0.00 | +0.00 | scored |
 | DiscipleJack | New York Jets | Chicago Bears | No completed week | 0.00 | 0.00 | +0.00 | scored |
 | JabneyTheKing | Tyreek Hill | — | No completed week | 0.00 | 0.00 | +0.00 | scored |

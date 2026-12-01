@@ -1,23 +1,23 @@
 # Most Improved
 
-Updated 2026-11-30T08:44:29.164330+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 12.
+Updated 2026-12-01T02:42:32.949798+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 12.
 
 Most Improved Score = trade +/- + net waiver improvement + net free-agent improvement. For an add/drop transaction, acquisition improvement is added-player production minus dropped-player production over the added player's ownership window. Standalone drops are ignored. Bench points count. All components use the same August 23 transaction cutoff.
 
 | Rank | Manager | Team | Trade +/- | Waivers | Free agents | Most Improved Score |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | TheRealNoodleMan | Gibbs of War | +226.78 | 9.04 | 117.58 | +353.40 |
-| 2 | DiscipleJack | JEFFERSON'S CREED | +8.00 | 139.12 | 115.82 | +262.94 |
+| 1 | TheRealNoodleMan | Gibbs of War | +231.18 | 7.04 | 117.58 | +355.80 |
+| 2 | DiscipleJack | JEFFERSON'S CREED | +8.00 | 132.12 | 115.82 | +255.94 |
 | 3 | JabneyTheKing | Josh Jacobs: Most Wanted | -101.40 | 193.70 | 140.18 | +232.48 |
-| 4 | RollnWithJesus | Breach & Touchdown | +133.68 | -11.20 | 93.20 | +215.68 |
-| 5 | lfain20 | Mortal Kombat: DARTside | -86.44 | 114.12 | 184.22 | +211.90 |
+| 4 | lfain20 | Mortal Kombat: DARTside | -77.04 | 114.12 | 186.62 | +223.70 |
+| 5 | RollnWithJesus | Breach & Touchdown | +133.68 | -11.20 | 93.20 | +215.68 |
 | 6 | AfootCoronet56 | Suicide Squad (the game) | -49.60 | 55.80 | 133.66 | +139.86 |
-| 7 | oneyjb | Bower's Inside Story | +169.48 | -119.42 | 78.02 | +128.08 |
-| 8 | krunky | Grand Theft Aubrey | +77.34 | 53.32 | -7.02 | +123.64 |
-| 9 | Potatomain | The Lost Cause Fallacy | -154.80 | 100.10 | 178.04 | +123.34 |
-| 10 | SethLL | Red Dead Zachdemption | +35.98 | -4.34 | 91.02 | +122.66 |
+| 7 | Potatomain | The Lost Cause Fallacy | -140.40 | 100.10 | 178.04 | +137.74 |
+| 8 | oneyjb | Bower's Inside Story | +169.48 | -119.42 | 78.02 | +128.08 |
+| 9 | SethLL | Red Dead Zachdemption | +35.98 | -4.34 | 91.02 | +122.66 |
+| 10 | krunky | Grand Theft Aubrey | +53.54 | 56.32 | -7.02 | +102.84 |
 | 11 | therealbulker | MidnightClub Rice Edition | +25.76 | 41.10 | 24.62 | +91.48 |
-| 12 | Dawg2003 | The Windhelm Nords  | -284.78 | 108.80 | 181.20 | +5.22 |
+| 12 | Dawg2003 | The Windhelm Nords  | -289.18 | 111.10 | 181.20 | +3.12 |
 
 ## Free-agent transactions
 
@@ -98,6 +98,7 @@ Most Improved Score = trade +/- + net waiver improvement + net free-agent improv
 | krunky | Carolina Panthers | Jacksonville Jaguars | 6–6 | 4.00 | 1.00 | +3.00 | scored |
 | lfain20 | Deshaun Watson | Jacoby Brissett | 12–12 | 17.40 | 14.44 | +2.96 | scored |
 | Potatomain | New York Giants | George Holani | 5–5 | 6.00 | 3.10 | +2.90 | scored |
+| lfain20 | Darren Waller | Chig Okonkwo | 3–12 | 67.80 | 65.10 | +2.70 | scored |
 | JabneyTheKing | Tre' Harris | Joe Mixon | 5–6 | 2.60 | 0.00 | +2.60 | scored |
 | lfain20 | Isaiah Williams | — | 3–3 | 2.60 | 0.00 | +2.60 | scored |
 | lfain20 | Jahan Dotson | — | 9–9 | 2.60 | 0.00 | +2.60 | scored |
@@ -114,7 +115,6 @@ Most Improved Score = trade +/- + net waiver improvement + net free-agent improv
 | RollnWithJesus | Cleveland Browns | Indianapolis Colts | 12–12 | 7.00 | 6.00 | +1.00 | scored |
 | Potatomain | Jaylin Noel | — | 7–9 | 0.70 | 0.00 | +0.70 | scored |
 | therealbulker | Buffalo Bills | Adonai Mitchell | 10–12 | 26.00 | 25.40 | +0.60 | scored |
-| lfain20 | Darren Waller | Chig Okonkwo | 3–12 | 65.40 | 65.10 | +0.30 | scored |
 | AfootCoronet56 | Atlanta Falcons | Los Angeles Rams | No completed week | 0.00 | 0.00 | +0.00 | scored |
 | DiscipleJack | New York Jets | Chicago Bears | No completed week | 0.00 | 0.00 | +0.00 | scored |
 | JabneyTheKing | Samaje Perine | — | No completed week | 0.00 | 0.00 | +0.00 | scored |

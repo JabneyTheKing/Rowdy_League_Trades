@@ -1,6 +1,6 @@
 # Gibbs of War — Team Impact
 
-Updated 2026-11-30T08:44:29.164330+00:00. Through Week 12 (PARTIAL).
+Updated 2026-12-01T02:42:32.949798+00:00. Through Week 12 (PARTIAL).
 ## Temporary waiver coverage
 
 Use rostered players with recorded game participation first. Fill remaining legal slots with a temporary waiver estimate: the mean of the five highest-scoring available players at that position that week (fewer if fewer exist). Availability is reconstructed from the draft and completed league transactions: unowned at the first NFL game's calendar-day start, clear of the league's drop-to-waiver delay, and not acquired by any team during that NFL week. Exclude players already in the hypothetical roster. Multiple replacement slots use distinct candidates from that sample, each valued at the sample mean; a sample player cannot cover two slots. Use actual league scoring, not top-12/24 starter averages. Replacements do not persist to future weeks or count as real transactions. This is a hindsight, optimistic pickup assumption, not guaranteed claim success or a forecast. Nonparticipation can reflect injury, bye or another absence; no injury diagnosis is inferred. No auto-upgrade for a participating starter who scored poorly. Partial weeks get no replacement estimates until complete. All roster scenarios use this same rule. No cap/FAAB constraints or changes to other managers' choices are simulated.
@@ -16,14 +16,14 @@ Each week optimizes the legal starting lineup for four roster scenarios, using t
 |---|---:|
 | Original draft | 1444.12 |
 | Draft + trades only | 1790.52 |
-| Draft + waiver / FA moves only | 1508.66 |
-| All moves (weekly team) | 1818.20 |
+| Draft + waiver / FA moves only | 1506.66 |
+| All moves (weekly team) | 1816.20 |
 
 | Attribution | Improvement |
 |---|---:|
-| Waiver / FA baseline impact | +64.54 |
+| Waiver / FA baseline impact | +62.54 |
 | Trade impact with wire moves held fixed | +309.54 |
-| **Total improvement** | **+374.08** |
+| **Total improvement** | **+372.08** |
 | Trades-only effect (reference, not additive) | +346.40 |
 | Trade / wire interaction (included in trade impact) | -36.86 |
 
@@ -40,7 +40,7 @@ Each week optimizes the legal starting lineup for four roster scenarios, using t
 | 9 | 97.72 | 133.97 | 106.32 | 139.92 | 8.60 | 33.60 | 42.20 |
 | 10 | 134.56 | 170.07 | 143.36 | 172.96 | 8.80 | 29.60 | 38.40 |
 | 11 | 111.64 | 180.60 | 98.24 | 167.20 | -13.40 | 68.96 | 55.56 |
-| 12 | 139.60 | 176.24 | 165.02 | 181.64 | 25.42 | 16.62 | 42.04 |
+| 12 | 139.60 | 176.24 | 163.02 | 179.64 | 23.42 | 16.62 | 40.04 |
 
 ## Current roster inventory
 
@@ -216,5 +216,5 @@ Replaying completed eligible moves from the draft matches this live roster.
 | TE | Sam LaPorta | 14.40 | Trey McBride | 18.70 |
 | FLEX | Makai Lemon | 13.60 | Jahmyr Gibbs | 45.70 |
 | FLEX | Zay Flowers | 19.50 | Zay Flowers | 19.50 |
-| K | Chase McLaughlin | 0.00 | Chase McLaughlin | 0.00 |
+| K | Chase McLaughlin | -2.00 | Chase McLaughlin | -2.00 |
 | DEF | Kansas City Chiefs | 10.00 | Kansas City Chiefs | 10.00 |

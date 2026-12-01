@@ -1,6 +1,6 @@
 # Krunky — Injury-Adjusted Team Impact
 
-Updated 2026-11-30T08:44:29.164330+00:00; through Week 12.
+Updated 2026-12-01T02:42:32.949798+00:00; through Week 12.
 ## Temporary waiver coverage
 
 Use rostered players with recorded game participation first. Fill remaining legal slots with a temporary waiver estimate: the mean of the five highest-scoring available players at that position that week (fewer if fewer exist). Availability is reconstructed from the draft and completed league transactions: unowned at the first NFL game's calendar-day start, clear of the league's drop-to-waiver delay, and not acquired by any team during that NFL week. Exclude players already in the hypothetical roster. Multiple replacement slots use distinct candidates from that sample, each valued at the sample mean; a sample player cannot cover two slots. Use actual league scoring, not top-12/24 starter averages. Replacements do not persist to future weeks or count as real transactions. This is a hindsight, optimistic pickup assumption, not guaranteed claim success or a forecast. Nonparticipation can reflect injury, bye or another absence; no injury diagnosis is inferred. No auto-upgrade for a participating starter who scored poorly. Partial weeks get no replacement estimates until complete. All roster scenarios use this same rule. No cap/FAAB constraints or changes to other managers' choices are simulated.
@@ -16,9 +16,9 @@ Wire impact = wire-only minus draft. Trade impact = all-moves minus wire-only, i
 
 | Metric | Actual | Injury-adjusted estimate | Adjustment |
 |---|---:|---:|---:|
-| Trade Impact | +76.48 | +76.48 | +0.00 |
-| Wire Impact | -3.95 | -3.95 | +0.00 |
-| Total Impact | +72.53 | +72.53 | +0.00 |
+| Trade Impact | +71.78 | +71.78 | +0.00 |
+| Wire Impact | -0.95 | -0.95 | +0.00 |
+| Total Impact | +70.83 | +70.83 | +0.00 |
 
 ## Estimated absences
 
@@ -76,7 +76,7 @@ These are not classified as injuries; they may be healthy scratches or other abs
 | 9 | +16.62 | +16.62 | +23.80 | +23.80 |
 | 10 | -21.70 | -21.70 | +0.47 | +0.47 |
 | 11 | -9.12 | -9.12 | -14.50 | -14.50 |
-| 12 | +1.20 | +1.20 | -7.90 | -7.90 |
+| 12 | -3.50 | -3.50 | -9.60 | -9.60 |
 
 ## Week 1 adjusted optimal lineups
 
@@ -251,15 +251,16 @@ These are not classified as injuries; they may be healthy scratches or other abs
 | RB | Jonathan Taylor | 31.40 | D'Andre Swift | 25.70 |
 | RB | Rhamondre Stevenson | 40.00 | Jonathan Taylor | 31.40 |
 | WR | Adonai Mitchell | 14.00 | Adonai Mitchell | 14.00 |
-| WR | Malik Nabers | 9.70 | Malik Nabers | 9.70 |
+| WR | Emeka Egbuka | 14.40 | Malik Nabers | 9.70 |
 | TE | Travis Kelce | 11.10 | Travis Kelce | 11.10 |
 | FLEX | Ollie Gordon II | 14.80 | Amon-Ra St. Brown | 18.10 |
 | FLEX | DK Metcalf | 11.10 | Jaxon Smith-Njigba | 23.30 |
 | K | Brandon Aubrey | 9.00 | Brandon Aubrey | 9.00 |
-| DEF | Tampa Bay Buccaneers | 0.00 | Tampa Bay Buccaneers | 0.00 |
+| DEF | Tampa Bay Buccaneers | 3.00 | Tampa Bay Buccaneers | 3.00 |
 
 ## Source health
 
 Archived NFL injury reports and reserve transactions: `data/injury_evidence.json`.
 - Reserve archive pagination incomplete; retained verified rows only
 - Reserve archive pagination incomplete; retained verified rows only
+- https://www.nfl.com/transactions/league/reserve-list/2026/12: Missing reserve transaction table; https://www.nfl.com/transactions/league/reserve-list/2026/12: Missing reserve transaction table; Reserve archive pagination incomplete; retained verified rows only

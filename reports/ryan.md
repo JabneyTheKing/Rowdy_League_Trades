@@ -1,6 +1,6 @@
 # Rowdy League Trades
 
-Updated 2026-11-30T08:44:29.164330+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 12.
+Updated 2026-12-01T02:42:32.949798+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 12.
 
 Player production includes bench points and continues after subsequent trades or drops. Each trade is a separate counterfactual: received minus sent over the same weeks. Repeated players can appear in multiple trades. This is a production leaderboard, not a complete dynasty-value ranking. Picks and FAAB remain listed but unvalued.
 
@@ -14,7 +14,7 @@ First scoring week: **1**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| Potatomain / The Lost Cause Fallacy | Emeka Egbuka (65.30), Rhamondre Stevenson (141.70) | Brian Thomas Jr. (42.60), Kenneth Walker III (183.40) | 207.00 | 226.00 | -19.00 | scored |
+| Potatomain / The Lost Cause Fallacy | Emeka Egbuka (79.70), Rhamondre Stevenson (141.70) | Brian Thomas Jr. (42.60), Kenneth Walker III (183.40) | 221.40 | 226.00 | -4.60 | scored |
 
 ### Trade 1410130087235375104
 

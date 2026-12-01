@@ -1,6 +1,6 @@
 # Krunky — Team Impact
 
-Updated 2026-11-30T08:44:29.164330+00:00. Through Week 12 (PARTIAL).
+Updated 2026-12-01T02:42:32.949798+00:00. Through Week 12 (PARTIAL).
 ## Temporary waiver coverage
 
 Use rostered players with recorded game participation first. Fill remaining legal slots with a temporary waiver estimate: the mean of the five highest-scoring available players at that position that week (fewer if fewer exist). Availability is reconstructed from the draft and completed league transactions: unowned at the first NFL game's calendar-day start, clear of the league's drop-to-waiver delay, and not acquired by any team during that NFL week. Exclude players already in the hypothetical roster. Multiple replacement slots use distinct candidates from that sample, each valued at the sample mean; a sample player cannot cover two slots. Use actual league scoring, not top-12/24 starter averages. Replacements do not persist to future weeks or count as real transactions. This is a hindsight, optimistic pickup assumption, not guaranteed claim success or a forecast. Nonparticipation can reflect injury, bye or another absence; no injury diagnosis is inferred. No auto-upgrade for a participating starter who scored poorly. Partial weeks get no replacement estimates until complete. All roster scenarios use this same rule. No cap/FAAB constraints or changes to other managers' choices are simulated.
@@ -14,17 +14,17 @@ Each week optimizes the legal starting lineup for four roster scenarios, using t
 
 | Scenario | Cumulative optimal points |
 |---|---:|
-| Original draft | 1674.85 |
+| Original draft | 1679.55 |
 | Draft + trades only | 1798.39 |
-| Draft + waiver / FA moves only | 1670.90 |
-| All moves (weekly team) | 1747.38 |
+| Draft + waiver / FA moves only | 1678.60 |
+| All moves (weekly team) | 1750.38 |
 
 | Attribution | Improvement |
 |---|---:|
-| Waiver / FA baseline impact | -3.95 |
-| Trade impact with wire moves held fixed | +76.48 |
-| **Total improvement** | **+72.53** |
-| Trades-only effect (reference, not additive) | +123.54 |
+| Waiver / FA baseline impact | -0.95 |
+| Trade impact with wire moves held fixed | +71.78 |
+| **Total improvement** | **+70.83** |
+| Trades-only effect (reference, not additive) | +118.84 |
 | Trade / wire interaction (included in trade impact) | -47.06 |
 
 | Week | Draft | Trades only | Wire only | All moves | Wire impact | Trade impact | Total gain |
@@ -40,7 +40,7 @@ Each week optimizes the legal starting lineup for four roster scenarios, using t
 | 9 | 121.36 | 144.56 | 128.54 | 145.16 | 7.18 | 16.62 | 23.80 |
 | 10 | 137.87 | 124.27 | 160.04 | 138.34 | 22.17 | -21.70 | 0.47 |
 | 11 | 126.64 | 122.14 | 121.26 | 112.14 | -5.38 | -9.12 | -14.50 |
-| 12 | 175.50 | 181.80 | 166.40 | 167.60 | -9.10 | 1.20 | -7.90 |
+| 12 | 180.20 | 181.80 | 174.10 | 170.60 | -6.10 | -3.50 | -9.60 |
 
 ## Current roster inventory
 
@@ -212,9 +212,9 @@ Replaying completed eligible moves from the draft matches this live roster.
 | RB | Jonathan Taylor | 31.40 | D'Andre Swift | 25.70 |
 | RB | Rhamondre Stevenson | 40.00 | Jonathan Taylor | 31.40 |
 | WR | Adonai Mitchell | 14.00 | Adonai Mitchell | 14.00 |
-| WR | Malik Nabers | 9.70 | Malik Nabers | 9.70 |
+| WR | Emeka Egbuka | 14.40 | Malik Nabers | 9.70 |
 | TE | Travis Kelce | 11.10 | Travis Kelce | 11.10 |
 | FLEX | Ollie Gordon II | 14.80 | Amon-Ra St. Brown | 18.10 |
 | FLEX | DK Metcalf | 11.10 | Jaxon Smith-Njigba | 23.30 |
 | K | Brandon Aubrey | 9.00 | Brandon Aubrey | 9.00 |
-| DEF | Tampa Bay Buccaneers | 0.00 | Tampa Bay Buccaneers | 0.00 |
+| DEF | Tampa Bay Buccaneers | 3.00 | Tampa Bay Buccaneers | 3.00 |

@@ -1,6 +1,6 @@
 # Rowdy League Trades
 
-Updated 2026-11-30T08:44:29.164330+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 12.
+Updated 2026-12-01T02:42:32.949798+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 12.
 
 Player production includes bench points and continues after subsequent trades or drops. Each trade is a separate counterfactual: received minus sent over the same weeks. Repeated players can appear in multiple trades. This is a production leaderboard, not a complete dynasty-value ranking. Picks and FAAB remain listed but unvalued.
 
@@ -12,7 +12,7 @@ First scoring week: **1**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| krunky / Grand Theft Aubrey | Brian Thomas Jr. (42.60), Kenneth Walker III (183.40) | Emeka Egbuka (65.30), Rhamondre Stevenson (141.70) | 226.00 | 207.00 | +19.00 | scored |
+| krunky / Grand Theft Aubrey | Brian Thomas Jr. (42.60), Kenneth Walker III (183.40) | Emeka Egbuka (79.70), Rhamondre Stevenson (141.70) | 226.00 | 221.40 | +4.60 | scored |
 
 ### Trade 1408228309090742272
 
@@ -36,7 +36,7 @@ First scoring week: **5**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| krunky / Grand Theft Aubrey | Kyler Murray (53.06) | Bryce Young (85.02) | 53.06 | 85.02 | -31.96 | scored |
+| krunky / Grand Theft Aubrey | Kyler Murray (53.06) | Bryce Young (94.42) | 53.06 | 94.42 | -41.36 | scored |
 
 krunky picks received: 2027 round 15 (original roster 4). Value not included in points.
 

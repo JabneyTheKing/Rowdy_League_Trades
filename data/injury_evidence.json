@@ -1,12 +1,13 @@
 {
   "errors": [
     "Reserve archive pagination incomplete; retained verified rows only",
-    "Reserve archive pagination incomplete; retained verified rows only"
+    "Reserve archive pagination incomplete; retained verified rows only",
+    "https://www.nfl.com/transactions/league/reserve-list/2026/12: Missing reserve transaction table; https://www.nfl.com/transactions/league/reserve-list/2026/12: Missing reserve transaction table; Reserve archive pagination incomplete; retained verified rows only"
   ],
   "reserve": {
     "2026-08": {
       "complete": false,
-      "fetched_at": "2026-11-30T08:44:49.165648+00:00",
+      "fetched_at": "2026-12-01T02:42:50.406960+00:00",
       "rows": [
         {
           "date": "2026-08-24",
@@ -2258,7 +2259,7 @@
     },
     "2026-11": {
       "complete": false,
-      "fetched_at": "2026-11-30T08:44:49.572593+00:00",
+      "fetched_at": "2026-12-01T02:42:50.563192+00:00",
       "rows": [
         {
           "date": "2026-11-03",
@@ -2826,6 +2827,13 @@
           "name": "Tim Keenan III",
           "source": "https://www.nfl.com/transactions/league/reserve-list/2026/11?after=AAAH6gAAAAsAAAASAAAAAAAOp1E=",
           "team": "LV"
+        },
+        {
+          "date": "2026-11-30",
+          "description": "Reserve/Injured",
+          "name": "Delarrin Turner-Yell",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/11?after=AAAH6gAAAAsAAAASAAAAAAAOp1E=",
+          "team": "ATL"
         }
       ],
       "sources": [
@@ -2842,12 +2850,21 @@
         "https://www.nfl.com/transactions/league/reserve-list/2026/11?after=AAAH6gAAAAsAAAAQAAAAAAAOpgk=",
         "https://www.nfl.com/transactions/league/reserve-list/2026/11?after=AAAH6gAAAAsAAAARAAAAAAAOpmY=",
         "https://www.nfl.com/transactions/league/reserve-list/2026/11?after=AAAH6gAAAAsAAAARAAAAAAAOpnk=",
+        "https://www.nfl.com/transactions/league/reserve-list/2026/11?after=AAAH6gAAAAsAAAASAAAAAAAOp0U=",
         "https://www.nfl.com/transactions/league/reserve-list/2026/11?after=AAAH6gAAAAsAAAASAAAAAAAOp1E="
+      ]
+    },
+    "2026-12": {
+      "complete": false,
+      "fetched_at": "2026-12-01T02:42:48.546591+00:00",
+      "rows": [],
+      "sources": [
+        "https://www.nfl.com/transactions/league/reserve-list/2026/12"
       ]
     }
   },
   "season": "2026",
-  "updated_at": "2026-11-30T08:44:49.572910+00:00",
+  "updated_at": "2026-12-01T02:42:50.563657+00:00",
   "weekly": {
     "1": {
       "complete": true,
@@ -8766,7 +8783,7 @@
     },
     "12": {
       "complete": false,
-      "fetched_at": "2026-11-30T08:44:47.256576+00:00",
+      "fetched_at": "2026-12-01T02:42:48.453208+00:00",
       "rows": [
         {
           "injury": "",

@@ -1,6 +1,6 @@
 # Rowdy League Trades
 
-Updated 2026-11-30T08:44:29.164330+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 12.
+Updated 2026-12-01T02:42:32.949798+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 12.
 
 Player production includes bench points and continues after subsequent trades or drops. Each trade is a separate counterfactual: received minus sent over the same weeks. Repeated players can appear in multiple trades. This is a production leaderboard, not a complete dynasty-value ranking. Picks and FAAB remain listed but unvalued.
 
@@ -8,18 +8,18 @@ Player production includes bench points and continues after subsequent trades or
 
 | Rank | Manager | Team | Trade +/- | Scored | Total trades | Unvalued assets |
 |---:|---|---|---:|---:|---:|---|
-| 1 | TheRealNoodleMan | Gibbs of War | +226.78 | 8 | 8 | Yes |
+| 1 | TheRealNoodleMan | Gibbs of War | +231.18 | 8 | 8 | Yes |
 | 2 | oneyjb | Bower's Inside Story | +169.48 | 7 | 7 | Yes |
 | 3 | RollnWithJesus | Breach & Touchdown | +133.68 | 6 | 6 | Yes |
-| 4 | krunky | Grand Theft Aubrey | +77.34 | 10 | 10 | Yes |
+| 4 | krunky | Grand Theft Aubrey | +53.54 | 10 | 10 | Yes |
 | 5 | SethLL | Red Dead Zachdemption | +35.98 | 7 | 7 | Yes |
 | 6 | therealbulker | MidnightClub Rice Edition | +25.76 | 7 | 8 | Yes |
 | 7 | DiscipleJack | JEFFERSON'S CREED | +8.00 | 1 | 1 | No |
 | 8 | AfootCoronet56 | Suicide Squad (the game) | -49.60 | 6 | 6 | Yes |
-| 9 | lfain20 | Mortal Kombat: DARTside | -86.44 | 5 | 5 | Yes |
+| 9 | lfain20 | Mortal Kombat: DARTside | -77.04 | 5 | 5 | Yes |
 | 10 | JabneyTheKing | Josh Jacobs: Most Wanted | -101.40 | 11 | 12 | Yes |
-| 11 | Potatomain | The Lost Cause Fallacy | -154.80 | 6 | 6 | Yes |
-| 12 | Dawg2003 | The Windhelm Nords  | -284.78 | 7 | 7 | Yes |
+| 11 | Potatomain | The Lost Cause Fallacy | -140.40 | 6 | 6 | Yes |
+| 12 | Dawg2003 | The Windhelm Nords  | -289.18 | 7 | 7 | Yes |
 
 ### Trade 1397438171741986816
 
@@ -63,8 +63,8 @@ First scoring week: **1**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| krunky / Grand Theft Aubrey | Brian Thomas Jr. (42.60), Kenneth Walker III (183.40) | Emeka Egbuka (65.30), Rhamondre Stevenson (141.70) | 226.00 | 207.00 | +19.00 | scored |
-| Potatomain / The Lost Cause Fallacy | Emeka Egbuka (65.30), Rhamondre Stevenson (141.70) | Brian Thomas Jr. (42.60), Kenneth Walker III (183.40) | 207.00 | 226.00 | -19.00 | scored |
+| krunky / Grand Theft Aubrey | Brian Thomas Jr. (42.60), Kenneth Walker III (183.40) | Emeka Egbuka (79.70), Rhamondre Stevenson (141.70) | 226.00 | 221.40 | +4.60 | scored |
+| Potatomain / The Lost Cause Fallacy | Emeka Egbuka (79.70), Rhamondre Stevenson (141.70) | Brian Thomas Jr. (42.60), Kenneth Walker III (183.40) | 221.40 | 226.00 | -4.60 | scored |
 
 ### Trade 1408228309090742272
 
@@ -108,8 +108,8 @@ First scoring week: **4**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| TheRealNoodleMan / Gibbs of War | Bucky Irving (131.00), Trey McBride (145.90), George Pickens (129.30) | Ashton Jeanty (115.60), Davante Adams (30.20), Jake Ferguson (22.40) | 406.20 | 168.20 | +238.00 | scored |
-| Dawg2003 / The Windhelm Nords  | Ashton Jeanty (115.60), Davante Adams (30.20), Jake Ferguson (22.40) | Bucky Irving (131.00), Trey McBride (145.90), George Pickens (129.30) | 168.20 | 406.20 | -238.00 | scored |
+| TheRealNoodleMan / Gibbs of War | Bucky Irving (135.40), Trey McBride (145.90), George Pickens (129.30) | Ashton Jeanty (115.60), Davante Adams (30.20), Jake Ferguson (22.40) | 410.60 | 168.20 | +242.40 | scored |
+| Dawg2003 / The Windhelm Nords  | Ashton Jeanty (115.60), Davante Adams (30.20), Jake Ferguson (22.40) | Bucky Irving (135.40), Trey McBride (145.90), George Pickens (129.30) | 168.20 | 410.60 | -242.40 | scored |
 
 ### Trade 1412618520205746176
 
@@ -126,8 +126,8 @@ First scoring week: **5**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| krunky / Grand Theft Aubrey | Kyler Murray (53.06) | Bryce Young (85.02) | 53.06 | 85.02 | -31.96 | scored |
-| lfain20 / Mortal Kombat: DARTside | Bryce Young (85.02) | Kyler Murray (53.06) | 85.02 | 53.06 | +31.96 | scored |
+| krunky / Grand Theft Aubrey | Kyler Murray (53.06) | Bryce Young (94.42) | 53.06 | 94.42 | -41.36 | scored |
+| lfain20 / Mortal Kombat: DARTside | Bryce Young (94.42) | Kyler Murray (53.06) | 94.42 | 53.06 | +41.36 | scored |
 
 krunky picks received: 2027 round 15 (original roster 4). Value not included in points.
 
