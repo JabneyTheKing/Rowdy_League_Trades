@@ -1,6 +1,6 @@
 # Waiver Champion
 
-Updated 2026-12-02T03:08:14.227792+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 12.
+Updated 2026-12-02T19:53:12.153832+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 12.
 
 Ranked by net roster improvement from successful waiver claims. When a claim also drops a player, net improvement is pickup production minus dropped-player production over the pickup's ownership window. Standalone drops are ignored. Bench points count; free-agent adds are excluded.
 
@@ -12,10 +12,10 @@ Ranked by net roster improvement from successful waiver claims. When a claim als
 | 4 | Dawg2003 | The Windhelm Nords  | 113.10 | 4 | $45 | Emmett Johnson (62.60) |
 | 5 | Potatomain | The Lost Cause Fallacy | 100.10 | 7 | $95 | Alvin Kamara (79.90) |
 | 6 | AfootCoronet56 | Suicide Squad (the game) | 55.80 | 10 | $43 | Ryan Flournoy (35.60) |
-| 7 | krunky | Grand Theft Aubrey | 53.32 | 13 | $120 | Ollie Gordon II (24.10) |
+| 7 | krunky | Grand Theft Aubrey | 53.32 | 14 | $120 | Ollie Gordon II (24.10) |
 | 8 | therealbulker | MidnightClub Rice Edition | 41.10 | 10 | $106 | Brian Robinson Jr. (22.30) |
 | 9 | TheRealNoodleMan | Gibbs of War | 9.04 | 11 | $57 | Matthew Stafford (44.44) |
-| 10 | SethLL | Red Dead Zachdemption | -4.34 | 6 | $80 | Fernando Mendoza (40.46) |
+| 10 | SethLL | Red Dead Zachdemption | -4.34 | 9 | $80 | Fernando Mendoza (40.46) |
 | 11 | RollnWithJesus | Breach & Touchdown | -11.20 | 4 | $25 | Tampa Bay Buccaneers (19.00) |
 | 12 | oneyjb | Bower's Inside Story | -119.42 | 11 | $72 | Tyler Bass (32.00) |
 
@@ -76,9 +76,13 @@ Ranked by net roster improvement from successful waiver claims. When a claim als
 | krunky | Xavier Hutchinson | Zonovan Knight | $13 | No completed week | 0.00 | 0.00 | +0.00 | scored |
 | krunky | Brandon Aiyuk | — | $0 | 12–12 | 0.00 | 0.00 | +0.00 | scored |
 | krunky | Ryan Flournoy | Elic Ayomanor | $0 | No completed week | 0.00 | 0.00 | +0.00 | pending |
+| krunky | Malachi Fields | Ryan Flournoy | $0 | No completed week | 0.00 | 0.00 | +0.00 | pending |
 | oneyjb | Jack Bech | Pat Bryant | $10 | No completed week | 0.00 | 0.00 | +0.00 | scored |
 | Potatomain | Cade Otton | Chase McLaughlin | $11 | No completed week | 0.00 | 0.00 | +0.00 | scored |
 | SethLL | Carson Wentz | Chicago Bears | $2 | No completed week | 0.00 | 0.00 | +0.00 | scored |
+| SethLL | Konata Mumpfield | Devaughn Vele | $0 | No completed week | 0.00 | 0.00 | +0.00 | pending |
+| SethLL | Sam Darnold | Corey Kiner | $0 | No completed week | 0.00 | 0.00 | +0.00 | pending |
+| SethLL | Joe Milton | J.K. Dobbins | $0 | No completed week | 0.00 | 0.00 | +0.00 | pending |
 | therealbulker | Alec Pierce | — | $7 | No completed week | 0.00 | 0.00 | +0.00 | scored |
 | therealbulker | Terrance Ferguson | — | $5 | 7–11 | 0.00 | 0.00 | +0.00 | scored |
 | TheRealNoodleMan | Ryan Fitzgerald | Harrison Butker | $1 | No completed week | 0.00 | 0.00 | +0.00 | scored |

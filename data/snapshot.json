@@ -5090,7 +5090,7 @@
       "last_report": 12,
       "last_scored_leg": 12,
       "league_average_match": 0,
-      "leg": 12,
+      "leg": 13,
       "max_keepers": 4,
       "max_subs": 3,
       "num_teams": 12,
@@ -43345,6 +43345,126 @@
     },
     {
       "adds": {
+        "12718": 10
+      },
+      "consenter_ids": [
+        10
+      ],
+      "created": 1796142113040,
+      "creator": "459827030242881536",
+      "draft_picks": [],
+      "drops": {
+        "11834": 10
+      },
+      "leg": 12,
+      "metadata": {
+        "notes": "Your waiver claim was processed successfully!"
+      },
+      "roster_ids": [
+        10
+      ],
+      "settings": {
+        "seq": 3,
+        "waiver_bid": 0
+      },
+      "status": "complete",
+      "status_updated": 1796198965510,
+      "transaction_id": "1433527559076745216",
+      "type": "waiver",
+      "waiver_budget": []
+    },
+    {
+      "adds": {
+        "4943": 10
+      },
+      "consenter_ids": [
+        10
+      ],
+      "created": 1796142027811,
+      "creator": "459827030242881536",
+      "draft_picks": [],
+      "drops": {
+        "12491": 10
+      },
+      "leg": 12,
+      "metadata": {
+        "notes": "Your waiver claim was processed successfully!"
+      },
+      "roster_ids": [
+        10
+      ],
+      "settings": {
+        "seq": 2,
+        "waiver_bid": 0
+      },
+      "status": "complete",
+      "status_updated": 1796198965510,
+      "transaction_id": "1433527201600380928",
+      "type": "waiver",
+      "waiver_budget": []
+    },
+    {
+      "adds": {
+        "11557": 10
+      },
+      "consenter_ids": [
+        10
+      ],
+      "created": 1796141967535,
+      "creator": "459827030242881536",
+      "draft_picks": [],
+      "drops": {
+        "6806": 10
+      },
+      "leg": 12,
+      "metadata": {
+        "notes": "Your waiver claim was processed successfully!"
+      },
+      "roster_ids": [
+        10
+      ],
+      "settings": {
+        "seq": 0,
+        "waiver_bid": 0
+      },
+      "status": "complete",
+      "status_updated": 1796198965510,
+      "transaction_id": "1433526948788699136",
+      "type": "waiver",
+      "waiver_budget": []
+    },
+    {
+      "adds": {
+        "13285": 1
+      },
+      "consenter_ids": [
+        1
+      ],
+      "created": 1796051837332,
+      "creator": "869144370069262336",
+      "draft_picks": [],
+      "drops": {
+        "11783": 1
+      },
+      "leg": 12,
+      "metadata": {
+        "notes": "Your waiver claim was processed successfully!"
+      },
+      "roster_ids": [
+        1
+      ],
+      "settings": {
+        "seq": 1,
+        "waiver_bid": 0
+      },
+      "status": "complete",
+      "status_updated": 1796198965510,
+      "transaction_id": "1433148915313569792",
+      "type": "waiver",
+      "waiver_budget": []
+    },
+    {
+      "adds": {
         "1373": 11
       },
       "consenter_ids": [
@@ -43491,6 +43611,123 @@
       "status": "complete",
       "status_updated": 1795613717613,
       "transaction_id": "1431311308027871232",
+      "type": "free_agent",
+      "waiver_budget": []
+    },
+    {
+      "adds": {
+        "13394": 12
+      },
+      "consenter_ids": [
+        12
+      ],
+      "created": 1796240451881,
+      "creator": "1126743556305145856",
+      "draft_picks": [],
+      "drops": null,
+      "leg": 13,
+      "metadata": null,
+      "roster_ids": [
+        12
+      ],
+      "settings": null,
+      "status": "complete",
+      "status_updated": 1796240451881,
+      "transaction_id": "1433940022070886400",
+      "type": "free_agent",
+      "waiver_budget": []
+    },
+    {
+      "adds": null,
+      "consenter_ids": [
+        12
+      ],
+      "created": 1796240404541,
+      "creator": "1126743556305145856",
+      "draft_picks": [],
+      "drops": {
+        "10232": 12
+      },
+      "leg": 13,
+      "metadata": null,
+      "roster_ids": [
+        12
+      ],
+      "settings": null,
+      "status": "complete",
+      "status_updated": 1796240404541,
+      "transaction_id": "1433939823516733440",
+      "type": "free_agent",
+      "waiver_budget": []
+    },
+    {
+      "adds": {
+        "SF": 12
+      },
+      "consenter_ids": [
+        12
+      ],
+      "created": 1796240289461,
+      "creator": "1126743556305145856",
+      "draft_picks": [],
+      "drops": {
+        "JAX": 12
+      },
+      "leg": 13,
+      "metadata": null,
+      "roster_ids": [
+        12
+      ],
+      "settings": null,
+      "status": "complete",
+      "status_updated": 1796240289461,
+      "transaction_id": "1433939340836233216",
+      "type": "free_agent",
+      "waiver_budget": []
+    },
+    {
+      "adds": {
+        "12524": 4
+      },
+      "consenter_ids": [
+        4
+      ],
+      "created": 1796199123230,
+      "creator": "994030135634411520",
+      "draft_picks": [],
+      "drops": null,
+      "leg": 13,
+      "metadata": null,
+      "roster_ids": [
+        4
+      ],
+      "settings": null,
+      "status": "complete",
+      "status_updated": 1796199123230,
+      "transaction_id": "1433766677148860416",
+      "type": "free_agent",
+      "waiver_budget": []
+    },
+    {
+      "adds": null,
+      "consenter_ids": [
+        4
+      ],
+      "created": 1796199029307,
+      "creator": "994030135634411520",
+      "draft_picks": [],
+      "drops": {
+        "4017": 4
+      },
+      "leg": 13,
+      "metadata": null,
+      "roster_ids": [
+        4
+      ],
+      "settings": null,
+      "status": "complete",
+      "status_updated": 1796199029307,
+      "transaction_id": "1433766283207278592",
       "type": "free_agent",
       "waiver_budget": []
     }
@@ -46069,6 +46306,7 @@
       "11520": 0.0,
       "11533": 11.0,
       "11539": 5.0,
+      "11557": 0.0,
       "11558": 0.0,
       "11559": 13.34,
       "11560": 0.0,
@@ -48517,6 +48755,7 @@
       "12519": 2.3,
       "12520": 1.0,
       "12522": 22.22,
+      "12524": 0.0,
       "12526": 16.1,
       "12527": 25.4,
       "12529": 0.0,
@@ -62161,6 +62400,7 @@
       "11516": 0.0,
       "11533": 1.0,
       "11539": 0.0,
+      "11557": 0.0,
       "11558": 0.0,
       "11559": 23.1,
       "11560": 16.5,
@@ -65041,6 +65281,7 @@
       "13391": 0.0,
       "13392": 0.0,
       "13393": 0.0,
+      "13394": 0.0,
       "13395": 0.0,
       "13396": 0.0,
       "13397": 0.0,
