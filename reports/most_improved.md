@@ -1,23 +1,23 @@
 # Most Improved
 
-Updated 2026-12-01T02:42:32.949798+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 12.
+Updated 2026-12-02T03:08:14.227792+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 12.
 
 Most Improved Score = trade +/- + net waiver improvement + net free-agent improvement. For an add/drop transaction, acquisition improvement is added-player production minus dropped-player production over the added player's ownership window. Standalone drops are ignored. Bench points count. All components use the same August 23 transaction cutoff.
 
 | Rank | Manager | Team | Trade +/- | Waivers | Free agents | Most Improved Score |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | TheRealNoodleMan | Gibbs of War | +231.18 | 7.04 | 117.58 | +355.80 |
-| 2 | DiscipleJack | JEFFERSON'S CREED | +8.00 | 132.12 | 115.82 | +255.94 |
-| 3 | JabneyTheKing | Josh Jacobs: Most Wanted | -101.40 | 193.70 | 140.18 | +232.48 |
-| 4 | lfain20 | Mortal Kombat: DARTside | -77.04 | 114.12 | 186.62 | +223.70 |
+| 1 | TheRealNoodleMan | Gibbs of War | +255.48 | 9.04 | 117.58 | +382.10 |
+| 2 | DiscipleJack | JEFFERSON'S CREED | +8.00 | 126.12 | 115.82 | +249.94 |
+| 3 | lfain20 | Mortal Kombat: DARTside | -66.28 | 114.12 | 186.62 | +234.46 |
+| 4 | JabneyTheKing | Josh Jacobs: Most Wanted | -101.40 | 193.70 | 140.18 | +232.48 |
 | 5 | RollnWithJesus | Breach & Touchdown | +133.68 | -11.20 | 93.20 | +215.68 |
-| 6 | AfootCoronet56 | Suicide Squad (the game) | -49.60 | 55.80 | 133.66 | +139.86 |
-| 7 | Potatomain | The Lost Cause Fallacy | -140.40 | 100.10 | 178.04 | +137.74 |
+| 6 | Potatomain | The Lost Cause Fallacy | -137.90 | 100.10 | 178.04 | +140.24 |
+| 7 | AfootCoronet56 | Suicide Squad (the game) | -49.60 | 55.80 | 133.66 | +139.86 |
 | 8 | oneyjb | Bower's Inside Story | +169.48 | -119.42 | 78.02 | +128.08 |
 | 9 | SethLL | Red Dead Zachdemption | +35.98 | -4.34 | 91.02 | +122.66 |
-| 10 | krunky | Grand Theft Aubrey | +53.54 | 56.32 | -7.02 | +102.84 |
-| 11 | therealbulker | MidnightClub Rice Edition | +25.76 | 41.10 | 24.62 | +91.48 |
-| 12 | Dawg2003 | The Windhelm Nords  | -289.18 | 111.10 | 181.20 | +3.12 |
+| 10 | therealbulker | MidnightClub Rice Edition | +25.76 | 41.10 | 24.62 | +91.48 |
+| 11 | krunky | Grand Theft Aubrey | +40.28 | 53.32 | -7.02 | +86.58 |
+| 12 | Dawg2003 | The Windhelm Nords  | -313.48 | 113.10 | 181.20 | -19.18 |
 
 ## Free-agent transactions
 
@@ -180,7 +180,3 @@ Most Improved Score = trade +/- + net waiver improvement + net free-agent improv
 | JabneyTheKing | Kirk Cousins | C.J. Stroud | 8–12 | 78.84 | 103.80 | -24.96 | scored |
 | DiscipleJack | Mack Hollins | Alvin Kamara | 2–12 | 50.40 | 84.60 | -34.20 | scored |
 | krunky | James Conner | Los Angeles Chargers | 1–12 | 0.00 | 50.00 | -50.00 | scored |
-
-
-Week 12 is PARTIAL: available points only; totals are recalculated on every refresh, never appended.
-

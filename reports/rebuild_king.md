@@ -1,22 +1,22 @@
 # Rebuild King
 
-Updated 2026-12-01T02:42:32.949798+00:00. Season 2026; scored through Week 12. Only moves whose first eligible scoring week is Week 2 or later are included.
+Updated 2026-12-02T03:08:14.227792+00:00. Season 2026; scored through Week 12. Only moves whose first eligible scoring week is Week 2 or later are included.
 
 Rebuild King Score = post-Week-1 trade +/- + net waiver improvement + net free-agent improvement. Add/drop transactions subtract the dropped player's production over the added player's ownership window; standalone drops are ignored.
 
 | Rank | Manager | Team | Trade +/- | Waivers | Free agents | Rebuild King Score |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | TheRealNoodleMan | Gibbs of War | +187.42 | 7.04 | 102.98 | +297.44 |
+| 1 | TheRealNoodleMan | Gibbs of War | +211.72 | 9.04 | 102.98 | +323.74 |
 | 2 | JabneyTheKing | Josh Jacobs: Most Wanted | -2.26 | 193.70 | 72.48 | +263.92 |
 | 3 | RollnWithJesus | Breach & Touchdown | +133.68 | -11.20 | 93.20 | +215.68 |
 | 4 | AfootCoronet56 | Suicide Squad (the game) | +11.76 | 55.80 | 133.66 | +201.22 |
-| 5 | lfain20 | Mortal Kombat: DARTside | -77.04 | 114.12 | 135.72 | +172.80 |
-| 6 | DiscipleJack | JEFFERSON'S CREED | +8.00 | 38.92 | 115.82 | +162.74 |
-| 7 | krunky | Grand Theft Aubrey | +48.94 | 56.32 | 53.28 | +158.54 |
+| 5 | lfain20 | Mortal Kombat: DARTside | -66.28 | 114.12 | 135.72 | +183.56 |
+| 6 | DiscipleJack | JEFFERSON'S CREED | +8.00 | 32.92 | 115.82 | +156.74 |
+| 7 | krunky | Grand Theft Aubrey | +38.18 | 53.32 | 53.28 | +144.78 |
 | 8 | therealbulker | MidnightClub Rice Edition | +25.76 | 41.10 | -0.48 | +66.38 |
 | 9 | oneyjb | Bower's Inside Story | +154.64 | -119.42 | 1.30 | +36.52 |
 | 10 | SethLL | Red Dead Zachdemption | -65.92 | -4.34 | 79.02 | +8.76 |
-| 11 | Dawg2003 | The Windhelm Nords  | -289.18 | 111.10 | 181.20 | +3.12 |
+| 11 | Dawg2003 | The Windhelm Nords  | -313.48 | 113.10 | 181.20 | -19.18 |
 | 12 | Potatomain | The Lost Cause Fallacy | -135.80 | 100.10 | 15.20 | -20.50 |
 
 ## Post-Week-1 free-agent transactions
@@ -152,7 +152,3 @@ Rebuild King Score = post-Week-1 trade +/- + net waiver improvement + net free-a
 | oneyjb | Emmett Johnson | Malachi Fields | 2–7 | 13.80 | 35.30 | -21.50 | scored |
 | JabneyTheKing | Kirk Cousins | C.J. Stroud | 8–12 | 78.84 | 103.80 | -24.96 | scored |
 | DiscipleJack | Mack Hollins | Alvin Kamara | 2–12 | 50.40 | 84.60 | -34.20 | scored |
-
-
-Week 12 is PARTIAL: available points only; totals are recalculated on every refresh, never appended.
-

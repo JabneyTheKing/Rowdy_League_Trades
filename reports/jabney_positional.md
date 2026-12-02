@@ -1,6 +1,6 @@
 # Jabney — Positional Value
 
-Updated 2026-12-01T02:42:32.949798+00:00. Through Week 12 (PARTIAL; available scores and baselines will change).
+Updated 2026-12-02T03:08:14.227792+00:00. Through Week 12 (complete).
 
 Weekly value = league fantasy points minus the average of that week’s top participating players at the same position. Pools: QB 12, RB 30, WR 42, TE 12, K 12, DEF 12. RB/WR depths allow for the two flex spots. Actual league scoring includes TE premium. Byes and missed games contribute zero, not a negative baseline. An active player scoring zero does receive the baseline deduction. Partial weeks are provisional. Negative values mean below this benchmark, not a negative real-life contribution. Picks/FAAB are unvalued.
 
@@ -8,34 +8,34 @@ Only eligible transactions since August 23 count. Trade and acquisition scoring 
 
 | Component | Raw net points | Positional net value |
 |---|---:|---:|
-| Trades | -101.40 | +274.58 |
-| Waivers | +193.70 | -49.87 |
-| Free agents | +140.18 | -137.45 |
-| **Total** | **+232.48** | **+87.26** |
+| Trades | -101.40 | +275.50 |
+| Waivers | +193.70 | -51.97 |
+| Free agents | +140.18 | -137.13 |
+| **Total** | **+232.48** | **+86.40** |
 
 ## Transactions
 
 | Move | Received / added | Sent / dropped | Raw net | Adjusted net | Status |
 |---|---|---|---:|---:|---|
-| Trade 1 | Sam LaPorta, Terry McLaurin, De'Von Achane, Jaxon Smith-Njigba | Kenyon Sadiq, Davante Adams, Ja'Marr Chase, Jake Ferguson, Chris Olave | -99.14 | +194.94 | scored |
-| Trade 2 | James Cook III, Chris Olave | Quinshon Judkins, Jaxon Smith-Njigba | +3.40 | -7.98 | scored |
+| Trade 1 | Sam LaPorta, Terry McLaurin, De'Von Achane, Jaxon Smith-Njigba | Kenyon Sadiq, Davante Adams, Ja'Marr Chase, Jake Ferguson, Chris Olave | -99.14 | +195.54 | scored |
+| Trade 2 | James Cook III, Chris Olave | Quinshon Judkins, Jaxon Smith-Njigba | +3.40 | -7.97 | scored |
 | Trade 3 | Ashton Jeanty, Justin Jefferson, Jake Ferguson | James Cook III, Chris Olave | -24.00 | -105.65 | scored |
-| Trade 4 | Ja'Marr Chase | Josh Allen, Terry McLaurin | -27.96 | +72.43 | scored |
+| Trade 4 | Ja'Marr Chase | Josh Allen, Terry McLaurin | -27.96 | +72.15 | scored |
 | Trade 5 | Harold Fannin Jr., Travis Etienne Jr. | Sam LaPorta, Jadarian Price | +9.10 | +21.22 | scored |
 | Trade 6 | Breece Hall | Zach Charbonnet | +11.40 | +13.63 | scored |
 | Trade 7 | Puka Nacua | Jake Ferguson | +55.20 | +63.89 | scored |
-| Trade 8 | Lamar Jackson, A.J. Brown, CeeDee Lamb | Ashton Jeanty, Justin Jefferson | -8.00 | +35.50 | scored |
+| Trade 8 | Lamar Jackson, A.J. Brown, CeeDee Lamb | Ashton Jeanty, Justin Jefferson | -8.00 | +36.99 | scored |
 | Trade 9 | — | — | +0.00 | +0.00 | scored |
-| Trade 10 | — | Ja'Marr Chase | -7.60 | +18.38 | scored |
-| Trade 11 | Kyren Williams | — | +14.50 | -3.48 | scored |
+| Trade 10 | — | Ja'Marr Chase | -7.60 | +18.98 | scored |
+| Trade 11 | Kyren Williams | — | +14.50 | -4.98 | scored |
 | Trade 12 | Germie Bernard | CeeDee Lamb | -28.30 | -28.30 | scored |
 | Waivers: W5–7 | Keon Coleman | Chris Bell | +14.50 | +14.24 | scored |
 | Waivers: W6–7 | C.J. Stroud | Jaylen Wright | +39.70 | +11.01 | scored |
 | Waivers: W4–5 | Jaylen Wright | Zach Ertz | -1.50 | +0.18 | scored |
 | Waivers: pending | Jordan Addison | — | +0.00 | +0.00 | pending |
 | Waivers: W4–4 | Kalif Raymond | Kayshon Boutte | -3.50 | -3.50 | scored |
-| Waivers: W4–12 | Braelon Allen | Tank Bigsby | +96.70 | -27.12 | scored |
-| Waivers: W6–12 | Keenan Allen | — | +47.80 | -44.68 | scored |
+| Waivers: W4–12 | Braelon Allen | Tank Bigsby | +96.70 | -28.62 | scored |
+| Waivers: W6–12 | Keenan Allen | — | +47.80 | -45.28 | scored |
 | Free agents: W5–12 | Antonio Williams | Kalif Raymond | +34.50 | +32.87 | scored |
 | Free agents: W1–12 | Spencer Shrader | Tyler Loop | +61.00 | +8.41 | scored |
 | Free agents: W8–8 | Chicago Bears | Keon Coleman | +7.10 | +7.42 | scored |
@@ -49,8 +49,8 @@ Only eligible transactions since August 23 count. Trade and acquisition scoring 
 | Free agents: W1–2 | Jauan Jennings | — | +0.00 | -13.79 | scored |
 | Free agents: W4–6 | Kirk Cousins | — | +56.84 | -14.16 | scored |
 | Free agents: W4–4 | Chris Bell | — | +0.00 | -15.19 | scored |
+| Free agents: W9–12 | Chig Okonkwo | Chicago Bears | +1.50 | -15.59 | scored |
 | Free agents: W3–3 | Tank Bigsby | Tyreek Hill | -1.00 | -15.61 | scored |
-| Free agents: W9–12 | Chig Okonkwo | Chicago Bears | +1.50 | -15.91 | scored |
 | Free agents: W3–3 | Zach Ertz | — | +1.90 | -17.84 | scored |
 | Free agents: W1–3 | Kayshon Boutte | — | +10.90 | -31.41 | scored |
 | Free agents: W8–12 | Kirk Cousins | C.J. Stroud | -24.96 | -49.44 | scored |
@@ -70,4 +70,4 @@ Only eligible transactions since August 23 count. Trade and acquisition scoring 
 | 9 | 23.56 (n=12) | 13.24 (n=30) | 13.97 (n=42) | 14.51 (n=12) | 14.67 (n=12) | 13.58 (n=12) |
 | 10 | 26.39 (n=12) | 17.10 (n=30) | 14.15 (n=42) | 13.29 (n=12) | 11.67 (n=12) | 12.08 (n=12) |
 | 11 | 22.41 (n=12) | 14.04 (n=30) | 12.84 (n=42) | 13.72 (n=12) | 13.58 (n=12) | 10.67 (n=12) |
-| 12 | 21.26 (n=12) | 17.98 (n=30) | 13.14 (n=42) | 13.97 (n=12) | 12.67 (n=12) | 13.83 (n=12) |
+| 12 | 21.58 (n=12) | 19.48 (n=30) | 13.74 (n=42) | 14.07 (n=12) | 12.67 (n=12) | 14.25 (n=12) |

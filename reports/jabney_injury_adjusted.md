@@ -1,6 +1,6 @@
 # Jabney — Injury-Adjusted Team Impact
 
-Updated 2026-12-01T02:42:32.949798+00:00; through Week 12.
+Updated 2026-12-02T03:08:14.227792+00:00; through Week 12.
 ## Temporary waiver coverage
 
 Use rostered players with recorded game participation first. Fill remaining legal slots with a temporary waiver estimate: the mean of the five highest-scoring available players at that position that week (fewer if fewer exist). Availability is reconstructed from the draft and completed league transactions: unowned at the first NFL game's calendar-day start, clear of the league's drop-to-waiver delay, and not acquired by any team during that NFL week. Exclude players already in the hypothetical roster. Multiple replacement slots use distinct candidates from that sample, each valued at the sample mean; a sample player cannot cover two slots. Use actual league scoring, not top-12/24 starter averages. Replacements do not persist to future weeks or count as real transactions. This is a hindsight, optimistic pickup assumption, not guaranteed claim success or a forecast. Nonparticipation can reflect injury, bye or another absence; no injury diagnosis is inferred. No auto-upgrade for a participating starter who scored poorly. Partial weeks get no replacement estimates until complete. All roster scenarios use this same rule. No cap/FAAB constraints or changes to other managers' choices are simulated.
@@ -16,9 +16,9 @@ Wire impact = wire-only minus draft. Trade impact = all-moves minus wire-only, i
 
 | Metric | Actual | Injury-adjusted estimate | Adjustment |
 |---|---:|---:|---:|
-| Trade Impact | +26.46 | +35.51 | +9.05 |
-| Wire Impact | +131.10 | +142.96 | +11.86 |
-| Total Impact | +157.56 | +178.47 | +20.91 |
+| Trade Impact | +26.46 | +55.42 | +28.96 |
+| Wire Impact | +118.30 | +134.84 | +16.54 |
+| Total Impact | +144.76 | +190.26 | +45.50 |
 
 ## Estimated absences
 
@@ -39,13 +39,17 @@ Wire impact = wire-only minus draft. Trade impact = all-moves minus wire-only, i
 | 8 | Davante Adams | 0.00 | 14.50 | W1: 4.10, W2: 35.50, W3: 17.20, W4: 5.20, W5: 19.60, W6: 5.40 | [Injured reserve: first four team games after placement](https://www.nfl.com/transactions/league/reserve-list/2026/10?after=AAAH6gAAAAoAAAAGAAAAAAAOlGo=) |
 | 9 | Lamar Jackson | 0.00 | 16.02 | W1: 24.96, W2: 15.80, W3: 20.44, W4: 18.88, W8: 0.00 | [Thumb](https://www.nfl.com/injuries/league/2026/reg9) |
 | 9 | Davante Adams | 0.00 | 14.50 | W1: 4.10, W2: 35.50, W3: 17.20, W4: 5.20, W5: 19.60, W6: 5.40 | [Injured reserve: first four team games after placement](https://www.nfl.com/transactions/league/reserve-list/2026/10?after=AAAH6gAAAAoAAAAGAAAAAAAOlGo=) |
-| 9 | Tyler Loop | 0.00 | 8.12 | W1: 14.00, W2: 5.00, W3: 12.00, W4: 7.00, W5: 14.00, W6: 3.00, W7: 7.00, W8: 3.00 | [Injured reserve: first four team games after placement](https://www.nfl.com/transactions/league/reserve-list/2026/11?after=AAAH6gAAAAsAAAADAAAAAAAOoIc=) |
+| 9 | Tyler Loop | 0.00 | 8.12 | W1: 14.00, W2: 5.00, W3: 12.00, W4: 7.00, W5: 14.00, W6: 3.00, W7: 7.00, W8: 3.00 | [Injured reserve: first four team games after placement](https://www.nfl.com/transactions/league/reserve-list/2026/11?after=AAAH6gAAAAsAAAARAAAAAAAOpmY=) |
 | 10 | Davante Adams | 0.00 | 14.50 | W1: 4.10, W2: 35.50, W3: 17.20, W4: 5.20, W5: 19.60, W6: 5.40 | [Injured reserve: first four team games after placement](https://www.nfl.com/transactions/league/reserve-list/2026/10?after=AAAH6gAAAAoAAAAGAAAAAAAOlGo=) |
-| 10 | Tyler Loop | 0.00 | 8.12 | W1: 14.00, W2: 5.00, W3: 12.00, W4: 7.00, W5: 14.00, W6: 3.00, W7: 7.00, W8: 3.00 | [Injured reserve: first four team games after placement](https://www.nfl.com/transactions/league/reserve-list/2026/11?after=AAAH6gAAAAsAAAADAAAAAAAOoIc=) |
-| 10 | Lamar Jackson | 0.00 | 16.02 | W1: 24.96, W2: 15.80, W3: 20.44, W4: 18.88, W8: 0.00 | [Injured reserve: first four team games after placement](https://www.nfl.com/transactions/league/reserve-list/2026/11?after=AAAH6gAAAAsAAAADAAAAAAAOoIc=) |
-| 10 | Puka Nacua | 0.00 | 20.13 | W1: 9.90, W4: 23.20, W5: 29.20, W6: 11.00, W8: 19.50, W9: 28.00 | [Injured reserve: first four team games after placement](https://www.nfl.com/transactions/league/reserve-list/2026/11?after=AAAH6gAAAAsAAAAKAAAAAAAOo2Y=) |
-| 11 | Tyler Loop | 0.00 | 8.12 | W1: 14.00, W2: 5.00, W3: 12.00, W4: 7.00, W5: 14.00, W6: 3.00, W7: 7.00, W8: 3.00 | [Injured reserve: first four team games after placement](https://www.nfl.com/transactions/league/reserve-list/2026/11?after=AAAH6gAAAAsAAAADAAAAAAAOoIc=) |
-| 11 | Lamar Jackson | 0.00 | 16.02 | W1: 24.96, W2: 15.80, W3: 20.44, W4: 18.88, W8: 0.00 | [Injured reserve: first four team games after placement](https://www.nfl.com/transactions/league/reserve-list/2026/11?after=AAAH6gAAAAsAAAADAAAAAAAOoIc=) |
+| 10 | Tyler Loop | 0.00 | 8.12 | W1: 14.00, W2: 5.00, W3: 12.00, W4: 7.00, W5: 14.00, W6: 3.00, W7: 7.00, W8: 3.00 | [Injured reserve: first four team games after placement](https://www.nfl.com/transactions/league/reserve-list/2026/11?after=AAAH6gAAAAsAAAARAAAAAAAOpmY=) |
+| 10 | Lamar Jackson | 0.00 | 16.02 | W1: 24.96, W2: 15.80, W3: 20.44, W4: 18.88, W8: 0.00 | [Injured reserve: first four team games after placement](https://www.nfl.com/transactions/league/reserve-list/2026/11?after=AAAH6gAAAAsAAAARAAAAAAAOpmY=) |
+| 10 | Puka Nacua | 0.00 | 20.13 | W1: 9.90, W4: 23.20, W5: 29.20, W6: 11.00, W8: 19.50, W9: 28.00 | [Injured reserve: first four team games after placement](https://www.nfl.com/transactions/league/reserve-list/2026/11) |
+| 11 | Tyler Loop | 0.00 | 8.12 | W1: 14.00, W2: 5.00, W3: 12.00, W4: 7.00, W5: 14.00, W6: 3.00, W7: 7.00, W8: 3.00 | [Injured reserve: first four team games after placement](https://www.nfl.com/transactions/league/reserve-list/2026/11?after=AAAH6gAAAAsAAAARAAAAAAAOpmY=) |
+| 11 | Lamar Jackson | 0.00 | 16.02 | W1: 24.96, W2: 15.80, W3: 20.44, W4: 18.88, W8: 0.00 | [Injured reserve: first four team games after placement](https://www.nfl.com/transactions/league/reserve-list/2026/11?after=AAAH6gAAAAsAAAARAAAAAAAOpmY=) |
+| 12 | A.J. Brown | 0.00 | 5.20 | W1: 4.10, W7: 6.30 | [Injured reserve: first four team games after placement](https://www.nfl.com/transactions/league/reserve-list/2026/11?after=AAAH6gAAAAsAAAASAAAAAAAOp0U=) |
+| 12 | Tyler Loop | 0.00 | 8.12 | W1: 14.00, W2: 5.00, W3: 12.00, W4: 7.00, W5: 14.00, W6: 3.00, W7: 7.00, W8: 3.00 | [Injured reserve: first four team games after placement](https://www.nfl.com/transactions/league/reserve-list/2026/11?after=AAAH6gAAAAsAAAARAAAAAAAOpmY=) |
+| 12 | Lamar Jackson | 0.00 | 16.02 | W1: 24.96, W2: 15.80, W3: 20.44, W4: 18.88, W8: 0.00 | [Injured reserve: first four team games after placement](https://www.nfl.com/transactions/league/reserve-list/2026/11?after=AAAH6gAAAAsAAAARAAAAAAAOpmY=) |
+| 12 | Puka Nacua | 0.00 | 20.13 | W1: 9.90, W4: 23.20, W5: 29.20, W6: 11.00, W8: 19.50, W9: 28.00 | [Injured reserve: first four team games after placement](https://www.nfl.com/transactions/league/reserve-list/2026/11) |
 
 ## Confirmed absences without enough baseline data
 
@@ -57,24 +61,24 @@ Wire impact = wire-only minus draft. Trade impact = all-moves minus wire-only, i
 ## Other zero-participation games left unchanged
 
 These are not classified as injuries; they may be healthy scratches or other absences.
-- Week 1: Josh Jacobs.
 - Week 1: Zach Charbonnet.
-- Week 2: Josh Jacobs.
+- Week 1: Josh Jacobs.
 - Week 2: Zach Charbonnet.
+- Week 2: Josh Jacobs.
+- Week 3: Zach Charbonnet.
 - Week 3: Josh Jacobs.
 - Week 3: Omar Cooper Jr..
-- Week 3: Zach Charbonnet.
 - Week 4: Josh Jacobs.
 - Week 4: Omar Cooper Jr..
 - Week 5: Josh Jacobs.
 - Week 5: Omar Cooper Jr..
 - Week 6: Josh Jacobs.
-- Week 9: De'Von Achane.
 - Week 9: Travis Etienne Jr..
+- Week 9: De'Von Achane.
 - Week 10: De'Von Achane.
 - Week 11: De'Von Achane.
-- Week 12: De'Von Achane.
 - Week 12: Davante Adams.
+- Week 12: De'Von Achane.
 
 ## Weekly impact
 
@@ -91,7 +95,7 @@ These are not classified as injuries; they may be healthy scratches or other abs
 | 9 | +29.30 | +25.28 | +36.38 | +36.54 |
 | 10 | +2.44 | +8.07 | +18.84 | +19.75 |
 | 11 | -0.08 | +7.54 | -2.94 | +11.96 |
-| 12 | +3.40 | +3.40 | +33.20 | +33.20 |
+| 12 | +3.40 | +23.31 | +20.40 | +44.99 |
 
 ## Week 1 adjusted optimal lineups
 
@@ -262,11 +266,11 @@ These are not classified as injuries; they may be healthy scratches or other abs
 
 | Slot | Wire-only player | Points | All-moves player | Points |
 |---|---|---:|---|---:|
-| QB | Kirk Cousins | 10.24 | Kirk Cousins | 10.24 |
+| QB | Kirk Cousins | 10.24 | Lamar Jackson | 16.02 |
 | RB | Braelon Allen | 7.90 | Braelon Allen | 7.90 |
 | RB | Quinshon Judkins | 7.60 | Kyren Williams | 14.50 |
-| WR | Luther Burden III | 6.00 | Luther Burden III | 6.00 |
-| WR | Chris Olave | 16.40 | Germie Bernard | 6.30 |
+| WR | Luther Burden III | 6.00 | Germie Bernard | 6.30 |
+| WR | Chris Olave | 16.40 | Puka Nacua | 20.13 |
 | TE | Chig Okonkwo | 6.80 | Harold Fannin Jr. | 10.90 |
 | FLEX | Antonio Williams | 5.20 | Travis Etienne Jr. | 9.40 |
 | FLEX | Zach Charbonnet | 8.50 | Chig Okonkwo | 6.80 |
@@ -276,6 +280,4 @@ These are not classified as injuries; they may be healthy scratches or other abs
 ## Source health
 
 Archived NFL injury reports and reserve transactions: `data/injury_evidence.json`.
-- Reserve archive pagination incomplete; retained verified rows only
-- Reserve archive pagination incomplete; retained verified rows only
-- https://www.nfl.com/transactions/league/reserve-list/2026/12: Missing reserve transaction table; https://www.nfl.com/transactions/league/reserve-list/2026/12: Missing reserve transaction table; Reserve archive pagination incomplete; retained verified rows only
+No retrieval errors this refresh.
