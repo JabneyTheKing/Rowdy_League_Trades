@@ -2873,7 +2873,7 @@
     },
     "2026-12": {
       "complete": true,
-      "fetched_at": "2026-12-02T19:53:37.197743+00:00",
+      "fetched_at": "2026-12-03T07:53:31.071304+00:00",
       "rows": [
         {
           "date": "2026-12-01",
@@ -2902,6 +2902,34 @@
           "name": "Ronnie Harrison",
           "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12",
           "team": "MIA"
+        },
+        {
+          "date": "2026-12-02",
+          "description": "Reserve/Injured",
+          "name": "Drew Lock",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12",
+          "team": "SEA"
+        },
+        {
+          "date": "2026-12-02",
+          "description": "Reserve/Injured",
+          "name": "Jalen Royals",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12",
+          "team": "KC"
+        },
+        {
+          "date": "2026-12-02",
+          "description": "Reserve/Injured",
+          "name": "Kenny Gainwell",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12",
+          "team": "TB"
+        },
+        {
+          "date": "2026-12-02",
+          "description": "Reserve/Injured",
+          "name": "Xavier Legette",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12",
+          "team": "CAR"
         }
       ],
       "sources": [
@@ -2910,7 +2938,7 @@
     }
   },
   "season": "2026",
-  "updated_at": "2026-12-02T19:53:38.155241+00:00",
+  "updated_at": "2026-12-03T07:53:35.497181+00:00",
   "weekly": {
     "1": {
       "complete": true,
@@ -8829,7 +8857,7 @@
     },
     "12": {
       "complete": true,
-      "fetched_at": "2026-12-02T19:53:38.154785+00:00",
+      "fetched_at": "2026-12-03T07:53:35.496787+00:00",
       "rows": [
         {
           "injury": "",
