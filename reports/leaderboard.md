@@ -1,6 +1,6 @@
 # Rowdy League Trades
 
-Updated 2026-12-03T07:53:17.619475+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 12.
+Updated 2026-12-04T08:03:53.687715+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 13.
 
 Player production includes bench points and continues after subsequent trades or drops. Each trade is a separate counterfactual: received minus sent over the same weeks. Repeated players can appear in multiple trades. This is a production leaderboard, not a complete dynasty-value ranking. Picks and FAAB remain listed but unvalued.
 
@@ -11,15 +11,15 @@ Player production includes bench points and continues after subsequent trades or
 | 1 | TheRealNoodleMan | Gibbs of War | +255.48 | 8 | 8 | Yes |
 | 2 | oneyjb | Bower's Inside Story | +169.48 | 7 | 7 | Yes |
 | 3 | RollnWithJesus | Breach & Touchdown | +133.68 | 6 | 6 | Yes |
-| 4 | krunky | Grand Theft Aubrey | +40.28 | 10 | 10 | Yes |
-| 5 | SethLL | Red Dead Zachdemption | +35.98 | 7 | 7 | Yes |
-| 6 | therealbulker | MidnightClub Rice Edition | +25.76 | 7 | 8 | Yes |
+| 4 | krunky | Grand Theft Aubrey | +57.78 | 10 | 10 | Yes |
+| 5 | SethLL | Red Dead Zachdemption | +33.98 | 7 | 7 | Yes |
+| 6 | therealbulker | MidnightClub Rice Edition | +18.86 | 7 | 8 | Yes |
 | 7 | DiscipleJack | JEFFERSON'S CREED | +8.00 | 1 | 1 | No |
 | 8 | AfootCoronet56 | Suicide Squad (the game) | -49.60 | 6 | 6 | Yes |
 | 9 | lfain20 | Mortal Kombat: DARTside | -66.28 | 5 | 5 | Yes |
-| 10 | JabneyTheKing | Josh Jacobs: Most Wanted | -101.40 | 11 | 12 | Yes |
-| 11 | Potatomain | The Lost Cause Fallacy | -137.90 | 6 | 6 | Yes |
-| 12 | Dawg2003 | The Windhelm Nords  | -313.48 | 7 | 7 | Yes |
+| 10 | JabneyTheKing | Josh Jacobs: Most Wanted | -99.40 | 11 | 12 | Yes |
+| 11 | Potatomain | The Lost Cause Fallacy | -155.40 | 6 | 6 | Yes |
+| 12 | Dawg2003 | The Windhelm Nords  | -306.58 | 7 | 7 | Yes |
 
 ### Trade 1397438171741986816
 
@@ -63,8 +63,8 @@ First scoring week: **1**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| krunky / Grand Theft Aubrey | Brian Thomas Jr. (42.60), Kenneth Walker III (183.40) | Emeka Egbuka (82.20), Rhamondre Stevenson (141.70) | 226.00 | 223.90 | +2.10 | scored |
-| Potatomain / The Lost Cause Fallacy | Emeka Egbuka (82.20), Rhamondre Stevenson (141.70) | Brian Thomas Jr. (42.60), Kenneth Walker III (183.40) | 223.90 | 226.00 | -2.10 | scored |
+| krunky / Grand Theft Aubrey | Brian Thomas Jr. (42.60), Kenneth Walker III (200.90) | Emeka Egbuka (82.20), Rhamondre Stevenson (141.70) | 243.50 | 223.90 | +19.60 | scored |
+| Potatomain / The Lost Cause Fallacy | Emeka Egbuka (82.20), Rhamondre Stevenson (141.70) | Brian Thomas Jr. (42.60), Kenneth Walker III (200.90) | 223.90 | 243.50 | -19.60 | scored |
 
 ### Trade 1408228309090742272
 
@@ -350,8 +350,8 @@ First scoring week: **7**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| therealbulker / MidnightClub Rice Edition | Jordan Mason (37.10) | Colby Parkinson (20.10) | 37.10 | 20.10 | +17.00 | scored |
-| Dawg2003 / The Windhelm Nords  | Colby Parkinson (20.10) | Jordan Mason (37.10) | 20.10 | 37.10 | -17.00 | scored |
+| therealbulker / MidnightClub Rice Edition | Jordan Mason (37.10) | Colby Parkinson (27.00) | 37.10 | 27.00 | +10.10 | scored |
+| Dawg2003 / The Windhelm Nords  | Colby Parkinson (27.00) | Jordan Mason (37.10) | 27.00 | 37.10 | -10.10 | scored |
 
 therealbulker picks received: 2027 round 11 (original roster 9). Value not included in points.
 
@@ -495,8 +495,8 @@ First scoring week: **12**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| JabneyTheKing / Josh Jacobs: Most Wanted | Kyren Williams (14.50) | — | 14.50 | 0.00 | +14.50 | scored |
-| SethLL / Red Dead Zachdemption | — | Kyren Williams (14.50) | 0.00 | 14.50 | -14.50 | scored |
+| JabneyTheKing / Josh Jacobs: Most Wanted | Kyren Williams (16.50) | — | 16.50 | 0.00 | +16.50 | scored |
+| SethLL / Red Dead Zachdemption | — | Kyren Williams (16.50) | 0.00 | 16.50 | -16.50 | scored |
 
 JabneyTheKing picks received: 2027 round 16 (original roster 10). Value not included in points.
 
@@ -590,3 +590,7 @@ krunky picks sent: 2027 round 10 (original roster 9). Value not included in poin
 SethLL picks received: 2027 round 10 (original roster 9). Value not included in points.
 
 SethLL picks sent: 2027 round 9 (original roster 10). Value not included in points.
+
+
+Week 13 is PARTIAL: available points only; totals are recalculated on every refresh, never appended.
+

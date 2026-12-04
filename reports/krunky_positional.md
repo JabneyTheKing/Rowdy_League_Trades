@@ -1,6 +1,6 @@
 # Krunky — Positional Value
 
-Updated 2026-12-03T07:53:17.619475+00:00. Through Week 12 (complete).
+Updated 2026-12-04T08:03:53.687715+00:00. Through Week 13 (PARTIAL; available scores and baselines will change).
 
 Weekly value = league fantasy points minus the average of that week’s top participating players at the same position. Pools: QB 12, RB 30, WR 42, TE 12, K 12, DEF 12. RB/WR depths allow for the two flex spots. Actual league scoring includes TE premium. Byes and missed games contribute zero, not a negative baseline. An active player scoring zero does receive the baseline deduction. Partial weeks are provisional. Negative values mean below this benchmark, not a negative real-life contribution. Picks/FAAB are unvalued.
 
@@ -8,14 +8,14 @@ Only eligible transactions since August 23 count. Trade and acquisition scoring 
 
 | Component | Raw net points | Positional net value |
 |---|---:|---:|
-| Trades | +40.28 | +251.35 |
-| **Total** | **+40.28** | **+251.35** |
+| Trades | +57.78 | +262.85 |
+| **Total** | **+57.78** | **+262.85** |
 
 ## Transactions
 
 | Move | Received / added | Sent / dropped | Raw net | Adjusted net | Status |
 |---|---|---|---:|---:|---|
-| Trade 1 | Brian Thomas Jr., Kenneth Walker III | Emeka Egbuka, Rhamondre Stevenson | +2.10 | +27.01 | scored |
+| Trade 1 | Brian Thomas Jr., Kenneth Walker III | Emeka Egbuka, Rhamondre Stevenson | +19.60 | +38.51 | scored |
 | Trade 2 | Marvin Harrison Jr. | Brian Thomas Jr. | +10.90 | +52.35 | scored |
 | Trade 3 | Colston Loveland, Amon-Ra St. Brown | Denzel Boston, Chase Brown | +70.50 | +58.07 | scored |
 | Trade 4 | Kyler Murray | Bryce Young | -52.12 | +36.08 | scored |
@@ -42,3 +42,4 @@ Only eligible transactions since August 23 count. Trade and acquisition scoring 
 | 10 | 26.39 (n=12) | 17.10 (n=30) | 14.15 (n=42) | 13.29 (n=12) | 11.67 (n=12) | 12.08 (n=12) |
 | 11 | 22.41 (n=12) | 14.04 (n=30) | 12.84 (n=42) | 13.72 (n=12) | 13.58 (n=12) | 10.67 (n=12) |
 | 12 | 21.58 (n=12) | 19.48 (n=30) | 13.74 (n=42) | 14.07 (n=12) | 12.67 (n=12) | 14.25 (n=12) |
+| 13 | 12.72 (n=2) | 6.00 (n=6) | 3.60 (n=10) | 3.91 (n=8) | 4.00 (n=3) | 6.00 (n=2) |

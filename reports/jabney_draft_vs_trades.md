@@ -1,6 +1,6 @@
 # Jabney — Draft vs. Trades
 
-Updated 2026-12-03T07:53:17.619475+00:00. Through Week 12 (complete).
+Updated 2026-12-04T08:03:53.687715+00:00. Through Week 13 (PARTIAL; available scores and baselines will change).
 ## Temporary waiver coverage
 
 Use rostered players with recorded game participation first. Fill remaining legal slots with a temporary waiver estimate: the mean of the five highest-scoring available players at that position that week (fewer if fewer exist). Availability is reconstructed from the draft and completed league transactions: unowned at the first NFL game's calendar-day start, clear of the league's drop-to-waiver delay, and not acquired by any team during that NFL week. Exclude players already in the hypothetical roster. Multiple replacement slots use distinct candidates from that sample, each valued at the sample mean; a sample player cannot cover two slots. Use actual league scoring, not top-12/24 starter averages. Replacements do not persist to future weeks or count as real transactions. This is a hindsight, optimistic pickup assumption, not guaranteed claim success or a forecast. Nonparticipation can reflect injury, bye or another absence; no injury diagnosis is inferred. No auto-upgrade for a participating starter who scored poorly. Partial weeks get no replacement estimates until complete. All roster scenarios use this same rule. No cap/FAAB constraints or changes to other managers' choices are simulated.
@@ -23,8 +23,9 @@ Each week compares two hindsight-optimal legal starting lineups using raw league
 | 9 | 135.26 | 160.00 | +24.74 |
 | 10 | 111.64 | 109.02 | -2.62 |
 | 11 | 100.94 | 115.46 | +14.52 |
-| 12 | 68.64 | 100.40 | +31.76 |
-| **Total** | **1401.50** | **1478.94** | **+77.44** |
+| 12 | 68.64 | 92.29 | +23.65 |
+| 13 | 0.00 | 2.00 | +2.00 |
+| **Total** | **1401.50** | **1472.83** | **+71.33** |
 
 ## Original drafted roster
 
@@ -188,13 +189,27 @@ Quinshon Judkins, Luther Burden III, Tyler Loop, Omar Cooper Jr., Jadarian Price
 
 | Slot | Drafted player | Points | Trade-adjusted player | Points |
 |---|---|---:|---|---:|
-| QB | Josh Allen | 5.54 | Waiver cover (QB) | 19.84 |
+| QB | Josh Allen | 5.54 | Waiver cover (QB) | 14.39 |
 | RB | Quinshon Judkins | 7.60 | Travis Etienne Jr. | 9.40 |
 | RB | Jadarian Price | 3.90 | Kyren Williams | 14.50 |
 | WR | Luther Burden III | 6.00 | Luther Burden III | 6.00 |
 | WR | Ja'Marr Chase | 2.00 | Germie Bernard | 6.30 |
 | TE | Kenyon Sadiq | 2.90 | Harold Fannin Jr. | 10.90 |
 | FLEX | Chris Olave | 16.40 | Breece Hall | 2.30 |
-| FLEX | Zach Charbonnet | 8.50 | Waiver cover (WR) | 15.36 |
+| FLEX | Zach Charbonnet | 8.50 | Waiver cover (WR) | 12.70 |
 | K | Waiver cover (K) | 12.80 | Waiver cover (K) | 12.80 |
 | DEF | Houston Texans | 3.00 | Houston Texans | 3.00 |
+## Week 13 optimal lineups
+
+| Slot | Drafted player | Points | Trade-adjusted player | Points |
+|---|---|---:|---|---:|
+| QB | Josh Allen | 0.00 | Lamar Jackson | 0.00 |
+| RB | Quinshon Judkins | 0.00 | Josh Jacobs | 0.00 |
+| RB | Jadarian Price | 0.00 | Kyren Williams | 2.00 |
+| WR | Luther Burden III | 0.00 | Luther Burden III | 0.00 |
+| WR | Omar Cooper Jr. | 0.00 | Germie Bernard | 0.00 |
+| TE | Kenyon Sadiq | 0.00 | Harold Fannin Jr. | 0.00 |
+| FLEX | Davante Adams | 0.00 | Omar Cooper Jr. | 0.00 |
+| FLEX | Josh Jacobs | 0.00 | A.J. Brown | 0.00 |
+| K | Tyler Loop | 0.00 | Tyler Loop | 0.00 |
+| DEF | Houston Texans | 0.00 | Houston Texans | 0.00 |

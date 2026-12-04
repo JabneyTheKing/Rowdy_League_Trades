@@ -1,6 +1,6 @@
 # Jabney — Injury-Adjusted Team Impact
 
-Updated 2026-12-03T07:53:17.619475+00:00; through Week 12.
+Updated 2026-12-04T08:03:53.687715+00:00; through Week 13.
 ## Temporary waiver coverage
 
 Use rostered players with recorded game participation first. Fill remaining legal slots with a temporary waiver estimate: the mean of the five highest-scoring available players at that position that week (fewer if fewer exist). Availability is reconstructed from the draft and completed league transactions: unowned at the first NFL game's calendar-day start, clear of the league's drop-to-waiver delay, and not acquired by any team during that NFL week. Exclude players already in the hypothetical roster. Multiple replacement slots use distinct candidates from that sample, each valued at the sample mean; a sample player cannot cover two slots. Use actual league scoring, not top-12/24 starter averages. Replacements do not persist to future weeks or count as real transactions. This is a hindsight, optimistic pickup assumption, not guaranteed claim success or a forecast. Nonparticipation can reflect injury, bye or another absence; no injury diagnosis is inferred. No auto-upgrade for a participating starter who scored poorly. Partial weeks get no replacement estimates until complete. All roster scenarios use this same rule. No cap/FAAB constraints or changes to other managers' choices are simulated.
@@ -16,9 +16,9 @@ Wire impact = wire-only minus draft. Trade impact = all-moves minus wire-only, i
 
 | Metric | Actual | Injury-adjusted estimate | Adjustment |
 |---|---:|---:|---:|
-| Trade Impact | +26.46 | +55.42 | +28.96 |
+| Trade Impact | +28.46 | +57.42 | +28.96 |
 | Wire Impact | +118.30 | +134.84 | +16.54 |
-| Total Impact | +144.76 | +190.26 | +45.50 |
+| Total Impact | +146.76 | +192.26 | +45.50 |
 
 ## Estimated absences
 
@@ -77,8 +77,9 @@ These are not classified as injuries; they may be healthy scratches or other abs
 - Week 9: Travis Etienne Jr..
 - Week 10: De'Von Achane.
 - Week 11: De'Von Achane.
-- Week 12: De'Von Achane.
 - Week 12: Davante Adams.
+- Week 12: De'Von Achane.
+- Week 13: Davante Adams.
 
 ## Weekly impact
 
@@ -96,6 +97,7 @@ These are not classified as injuries; they may be healthy scratches or other abs
 | 10 | +2.44 | +8.07 | +18.84 | +19.75 |
 | 11 | -0.08 | +7.54 | -2.94 | +11.96 |
 | 12 | +3.40 | +23.31 | +20.40 | +44.99 |
+| 13 | +2.00 | +2.00 | +2.00 | +2.00 |
 
 ## Week 1 adjusted optimal lineups
 
@@ -276,6 +278,21 @@ These are not classified as injuries; they may be healthy scratches or other abs
 | FLEX | Zach Charbonnet | 8.50 | Chig Okonkwo | 6.80 |
 | K | Spencer Shrader | 14.00 | Spencer Shrader | 14.00 |
 | DEF | Houston Texans | 3.00 | Houston Texans | 3.00 |
+
+## Week 13 adjusted optimal lineups
+
+| Slot | Wire-only player | Points | All-moves player | Points |
+|---|---|---:|---|---:|
+| QB | Kirk Cousins | 0.00 | Kirk Cousins | 0.00 |
+| RB | Braelon Allen | 0.00 | Braelon Allen | 0.00 |
+| RB | Quinshon Judkins | 0.00 | Kyren Williams | 2.00 |
+| WR | Luther Burden III | 0.00 | Luther Burden III | 0.00 |
+| WR | Antonio Williams | 0.00 | Germie Bernard | 0.00 |
+| TE | Kenyon Sadiq | 0.00 | Harold Fannin Jr. | 0.00 |
+| FLEX | Jadarian Price | 0.00 | Antonio Williams | 0.00 |
+| FLEX | Keenan Allen | 0.00 | Keenan Allen | 0.00 |
+| K | Spencer Shrader | 0.00 | Spencer Shrader | 0.00 |
+| DEF | Houston Texans | 0.00 | Houston Texans | 0.00 |
 
 ## Source health
 

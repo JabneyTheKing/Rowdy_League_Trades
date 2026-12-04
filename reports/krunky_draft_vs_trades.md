@@ -1,6 +1,6 @@
 # Krunky — Draft vs. Trades
 
-Updated 2026-12-03T07:53:17.619475+00:00. Through Week 12 (complete).
+Updated 2026-12-04T08:03:53.687715+00:00. Through Week 13 (PARTIAL; available scores and baselines will change).
 ## Temporary waiver coverage
 
 Use rostered players with recorded game participation first. Fill remaining legal slots with a temporary waiver estimate: the mean of the five highest-scoring available players at that position that week (fewer if fewer exist). Availability is reconstructed from the draft and completed league transactions: unowned at the first NFL game's calendar-day start, clear of the league's drop-to-waiver delay, and not acquired by any team during that NFL week. Exclude players already in the hypothetical roster. Multiple replacement slots use distinct candidates from that sample, each valued at the sample mean; a sample player cannot cover two slots. Use actual league scoring, not top-12/24 starter averages. Replacements do not persist to future weeks or count as real transactions. This is a hindsight, optimistic pickup assumption, not guaranteed claim success or a forecast. Nonparticipation can reflect injury, bye or another absence; no injury diagnosis is inferred. No auto-upgrade for a participating starter who scored poorly. Partial weeks get no replacement estimates until complete. All roster scenarios use this same rule. No cap/FAAB constraints or changes to other managers' choices are simulated.
@@ -23,8 +23,9 @@ Each week compares two hindsight-optimal legal starting lineups using raw league
 | 9 | 121.36 | 144.56 | +23.20 |
 | 10 | 137.87 | 124.27 | -13.60 |
 | 11 | 126.64 | 122.14 | -4.50 |
-| 12 | 209.40 | 203.50 | -5.90 |
-| **Total** | **1708.75** | **1820.09** | **+111.34** |
+| 12 | 208.40 | 202.50 | -5.90 |
+| 13 | 6.40 | 23.90 | +17.50 |
+| **Total** | **1714.15** | **1842.99** | **+128.84** |
 
 ## Original drafted roster
 
@@ -197,4 +198,18 @@ Chris Rodriguez Jr., Brandon Aubrey, Caleb Williams, Malik Nabers, Jalen Coker, 
 | FLEX | Jonathan Taylor | 31.40 | D'Andre Swift | 25.70 |
 | FLEX | Rhamondre Stevenson | 40.00 | Jaxon Smith-Njigba | 23.30 |
 | K | Brandon Aubrey | 9.00 | Brandon Aubrey | 9.00 |
-| DEF | Waiver cover (DEF) | 12.60 | Waiver cover (DEF) | 12.60 |
+| DEF | Waiver cover (DEF) | 11.60 | Waiver cover (DEF) | 11.60 |
+## Week 13 optimal lineups
+
+| Slot | Drafted player | Points | Trade-adjusted player | Points |
+|---|---|---:|---|---:|
+| QB | Caleb Williams | 0.00 | Caleb Williams | 0.00 |
+| RB | Chris Rodriguez Jr. | 0.00 | Chris Rodriguez Jr. | 0.00 |
+| RB | Jonathan Taylor | 0.00 | Kenneth Walker III | 17.50 |
+| WR | Malik Nabers | 0.00 | Marvin Harrison Jr. | 0.00 |
+| WR | Jalen Coker | 0.00 | Malik Nabers | 0.00 |
+| TE | Travis Kelce | 6.40 | Travis Kelce | 6.40 |
+| FLEX | Jayden Higgins | 0.00 | Jalen Coker | 0.00 |
+| FLEX | Emeka Egbuka | 0.00 | Jayden Higgins | 0.00 |
+| K | Brandon Aubrey | 0.00 | Brandon Aubrey | 0.00 |
+| DEF | Empty slot | 0.00 | Empty slot | 0.00 |
