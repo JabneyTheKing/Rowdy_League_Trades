@@ -1,6 +1,6 @@
 # Krunky — Team Impact
 
-Updated 2026-12-06T20:44:20.744013+00:00. Through Week 13 (PARTIAL).
+Updated 2026-12-07T08:38:14.791620+00:00. Through Week 13 (PARTIAL).
 ## Temporary waiver coverage
 
 Use rostered players with recorded game participation first. Fill remaining legal slots with a temporary waiver estimate: the mean of the five highest-scoring available players at that position that week (fewer if fewer exist). Availability is reconstructed from the draft and completed league transactions: unowned at the first NFL game's calendar-day start, clear of the league's drop-to-waiver delay, and not acquired by any team during that NFL week. Exclude players already in the hypothetical roster. Multiple replacement slots use distinct candidates from that sample, each valued at the sample mean; a sample player cannot cover two slots. Use actual league scoring, not top-12/24 starter averages. Replacements do not persist to future weeks or count as real transactions. This is a hindsight, optimistic pickup assumption, not guaranteed claim success or a forecast. Nonparticipation can reflect injury, bye or another absence; no injury diagnosis is inferred. No auto-upgrade for a participating starter who scored poorly. Partial weeks get no replacement estimates until complete. All roster scenarios use this same rule. No cap/FAAB constraints or changes to other managers' choices are simulated.
@@ -14,18 +14,18 @@ Each week optimizes the legal starting lineup for four roster scenarios, using t
 
 | Scenario | Cumulative optimal points |
 |---|---:|
-| Original draft | 1752.79 |
-| Draft + trades only | 1875.33 |
-| Draft + waiver / FA moves only | 1747.94 |
-| All moves (weekly team) | 1829.82 |
+| Original draft | 1800.11 |
+| Draft + trades only | 1908.55 |
+| Draft + waiver / FA moves only | 1777.86 |
+| All moves (weekly team) | 1839.14 |
 
 | Attribution | Improvement |
 |---|---:|
-| Waiver / FA baseline impact | -4.85 |
-| Trade impact with wire moves held fixed | +81.88 |
-| **Total improvement** | **+77.03** |
-| Trades-only effect (reference, not additive) | +122.54 |
-| Trade / wire interaction (included in trade impact) | -40.66 |
+| Waiver / FA baseline impact | -22.25 |
+| Trade impact with wire moves held fixed | +61.28 |
+| **Total improvement** | **+39.03** |
+| Trades-only effect (reference, not additive) | +108.44 |
+| Trade / wire interaction (included in trade impact) | -47.16 |
 
 | Week | Draft | Trades only | Wire only | All moves | Wire impact | Trade impact | Total gain |
 |---:|---:|---:|---:|---:|---:|---:|---:|
@@ -41,7 +41,7 @@ Each week optimizes the legal starting lineup for four roster scenarios, using t
 | 10 | 137.87 | 124.27 | 160.04 | 138.34 | 22.17 | -21.70 | 0.47 |
 | 11 | 126.64 | 122.14 | 121.26 | 112.14 | -5.38 | -9.12 | -14.50 |
 | 12 | 208.40 | 202.50 | 187.70 | 183.10 | -20.70 | -4.60 | -25.30 |
-| 13 | 45.04 | 56.24 | 55.74 | 66.94 | 10.70 | 11.20 | 21.90 |
+| 13 | 92.36 | 89.46 | 85.66 | 76.26 | -6.70 | -9.40 | -16.10 |
 
 ## Current roster inventory
 
@@ -223,13 +223,13 @@ Replaying completed eligible moves from the draft matches this live roster.
 
 | Slot | Wire-only player | Points | All-moves player | Points |
 |---|---|---:|---|---:|
-| QB | Caleb Williams | 15.04 | Caleb Williams | 15.04 |
-| RB | Ollie Gordon II | 0.00 | D'Andre Swift | 1.80 |
-| RB | Chase Brown | 7.50 | Kenneth Walker III | 17.50 |
-| WR | Malik Nabers | 3.70 | Adonai Mitchell | 0.00 |
-| WR | Emeka Egbuka | 7.30 | Malik Nabers | 3.70 |
+| QB | Caleb Williams | 21.16 | Caleb Williams | 21.16 |
+| RB | Rhamondre Stevenson | 13.60 | D'Andre Swift | 3.50 |
+| RB | Chase Brown | 8.30 | Kenneth Walker III | 17.50 |
+| WR | Emeka Egbuka | 8.20 | Malik Nabers | 3.70 |
+| WR | DJ Moore | 5.50 | Jalen Coker | 1.50 |
 | TE | Travis Kelce | 6.40 | Travis Kelce | 6.40 |
-| FLEX | Malachi Fields | 3.40 | Malachi Fields | 3.40 |
-| FLEX | Denzel Boston | 2.40 | Amon-Ra St. Brown | 9.10 |
+| FLEX | Ollie Gordon II | 4.60 | Malachi Fields | 3.40 |
+| FLEX | DK Metcalf | 7.90 | Amon-Ra St. Brown | 9.10 |
 | K | Brandon Aubrey | 0.00 | Brandon Aubrey | 0.00 |
 | DEF | Tampa Bay Buccaneers | 10.00 | Tampa Bay Buccaneers | 10.00 |

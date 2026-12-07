@@ -1,6 +1,6 @@
 # Rowdy League Trades
 
-Updated 2026-12-06T20:44:20.744013+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 13.
+Updated 2026-12-07T08:38:14.791620+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 13.
 
 Player production includes bench points and continues after subsequent trades or drops. Each trade is a separate counterfactual: received minus sent over the same weeks. Repeated players can appear in multiple trades. This is a production leaderboard, not a complete dynasty-value ranking. Picks and FAAB remain listed but unvalued.
 
@@ -14,7 +14,7 @@ First scoring week: **1**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| Potatomain / The Lost Cause Fallacy | Emeka Egbuka (89.50), Rhamondre Stevenson (141.70) | Brian Thomas Jr. (42.60), Kenneth Walker III (200.90) | 231.20 | 243.50 | -12.30 | scored |
+| Potatomain / The Lost Cause Fallacy | Emeka Egbuka (90.40), Rhamondre Stevenson (155.30) | Brian Thomas Jr. (42.60), Kenneth Walker III (200.90) | 245.70 | 243.50 | +2.20 | scored |
 
 ### Trade 1410130087235375104
 
@@ -22,7 +22,7 @@ First scoring week: **4**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| Potatomain / The Lost Cause Fallacy | Aaron Jones Sr. (78.00), Chris Olave (93.40) | Saquon Barkley (49.90), Jameson Williams (112.60) | 171.40 | 162.50 | +8.90 | scored |
+| Potatomain / The Lost Cause Fallacy | Aaron Jones Sr. (93.80), Chris Olave (93.40) | Saquon Barkley (73.20), Jameson Williams (112.20) | 187.20 | 185.40 | +1.80 | scored |
 
 ### Trade 1412618520205746176
 
@@ -30,7 +30,7 @@ First scoring week: **5**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| Potatomain / The Lost Cause Fallacy | Quinshon Judkins (70.40), Jaxon Smith-Njigba (146.30) | James Cook III (135.80), Chris Olave (77.80) | 216.70 | 213.60 | +3.10 | scored |
+| Potatomain / The Lost Cause Fallacy | Quinshon Judkins (71.90), Jaxon Smith-Njigba (146.30) | James Cook III (149.10), Chris Olave (77.80) | 218.20 | 226.90 | -8.70 | scored |
 
 ### Trade 1413329747487772672
 
@@ -38,7 +38,7 @@ First scoring week: **5**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| Potatomain / The Lost Cause Fallacy | Jaylen Warren (94.20), Puka Nacua (105.50) | Aaron Jones Sr. (63.20), Jaxon Smith-Njigba (146.30) | 199.70 | 209.50 | -9.80 | scored |
+| Potatomain / The Lost Cause Fallacy | Jaylen Warren (104.40), Puka Nacua (105.50) | Aaron Jones Sr. (79.00), Jaxon Smith-Njigba (146.30) | 209.90 | 225.30 | -15.40 | scored |
 
 ### Trade 1418087545975111680
 
@@ -58,7 +58,7 @@ First scoring week: **7**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| Potatomain / The Lost Cause Fallacy | Christian Watson (83.20) | Tee Higgins (94.40), Jaylen Warren (51.60) | 83.20 | 146.00 | -62.80 | scored |
+| Potatomain / The Lost Cause Fallacy | Christian Watson (86.10) | Tee Higgins (94.40), Jaylen Warren (61.80) | 86.10 | 156.20 | -70.10 | scored |
 
 Potatomain picks received: 2027 round 12 (original roster 7), 2027 round 5 (original roster 7). Value not included in points.
 

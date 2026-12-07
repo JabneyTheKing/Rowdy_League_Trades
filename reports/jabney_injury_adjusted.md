@@ -1,6 +1,6 @@
 # Jabney — Injury-Adjusted Team Impact
 
-Updated 2026-12-06T20:44:20.744013+00:00; through Week 13.
+Updated 2026-12-07T08:38:14.791620+00:00; through Week 13.
 ## Temporary waiver coverage
 
 Use rostered players with recorded game participation first. Fill remaining legal slots with a temporary waiver estimate: the mean of the five highest-scoring available players at that position that week (fewer if fewer exist). Availability is reconstructed from the draft and completed league transactions: unowned at the first NFL game's calendar-day start, clear of the league's drop-to-waiver delay, and not acquired by any team during that NFL week. Exclude players already in the hypothetical roster. Multiple replacement slots use distinct candidates from that sample, each valued at the sample mean; a sample player cannot cover two slots. Use actual league scoring, not top-12/24 starter averages. Replacements do not persist to future weeks or count as real transactions. This is a hindsight, optimistic pickup assumption, not guaranteed claim success or a forecast. Nonparticipation can reflect injury, bye or another absence; no injury diagnosis is inferred. No auto-upgrade for a participating starter who scored poorly. Partial weeks get no replacement estimates until complete. All roster scenarios use this same rule. No cap/FAAB constraints or changes to other managers' choices are simulated.
@@ -16,9 +16,9 @@ Wire impact = wire-only minus draft. Trade impact = all-moves minus wire-only, i
 
 | Metric | Actual | Injury-adjusted estimate | Adjustment |
 |---|---:|---:|---:|
-| Trade Impact | +21.06 | +50.02 | +28.96 |
-| Wire Impact | +132.40 | +148.94 | +16.54 |
-| Total Impact | +153.46 | +198.96 | +45.50 |
+| Trade Impact | +17.86 | +46.82 | +28.96 |
+| Wire Impact | +143.60 | +160.14 | +16.54 |
+| Total Impact | +161.46 | +206.96 | +45.50 |
 
 ## Estimated absences
 
@@ -61,25 +61,26 @@ Wire impact = wire-only minus draft. Trade impact = all-moves minus wire-only, i
 ## Other zero-participation games left unchanged
 
 These are not classified as injuries; they may be healthy scratches or other absences.
-- Week 1: Zach Charbonnet.
 - Week 1: Josh Jacobs.
-- Week 2: Zach Charbonnet.
+- Week 1: Zach Charbonnet.
 - Week 2: Josh Jacobs.
+- Week 2: Zach Charbonnet.
+- Week 3: Josh Jacobs.
 - Week 3: Omar Cooper Jr..
 - Week 3: Zach Charbonnet.
-- Week 3: Josh Jacobs.
-- Week 4: Omar Cooper Jr..
 - Week 4: Josh Jacobs.
-- Week 5: Omar Cooper Jr..
+- Week 4: Omar Cooper Jr..
 - Week 5: Josh Jacobs.
+- Week 5: Omar Cooper Jr..
 - Week 6: Josh Jacobs.
 - Week 9: Travis Etienne Jr..
 - Week 9: De'Von Achane.
 - Week 10: De'Von Achane.
 - Week 11: De'Von Achane.
-- Week 12: Davante Adams.
 - Week 12: De'Von Achane.
+- Week 12: Davante Adams.
 - Week 13: Daniel Jones.
+- Week 13: De'Von Achane.
 - Week 13: Davante Adams.
 
 ## Weekly impact
@@ -98,7 +99,7 @@ These are not classified as injuries; they may be healthy scratches or other abs
 | 10 | +2.44 | +8.07 | +18.84 | +19.75 |
 | 11 | -0.08 | +7.54 | -2.94 | +11.96 |
 | 12 | +3.40 | +23.31 | +20.40 | +44.99 |
-| 13 | -5.40 | -5.40 | +8.70 | +8.70 |
+| 13 | -8.60 | -8.60 | +16.70 | +16.70 |
 
 ## Week 1 adjusted optimal lineups
 
@@ -284,16 +285,16 @@ These are not classified as injuries; they may be healthy scratches or other abs
 
 | Slot | Wire-only player | Points | All-moves player | Points |
 |---|---|---:|---|---:|
-| QB | Kirk Cousins | 0.00 | Kirk Cousins | 0.00 |
-| RB | Quinshon Judkins | 7.90 | Josh Jacobs | 7.80 |
-| RB | Josh Jacobs | 7.80 | Kyren Williams | 2.00 |
-| WR | Keenan Allen | 12.40 | Luther Burden III | 4.90 |
-| WR | Ja'Marr Chase | 22.00 | Keenan Allen | 12.40 |
-| TE | Chig Okonkwo | 1.70 | Harold Fannin Jr. | 11.10 |
-| FLEX | Luther Burden III | 4.90 | Travis Etienne Jr. | 12.80 |
-| FLEX | Chris Olave | 1.40 | Chig Okonkwo | 1.70 |
+| QB | Kirk Cousins | 22.68 | Kirk Cousins | 22.68 |
+| RB | Quinshon Judkins | 9.40 | Josh Jacobs | 9.20 |
+| RB | Josh Jacobs | 9.20 | Travis Etienne Jr. | 12.90 |
+| WR | Keenan Allen | 19.40 | Luther Burden III | 6.00 |
+| WR | Ja'Marr Chase | 23.20 | Keenan Allen | 19.40 |
+| TE | Chig Okonkwo | 3.20 | Harold Fannin Jr. | 11.10 |
+| FLEX | Luther Burden III | 6.00 | Chig Okonkwo | 3.20 |
+| FLEX | Jordan Addison | 4.10 | Jordan Addison | 4.10 |
 | K | Spencer Shrader | 0.00 | Spencer Shrader | 0.00 |
-| DEF | Houston Texans | 0.00 | Houston Texans | 0.00 |
+| DEF | Houston Texans | 6.00 | Houston Texans | 6.00 |
 
 ## Source health
 

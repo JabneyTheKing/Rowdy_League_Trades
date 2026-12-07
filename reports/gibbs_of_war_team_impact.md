@@ -1,6 +1,6 @@
 # Gibbs of War — Team Impact
 
-Updated 2026-12-06T20:44:20.744013+00:00. Through Week 13 (PARTIAL).
+Updated 2026-12-07T08:38:14.791620+00:00. Through Week 13 (PARTIAL).
 ## Temporary waiver coverage
 
 Use rostered players with recorded game participation first. Fill remaining legal slots with a temporary waiver estimate: the mean of the five highest-scoring available players at that position that week (fewer if fewer exist). Availability is reconstructed from the draft and completed league transactions: unowned at the first NFL game's calendar-day start, clear of the league's drop-to-waiver delay, and not acquired by any team during that NFL week. Exclude players already in the hypothetical roster. Multiple replacement slots use distinct candidates from that sample, each valued at the sample mean; a sample player cannot cover two slots. Use actual league scoring, not top-12/24 starter averages. Replacements do not persist to future weeks or count as real transactions. This is a hindsight, optimistic pickup assumption, not guaranteed claim success or a forecast. Nonparticipation can reflect injury, bye or another absence; no injury diagnosis is inferred. No auto-upgrade for a participating starter who scored poorly. Partial weeks get no replacement estimates until complete. All roster scenarios use this same rule. No cap/FAAB constraints or changes to other managers' choices are simulated.
@@ -14,18 +14,18 @@ Each week optimizes the legal starting lineup for four roster scenarios, using t
 
 | Scenario | Cumulative optimal points |
 |---|---:|
-| Original draft | 1530.43 |
-| Draft + trades only | 1886.02 |
-| Draft + waiver / FA moves only | 1603.64 |
-| All moves (weekly team) | 1924.14 |
+| Original draft | 1543.07 |
+| Draft + trades only | 1917.82 |
+| Draft + waiver / FA moves only | 1616.56 |
+| All moves (weekly team) | 1955.94 |
 
 | Attribution | Improvement |
 |---|---:|
-| Waiver / FA baseline impact | +73.21 |
-| Trade impact with wire moves held fixed | +320.50 |
-| **Total improvement** | **+393.71** |
-| Trades-only effect (reference, not additive) | +355.59 |
-| Trade / wire interaction (included in trade impact) | -35.09 |
+| Waiver / FA baseline impact | +73.49 |
+| Trade impact with wire moves held fixed | +339.38 |
+| **Total improvement** | **+412.87** |
+| Trades-only effect (reference, not additive) | +374.75 |
+| Trade / wire interaction (included in trade impact) | -35.37 |
 
 | Week | Draft | Trades only | Wire only | All moves | Wire impact | Trade impact | Total gain |
 |---:|---:|---:|---:|---:|---:|---:|---:|
@@ -41,7 +41,7 @@ Each week optimizes the legal starting lineup for four roster scenarios, using t
 | 10 | 134.56 | 170.07 | 143.36 | 172.96 | 8.80 | 29.60 | 38.40 |
 | 11 | 111.64 | 180.60 | 98.24 | 167.20 | -13.40 | 68.96 | 55.56 |
 | 12 | 166.79 | 208.54 | 165.02 | 197.14 | -1.77 | 32.12 | 30.35 |
-| 13 | 59.12 | 63.20 | 94.98 | 90.44 | 35.86 | -4.54 | 31.32 |
+| 13 | 71.76 | 95.00 | 107.90 | 122.24 | 36.14 | 14.34 | 50.48 |
 
 ## Current roster inventory
 
@@ -223,13 +223,13 @@ Replaying completed eligible moves from the draft matches this live roster.
 
 | Slot | Wire-only player | Points | All-moves player | Points |
 |---|---|---:|---|---:|
-| QB | Cam Ward | 25.88 | Matthew Stafford | 10.24 |
-| RB | Woody Marks | 0.00 | Bucky Irving | 16.40 |
-| RB | Kyle Monangai | 5.50 | Woody Marks | 0.00 |
+| QB | Cam Ward | 26.10 | Matthew Stafford | 10.24 |
+| RB | Woody Marks | 6.90 | Bucky Irving | 19.30 |
+| RB | Kyle Monangai | 7.30 | Kyle Monangai | 7.30 |
 | WR | Jordyn Tyson | 4.80 | Jordyn Tyson | 4.80 |
-| WR | Makai Lemon | 0.00 | KC Concepcion Jr. | 15.50 |
-| TE | Sam LaPorta | 5.30 | Trey McBride | 0.00 |
-| FLEX | KC Concepcion Jr. | 15.50 | Kyle Monangai | 5.50 |
+| WR | Makai Lemon | 3.60 | KC Concepcion Jr. | 15.90 |
+| TE | Sam LaPorta | 5.30 | Trey McBride | 13.40 |
+| FLEX | KC Concepcion Jr. | 15.90 | James Cook III | 13.30 |
 | FLEX | Jahmyr Gibbs | 21.00 | Jahmyr Gibbs | 21.00 |
 | K | Chase McLaughlin | 10.00 | Chase McLaughlin | 10.00 |
 | DEF | Kansas City Chiefs | 7.00 | Kansas City Chiefs | 7.00 |
