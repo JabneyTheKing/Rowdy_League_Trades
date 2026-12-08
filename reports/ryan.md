@@ -1,6 +1,6 @@
 # Rowdy League Trades
 
-Updated 2026-12-07T08:38:14.791620+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 13.
+Updated 2026-12-08T02:21:26.523822+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 13.
 
 Player production includes bench points and continues after subsequent trades or drops. Each trade is a separate counterfactual: received minus sent over the same weeks. Repeated players can appear in multiple trades. This is a production leaderboard, not a complete dynasty-value ranking. Picks and FAAB remain listed but unvalued.
 
@@ -30,7 +30,7 @@ First scoring week: **5**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| Potatomain / The Lost Cause Fallacy | Quinshon Judkins (71.90), Jaxon Smith-Njigba (146.30) | James Cook III (149.10), Chris Olave (77.80) | 218.20 | 226.90 | -8.70 | scored |
+| Potatomain / The Lost Cause Fallacy | Quinshon Judkins (71.90), Jaxon Smith-Njigba (147.60) | James Cook III (149.10), Chris Olave (77.80) | 219.50 | 226.90 | -7.40 | scored |
 
 ### Trade 1413329747487772672
 
@@ -38,7 +38,7 @@ First scoring week: **5**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| Potatomain / The Lost Cause Fallacy | Jaylen Warren (104.40), Puka Nacua (105.50) | Aaron Jones Sr. (79.00), Jaxon Smith-Njigba (146.30) | 209.90 | 225.30 | -15.40 | scored |
+| Potatomain / The Lost Cause Fallacy | Jaylen Warren (104.40), Puka Nacua (105.50) | Aaron Jones Sr. (79.00), Jaxon Smith-Njigba (147.60) | 209.90 | 226.60 | -16.70 | scored |
 
 ### Trade 1418087545975111680
 

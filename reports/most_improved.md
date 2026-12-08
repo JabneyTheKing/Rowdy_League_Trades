@@ -1,23 +1,23 @@
 # Most Improved
 
-Updated 2026-12-07T08:38:14.791620+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 13.
+Updated 2026-12-08T02:21:26.523822+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 13.
 
 Most Improved Score = trade +/- + net waiver improvement + net free-agent improvement. For an add/drop transaction, acquisition improvement is added-player production minus dropped-player production over the added player's ownership window. Standalone drops are ignored. Bench points count. All components use the same August 23 transaction cutoff.
 
 | Rank | Manager | Team | Trade +/- | Waivers | Free agents | Most Improved Score |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | TheRealNoodleMan | Gibbs of War | +263.42 | 31.28 | 117.58 | +412.28 |
-| 2 | DiscipleJack | JEFFERSON'S CREED | +42.40 | 126.22 | 135.62 | +304.24 |
-| 3 | lfain20 | Mortal Kombat: DARTside | -60.28 | 114.12 | 221.68 | +275.52 |
-| 4 | RollnWithJesus | Breach & Touchdown | +158.18 | -11.20 | 114.90 | +261.88 |
-| 5 | JabneyTheKing | Josh Jacobs: Most Wanted | -131.28 | 217.20 | 136.44 | +222.36 |
-| 6 | AfootCoronet56 | Suicide Squad (the game) | +8.98 | 34.00 | 136.56 | +179.54 |
-| 7 | Potatomain | The Lost Cause Fallacy | -145.40 | 99.90 | 196.70 | +151.20 |
-| 8 | SethLL | Red Dead Zachdemption | +17.46 | -0.84 | 103.82 | +120.44 |
-| 9 | oneyjb | Bower's Inside Story | +147.34 | -131.32 | 93.12 | +109.14 |
-| 10 | therealbulker | MidnightClub Rice Edition | +38.96 | 39.80 | 24.62 | +103.38 |
-| 11 | krunky | Grand Theft Aubrey | +6.48 | 61.72 | -24.32 | +43.88 |
-| 12 | Dawg2003 | The Windhelm Nords  | -346.26 | 115.70 | 197.50 | -33.06 |
+| 1 | TheRealNoodleMan | Gibbs of War | +271.18 | 30.38 | 117.58 | +419.14 |
+| 2 | lfain20 | Mortal Kombat: DARTside | -41.08 | 114.12 | 221.68 | +294.72 |
+| 3 | DiscipleJack | JEFFERSON'S CREED | +25.00 | 126.22 | 125.12 | +276.34 |
+| 4 | RollnWithJesus | Breach & Touchdown | +158.48 | -11.20 | 111.90 | +259.18 |
+| 5 | JabneyTheKing | Josh Jacobs: Most Wanted | -150.48 | 217.20 | 136.44 | +203.16 |
+| 6 | AfootCoronet56 | Suicide Squad (the game) | +1.02 | 34.00 | 147.06 | +182.08 |
+| 7 | Potatomain | The Lost Cause Fallacy | -145.40 | 99.90 | 186.20 | +140.70 |
+| 8 | oneyjb | Bower's Inside Story | +164.74 | -131.32 | 93.12 | +126.54 |
+| 9 | SethLL | Red Dead Zachdemption | +17.46 | 3.20 | 103.82 | +124.48 |
+| 10 | therealbulker | MidnightClub Rice Edition | +38.96 | 39.80 | 26.32 | +105.08 |
+| 11 | krunky | Grand Theft Aubrey | +7.48 | 60.82 | -24.32 | +43.98 |
+| 12 | Dawg2003 | The Windhelm Nords  | -347.36 | 115.70 | 197.50 | -34.16 |
 
 ## Free-agent transactions
 
@@ -33,7 +33,6 @@ Most Improved Score = trade +/- + net waiver improvement + net free-agent improv
 | DiscipleJack | Matt Gay | Eddy Pineiro | 2–10 | 86.00 | 43.00 | +43.00 | scored |
 | krunky | Los Angeles Rams | Atlanta Falcons | 8–10 | 44.00 | 2.00 | +42.00 | scored |
 | lfain20 | Caleb Douglas | Chris Bell | 1–13 | 79.10 | 37.80 | +41.30 | scored |
-| DiscipleJack | T.J. Hockenson | AJ Barner | 7–13 | 77.20 | 38.40 | +38.80 | scored |
 | AfootCoronet56 | Rico Dowdle | — | 7–13 | 38.70 | 0.00 | +38.70 | scored |
 | lfain20 | Justice Hill | — | 10–13 | 35.40 | 0.00 | +35.40 | scored |
 | JabneyTheKing | Antonio Williams | Kalif Raymond | 5–13 | 56.10 | 23.40 | +32.70 | scored |
@@ -42,20 +41,20 @@ Most Improved Score = trade +/- + net waiver improvement + net free-agent improv
 | therealbulker | Tyler Shough | Malik Willis | 1–3 | 72.38 | 41.18 | +31.20 | scored |
 | oneyjb | Trey Smack | Tank Bigsby | 1–7 | 46.00 | 15.60 | +30.40 | scored |
 | DiscipleJack | Dontayvion Wicks | — | 2–9 | 29.60 | 0.00 | +29.60 | scored |
+| DiscipleJack | T.J. Hockenson | AJ Barner | 7–13 | 77.20 | 48.90 | +28.30 | scored |
 | lfain20 | Jacoby Brissett | Malik Willis | 10–11 | 27.54 | 0.00 | +27.54 | scored |
 | Dawg2003 | Wan'Dale Robinson | — | 5–9 | 27.40 | 0.00 | +27.40 | scored |
 | RollnWithJesus | Tyler Allgeier | Audric Estime | 11–13 | 39.70 | 12.70 | +27.00 | scored |
 | AfootCoronet56 | Courtland Sutton | — | 7–10 | 26.30 | 0.00 | +26.30 | scored |
 | RollnWithJesus | Darius Cooper | — | 5–10 | 24.10 | 0.00 | +24.10 | scored |
 | Dawg2003 | New England Patriots | — | 5–9 | 24.00 | 0.00 | +24.00 | scored |
-| RollnWithJesus | Chris Boswell | Jason Myers | 11–13 | 30.00 | 6.00 | +24.00 | scored |
 | Dawg2003 | Samaje Perine | — | 11–13 | 23.80 | 0.00 | +23.80 | scored |
 | lfain20 | Shedeur Sanders | — | 13–13 | 21.86 | 0.00 | +21.86 | scored |
 | krunky | C.J. Stroud | — | 10–10 | 21.44 | 0.00 | +21.44 | scored |
 | lfain20 | Detroit Lions | — | 11–13 | 21.00 | 0.00 | +21.00 | scored |
+| RollnWithJesus | Chris Boswell | Jason Myers | 11–13 | 30.00 | 9.00 | +21.00 | scored |
 | TheRealNoodleMan | Chase McLaughlin | Nick Folk | 7–9 | 34.00 | 13.00 | +21.00 | scored |
 | Dawg2003 | Devin Singletary | — | 9–13 | 19.80 | 0.00 | +19.80 | scored |
-| Potatomain | Chris Rodriguez Jr. | AJ Barner | 10–13 | 29.60 | 10.50 | +19.10 | scored |
 | oneyjb | Kansas City Chiefs | Adonai Mitchell | 6–7 | 19.00 | 0.00 | +19.00 | scored |
 | RollnWithJesus | MarShawn Lloyd | — | 5–6 | 17.20 | 0.00 | +17.20 | scored |
 | SethLL | Tyler Bass | Brian Thomas Jr. | 6–6 | 17.00 | 0.00 | +17.00 | scored |
@@ -72,10 +71,12 @@ Most Improved Score = trade +/- + net waiver improvement + net free-agent improv
 | lfain20 | Darren Waller | Chig Okonkwo | 3–13 | 79.90 | 68.30 | +11.60 | scored |
 | TheRealNoodleMan | Rashod Bateman | Kyler Murray | 2–3 | 23.00 | 11.42 | +11.58 | scored |
 | JabneyTheKing | Kayshon Boutte | — | 1–3 | 10.90 | 0.00 | +10.90 | scored |
+| AfootCoronet56 | AJ Barner | Rachaad White | 13–13 | 10.50 | 0.00 | +10.50 | scored |
 | AfootCoronet56 | New Orleans Saints | Atlanta Falcons | 9–10 | 9.00 | -1.00 | +10.00 | scored |
 | Dawg2003 | Drew Stevens | Kenny Gainwell | 13–13 | 10.00 | 0.00 | +10.00 | scored |
 | Dawg2003 | Cairo Santos | Tyler Loop | 9–9 | 9.00 | 0.00 | +9.00 | scored |
 | TheRealNoodleMan | Ryan Flournoy | — | 7–7 | 9.00 | 0.00 | +9.00 | scored |
+| Potatomain | Chris Rodriguez Jr. | AJ Barner | 10–13 | 29.60 | 21.00 | +8.60 | scored |
 | lfain20 | Chris Boswell | Mike Washington Jr. | 7–9 | 19.00 | 10.70 | +8.30 | scored |
 | DiscipleJack | Carolina Panthers | Cleveland Browns | 11–11 | 8.00 | 0.00 | +8.00 | scored |
 | lfain20 | Zonovan Knight | — | 7–7 | 7.80 | 0.00 | +7.80 | scored |
@@ -114,6 +115,7 @@ Most Improved Score = trade +/- + net waiver improvement + net free-agent improv
 | TheRealNoodleMan | Dominic Zvada | Chase McLaughlin | 10–10 | 2.00 | 0.00 | +2.00 | scored |
 | JabneyTheKing | Zach Ertz | — | 3–3 | 1.90 | 0.00 | +1.90 | scored |
 | lfain20 | DeMario Douglas | Efton Chism III | 7–7 | 3.80 | 2.10 | +1.70 | scored |
+| therealbulker | Cooper Kupp | Buffalo Bills | 13–13 | 1.70 | 0.00 | +1.70 | scored |
 | JabneyTheKing | Travis Hunter | — | 1–2 | 1.60 | 0.00 | +1.60 | scored |
 | RollnWithJesus | Chris Rodriguez Jr. | — | 5–5 | 1.60 | 0.00 | +1.60 | scored |
 | AfootCoronet56 | Kimani Vidal | Chad Ryland | 9–12 | 18.30 | 17.00 | +1.30 | scored |
@@ -123,7 +125,6 @@ Most Improved Score = trade +/- + net waiver improvement + net free-agent improv
 | Potatomain | Jaylin Noel | — | 7–9 | 0.70 | 0.00 | +0.70 | scored |
 | therealbulker | Buffalo Bills | Adonai Mitchell | 10–12 | 26.00 | 25.40 | +0.60 | scored |
 | AfootCoronet56 | Atlanta Falcons | Los Angeles Rams | No completed week | 0.00 | 0.00 | +0.00 | scored |
-| AfootCoronet56 | AJ Barner | Rachaad White | No completed week | 0.00 | 0.00 | +0.00 | pending |
 | DiscipleJack | New York Jets | Chicago Bears | No completed week | 0.00 | 0.00 | +0.00 | scored |
 | JabneyTheKing | Samaje Perine | — | No completed week | 0.00 | 0.00 | +0.00 | scored |
 | JabneyTheKing | Jauan Jennings | — | 1–2 | 0.00 | 0.00 | +0.00 | scored |
@@ -156,7 +157,6 @@ Most Improved Score = trade +/- + net waiver improvement + net free-agent improv
 | therealbulker | J.J. McCarthy | — | No completed week | 0.00 | 0.00 | +0.00 | scored |
 | therealbulker | Colby Parkinson | — | No completed week | 0.00 | 0.00 | +0.00 | scored |
 | therealbulker | Adonai Mitchell | Tyreek Hill | 9–9 | 0.00 | 0.00 | +0.00 | scored |
-| therealbulker | Cooper Kupp | Buffalo Bills | No completed week | 0.00 | 0.00 | +0.00 | pending |
 | TheRealNoodleMan | Aaron Rodgers | Michael Pittman Jr. | No completed week | 0.00 | 0.00 | +0.00 | scored |
 | lfain20 | Ashton Dulin | Jahan Dotson | 10–13 | 7.50 | 7.80 | -0.30 | scored |
 | krunky | Zonovan Knight | Wan'Dale Robinson | 10–10 | 1.90 | 2.50 | -0.60 | scored |

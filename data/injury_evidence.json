@@ -2873,7 +2873,7 @@
     },
     "2026-12": {
       "complete": true,
-      "fetched_at": "2026-12-07T08:38:30.165657+00:00",
+      "fetched_at": "2026-12-08T02:21:53.049586+00:00",
       "rows": [
         {
           "date": "2026-12-01",
@@ -3000,6 +3000,27 @@
           "name": "Malcolm Rodriguez",
           "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12",
           "team": "DET"
+        },
+        {
+          "date": "2026-12-07",
+          "description": "Reserve/Injured",
+          "name": "LT Overton",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12",
+          "team": "DAL"
+        },
+        {
+          "date": "2026-12-07",
+          "description": "Reserve/Injured",
+          "name": "Matt Dickerson",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12",
+          "team": "JAX"
+        },
+        {
+          "date": "2026-12-07",
+          "description": "Reserve/Injured",
+          "name": "TJ Bass",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12",
+          "team": "DAL"
         }
       ],
       "sources": [
@@ -3008,7 +3029,7 @@
     }
   },
   "season": "2026",
-  "updated_at": "2026-12-07T08:38:30.165981+00:00",
+  "updated_at": "2026-12-08T02:21:53.049971+00:00",
   "weekly": {
     "1": {
       "complete": true,
@@ -11405,7 +11426,7 @@
     },
     "13": {
       "complete": false,
-      "fetched_at": "2026-12-07T08:38:30.049244+00:00",
+      "fetched_at": "2026-12-08T02:21:53.025840+00:00",
       "rows": [
         {
           "injury": "",
