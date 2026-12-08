@@ -2,7 +2,7 @@
 
 Use rostered players with recorded game participation first. Fill remaining legal slots with a temporary waiver estimate: the mean of the five highest-scoring available players at that position that week (fewer if fewer exist). Availability is reconstructed from the draft and completed league transactions: unowned at the first NFL game's calendar-day start, clear of the league's drop-to-waiver delay, and not acquired by any team during that NFL week. Exclude players already in the hypothetical roster. Multiple replacement slots use distinct candidates from that sample, each valued at the sample mean; a sample player cannot cover two slots. Use actual league scoring, not top-12/24 starter averages. Replacements do not persist to future weeks or count as real transactions. This is a hindsight, optimistic pickup assumption, not guaranteed claim success or a forecast. Nonparticipation can reflect injury, bye or another absence; no injury diagnosis is inferred. No auto-upgrade for a participating starter who scored poorly. Partial weeks get no replacement estimates until complete. All roster scenarios use this same rule. No cap/FAAB constraints or changes to other managers' choices are simulated.
 
-Updated 2026-12-08T02:21:26.523822+00:00. Through Week 13.
+Updated 2026-12-08T18:50:01.454509+00:00. Through Week 13.
 
 The samples below belong to each hypothetical roster; they are not real claims. All source pool candidates are stored in data/report.json.
 
@@ -41,6 +41,13 @@ The samples below belong to each hypothetical roster; they are not real claims. 
 | Jabney | team_impact | 12 | trades_only | QB | 14.39 | Mac Jones (17.80), Baker Mayfield (16.92), Tommy DeVito (15.72), Kyle McCord (11.82), Michael Penix Jr. (9.70) |
 | Jabney | team_impact | 12 | trades_only | FLEX | 12.70 | Xavier Gipson (16.90), Jerry Jeudy (15.50), Cooper Kupp (11.80), KaVontae Turpin (10.60), Tre' Harris (8.70) |
 | Jabney | team_impact | 12 | trades_only | K | 12.80 | Brandon McManus (17.00), Matt Gay (13.00), Drew Stevens (12.00), Jake Elliott (12.00), Trey Smack (10.00) |
+| Jabney | team_impact | 13 | drafted | TE | 10.78 | Eli Raridon (14.10), Noah Fant (11.00), Luke Farrell (9.80), Cade Otton (9.80), Marlin Klein (9.20) |
+| Jabney | team_impact | 13 | drafted | K | 16.00 | Trey Smack (18.00), Andy Borregales (17.00), Chad Ryland (16.00), Cameron Dicker (15.00), Wil Lutz (14.00) |
+| Jabney | team_impact | 13 | trades_only | QB | 19.99 | Kedon Slovis (22.36), Tommy DeVito (21.70), Baker Mayfield (20.36), Marcus Mariota (19.50), J.J. McCarthy (16.02) |
+| Jabney | team_impact | 13 | trades_only | FLEX | 18.26 | Pat Bryant (27.50), Reggie Virgil (24.40), Harrison Wallace III (16.40), Darnell Mooney (12.10), Zavion Thomas (10.90) |
+| Jabney | team_impact | 13 | trades_only | K | 16.00 | Trey Smack (18.00), Andy Borregales (17.00), Chad Ryland (16.00), Cameron Dicker (15.00), Wil Lutz (14.00) |
+| Jabney | team_impact | 13 | wire_only | K | 16.00 | Trey Smack (18.00), Andy Borregales (17.00), Chad Ryland (16.00), Cameron Dicker (15.00), Wil Lutz (14.00) |
+| Jabney | team_impact | 13 | all_moves | K | 16.00 | Trey Smack (18.00), Andy Borregales (17.00), Chad Ryland (16.00), Cameron Dicker (15.00), Wil Lutz (14.00) |
 | Krunky | team_impact | 1 | drafted | DEF | 10.40 | Kansas City Chiefs (13.00), Arizona Cardinals (11.00), Detroit Lions (11.00), New York Jets (9.00), Buffalo Bills (8.00) |
 | Krunky | team_impact | 1 | trades_only | DEF | 10.40 | Kansas City Chiefs (13.00), Arizona Cardinals (11.00), Detroit Lions (11.00), New York Jets (9.00), Buffalo Bills (8.00) |
 | Krunky | team_impact | 2 | drafted | DEF | 9.60 | Las Vegas Raiders (16.00), New York Jets (10.00), New Orleans Saints (8.00), Cleveland Browns (7.00), Tennessee Titans (7.00) |
@@ -75,6 +82,8 @@ The samples below belong to each hypothetical roster; they are not real claims. 
 | Krunky | team_impact | 11 | trades_only | DEF | 10.00 | San Francisco 49ers (16.00), Baltimore Ravens (9.00), Dallas Cowboys (9.00), New York Giants (8.00), New York Jets (8.00) |
 | Krunky | team_impact | 12 | drafted | DEF | 11.60 | New England Patriots (14.00), New York Jets (13.00), Los Angeles Rams (12.00), Las Vegas Raiders (10.00), Baltimore Ravens (9.00) |
 | Krunky | team_impact | 12 | trades_only | DEF | 11.60 | New England Patriots (14.00), New York Jets (13.00), Los Angeles Rams (12.00), Las Vegas Raiders (10.00), Baltimore Ravens (9.00) |
+| Krunky | team_impact | 13 | drafted | DEF | 9.40 | Philadelphia Eagles (15.00), Green Bay Packers (12.00), Los Angeles Chargers (7.00), Tennessee Titans (7.00), Arizona Cardinals (6.00) |
+| Krunky | team_impact | 13 | trades_only | DEF | 9.40 | Philadelphia Eagles (15.00), Green Bay Packers (12.00), Los Angeles Chargers (7.00), Tennessee Titans (7.00), Arizona Cardinals (6.00) |
 | Gibbs Of War | team_impact | 6 | drafted | RB | 9.48 | Jawhar Jordan (11.50), Zonovan Knight (10.80), Pierre Strong Jr. (9.20), George Holani (8.00), Audric Estime (7.90) |
 | Gibbs Of War | team_impact | 6 | drafted | TE | 13.36 | Tommy Tremble (20.60), Foster Moreau (14.70), Josh Cuevas (14.40), Nate Boerkircher (8.80), Noah Gray (8.30) |
 | Gibbs Of War | team_impact | 6 | drafted | K | 16.40 | Chad Ryland (19.00), Joey Slye (18.00), Chris Boswell (17.00), Jason Sanders (15.00), Daniel Carlson (13.00) |
@@ -98,6 +107,10 @@ The samples below belong to each hypothetical roster; they are not real claims. 
 | Gibbs Of War | team_impact | 12 | drafted | QB | 14.39 | Mac Jones (17.80), Baker Mayfield (16.92), Tommy DeVito (15.72), Kyle McCord (11.82), Michael Penix Jr. (9.70) |
 | Gibbs Of War | team_impact | 12 | drafted | K | 12.80 | Brandon McManus (17.00), Matt Gay (13.00), Drew Stevens (12.00), Jake Elliott (12.00), Trey Smack (10.00) |
 | Gibbs Of War | team_impact | 12 | trades_only | K | 12.80 | Brandon McManus (17.00), Matt Gay (13.00), Drew Stevens (12.00), Jake Elliott (12.00), Trey Smack (10.00) |
+| Gibbs Of War | team_impact | 13 | drafted | K | 16.00 | Trey Smack (18.00), Andy Borregales (17.00), Chad Ryland (16.00), Cameron Dicker (15.00), Wil Lutz (14.00) |
+| Gibbs Of War | team_impact | 13 | drafted | DEF | 9.40 | Philadelphia Eagles (15.00), Green Bay Packers (12.00), Los Angeles Chargers (7.00), Tennessee Titans (7.00), Arizona Cardinals (6.00) |
+| Gibbs Of War | team_impact | 13 | trades_only | K | 16.00 | Trey Smack (18.00), Andy Borregales (17.00), Chad Ryland (16.00), Cameron Dicker (15.00), Wil Lutz (14.00) |
+| Gibbs Of War | team_impact | 13 | trades_only | DEF | 9.40 | Philadelphia Eagles (15.00), Green Bay Packers (12.00), Los Angeles Chargers (7.00), Tennessee Titans (7.00), Arizona Cardinals (6.00) |
 | Jabney | injury_adjusted | 4 | trades_only | FLEX | 15.76 | Tyquan Thornton (25.60), Darius Cooper (16.80), Jahan Dotson (12.40), Malachi Fields (12.20), Rashid Shaheed (11.80) |
 | Jabney | injury_adjusted | 6 | drafted | RB | 9.48 | Jawhar Jordan (11.50), Zonovan Knight (10.80), Pierre Strong Jr. (9.20), George Holani (8.00), Audric Estime (7.90) |
 | Jabney | injury_adjusted | 6 | trades_only | FLEX | 13.36 | Tommy Tremble (20.60), Foster Moreau (14.70), Josh Cuevas (14.40), Nate Boerkircher (8.80), Noah Gray (8.30) |
@@ -110,6 +123,12 @@ The samples below belong to each hypothetical roster; they are not real claims. 
 | Jabney | injury_adjusted | 11 | trades_only | FLEX | 16.94 | Ted Hurst III (20.10), Jack Bech (18.80), Sterling Shepard (15.40), Calvin Ridley (15.30), Max Hurleman (15.10) |
 | Jabney | injury_adjusted | 11 | trades_only | FLEX | 16.94 | Ted Hurst III (20.10), Jack Bech (18.80), Sterling Shepard (15.40), Calvin Ridley (15.30), Max Hurleman (15.10) |
 | Jabney | injury_adjusted | 11 | wire_only | RB | 5.42 | Ty Johnson (9.20), Austin Ekeler (5.40), Mike Washington Jr. (4.20), Jashaun Corbin (4.20), Trevor Etienne (4.10) |
+| Jabney | injury_adjusted | 13 | drafted | TE | 10.78 | Eli Raridon (14.10), Noah Fant (11.00), Luke Farrell (9.80), Cade Otton (9.80), Marlin Klein (9.20) |
+| Jabney | injury_adjusted | 13 | drafted | K | 16.00 | Trey Smack (18.00), Andy Borregales (17.00), Chad Ryland (16.00), Cameron Dicker (15.00), Wil Lutz (14.00) |
+| Jabney | injury_adjusted | 13 | trades_only | QB | 19.99 | Kedon Slovis (22.36), Tommy DeVito (21.70), Baker Mayfield (20.36), Marcus Mariota (19.50), J.J. McCarthy (16.02) |
+| Jabney | injury_adjusted | 13 | trades_only | K | 16.00 | Trey Smack (18.00), Andy Borregales (17.00), Chad Ryland (16.00), Cameron Dicker (15.00), Wil Lutz (14.00) |
+| Jabney | injury_adjusted | 13 | wire_only | K | 16.00 | Trey Smack (18.00), Andy Borregales (17.00), Chad Ryland (16.00), Cameron Dicker (15.00), Wil Lutz (14.00) |
+| Jabney | injury_adjusted | 13 | all_moves | K | 16.00 | Trey Smack (18.00), Andy Borregales (17.00), Chad Ryland (16.00), Cameron Dicker (15.00), Wil Lutz (14.00) |
 | Krunky | injury_adjusted | 1 | drafted | DEF | 10.40 | Kansas City Chiefs (13.00), Arizona Cardinals (11.00), Detroit Lions (11.00), New York Jets (9.00), Buffalo Bills (8.00) |
 | Krunky | injury_adjusted | 1 | trades_only | DEF | 10.40 | Kansas City Chiefs (13.00), Arizona Cardinals (11.00), Detroit Lions (11.00), New York Jets (9.00), Buffalo Bills (8.00) |
 | Krunky | injury_adjusted | 2 | drafted | DEF | 9.60 | Las Vegas Raiders (16.00), New York Jets (10.00), New Orleans Saints (8.00), Cleveland Browns (7.00), Tennessee Titans (7.00) |
@@ -144,6 +163,8 @@ The samples below belong to each hypothetical roster; they are not real claims. 
 | Krunky | injury_adjusted | 11 | trades_only | DEF | 10.00 | San Francisco 49ers (16.00), Baltimore Ravens (9.00), Dallas Cowboys (9.00), New York Giants (8.00), New York Jets (8.00) |
 | Krunky | injury_adjusted | 12 | drafted | DEF | 11.60 | New England Patriots (14.00), New York Jets (13.00), Los Angeles Rams (12.00), Las Vegas Raiders (10.00), Baltimore Ravens (9.00) |
 | Krunky | injury_adjusted | 12 | trades_only | DEF | 11.60 | New England Patriots (14.00), New York Jets (13.00), Los Angeles Rams (12.00), Las Vegas Raiders (10.00), Baltimore Ravens (9.00) |
+| Krunky | injury_adjusted | 13 | drafted | DEF | 9.40 | Philadelphia Eagles (15.00), Green Bay Packers (12.00), Los Angeles Chargers (7.00), Tennessee Titans (7.00), Arizona Cardinals (6.00) |
+| Krunky | injury_adjusted | 13 | trades_only | DEF | 9.40 | Philadelphia Eagles (15.00), Green Bay Packers (12.00), Los Angeles Chargers (7.00), Tennessee Titans (7.00), Arizona Cardinals (6.00) |
 | Gibbs Of War | injury_adjusted | 6 | drafted | RB | 9.48 | Jawhar Jordan (11.50), Zonovan Knight (10.80), Pierre Strong Jr. (9.20), George Holani (8.00), Audric Estime (7.90) |
 | Gibbs Of War | injury_adjusted | 6 | drafted | TE | 13.36 | Tommy Tremble (20.60), Foster Moreau (14.70), Josh Cuevas (14.40), Nate Boerkircher (8.80), Noah Gray (8.30) |
 | Gibbs Of War | injury_adjusted | 6 | drafted | K | 16.40 | Chad Ryland (19.00), Joey Slye (18.00), Chris Boswell (17.00), Jason Sanders (15.00), Daniel Carlson (13.00) |
@@ -163,3 +184,7 @@ The samples below belong to each hypothetical roster; they are not real claims. 
 | Gibbs Of War | injury_adjusted | 12 | drafted | QB | 14.39 | Mac Jones (17.80), Baker Mayfield (16.92), Tommy DeVito (15.72), Kyle McCord (11.82), Michael Penix Jr. (9.70) |
 | Gibbs Of War | injury_adjusted | 12 | drafted | K | 12.80 | Brandon McManus (17.00), Matt Gay (13.00), Drew Stevens (12.00), Jake Elliott (12.00), Trey Smack (10.00) |
 | Gibbs Of War | injury_adjusted | 12 | trades_only | K | 12.80 | Brandon McManus (17.00), Matt Gay (13.00), Drew Stevens (12.00), Jake Elliott (12.00), Trey Smack (10.00) |
+| Gibbs Of War | injury_adjusted | 13 | drafted | K | 16.00 | Trey Smack (18.00), Andy Borregales (17.00), Chad Ryland (16.00), Cameron Dicker (15.00), Wil Lutz (14.00) |
+| Gibbs Of War | injury_adjusted | 13 | drafted | DEF | 9.40 | Philadelphia Eagles (15.00), Green Bay Packers (12.00), Los Angeles Chargers (7.00), Tennessee Titans (7.00), Arizona Cardinals (6.00) |
+| Gibbs Of War | injury_adjusted | 13 | trades_only | K | 16.00 | Trey Smack (18.00), Andy Borregales (17.00), Chad Ryland (16.00), Cameron Dicker (15.00), Wil Lutz (14.00) |
+| Gibbs Of War | injury_adjusted | 13 | trades_only | DEF | 9.40 | Philadelphia Eagles (15.00), Green Bay Packers (12.00), Los Angeles Chargers (7.00), Tennessee Titans (7.00), Arizona Cardinals (6.00) |

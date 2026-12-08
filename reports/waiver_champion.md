@@ -1,6 +1,6 @@
 # Waiver Champion
 
-Updated 2026-12-08T02:21:26.523822+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 13.
+Updated 2026-12-08T18:50:01.454509+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 13.
 
 Ranked by net roster improvement from successful waiver claims. When a claim also drops a player, net improvement is pickup production minus dropped-player production over the pickup's ownership window. Standalone drops are ignored. Bench points count; free-agent adds are excluded.
 
@@ -11,11 +11,11 @@ Ranked by net roster improvement from successful waiver claims. When a claim als
 | 3 | Dawg2003 | The Windhelm Nords  | 115.70 | 4 | $45 | Emmett Johnson (65.20) |
 | 4 | lfain20 | Mortal Kombat: DARTside | 114.12 | 4 | $85 | Emanuel Wilson (62.30) |
 | 5 | Potatomain | The Lost Cause Fallacy | 99.90 | 7 | $95 | Alvin Kamara (80.90) |
-| 6 | krunky | Grand Theft Aubrey | 60.82 | 14 | $120 | Ollie Gordon II (24.10) |
+| 6 | krunky | Grand Theft Aubrey | 56.42 | 14 | $120 | Ollie Gordon II (24.10) |
 | 7 | therealbulker | MidnightClub Rice Edition | 39.80 | 10 | $106 | Brian Robinson Jr. (22.30) |
 | 8 | AfootCoronet56 | Suicide Squad (the game) | 34.00 | 10 | $43 | Ryan Flournoy (35.60) |
-| 9 | TheRealNoodleMan | Gibbs of War | 30.38 | 11 | $57 | Matthew Stafford (51.08) |
-| 10 | SethLL | Red Dead Zachdemption | 3.20 | 9 | $80 | Fernando Mendoza (40.46) |
+| 9 | TheRealNoodleMan | Gibbs of War | 25.98 | 11 | $57 | Matthew Stafford (51.08) |
+| 10 | SethLL | Red Dead Zachdemption | 5.44 | 9 | $80 | Fernando Mendoza (40.46) |
 | 11 | RollnWithJesus | Breach & Touchdown | -11.20 | 4 | $25 | Tampa Bay Buccaneers (19.00) |
 | 12 | oneyjb | Bower's Inside Story | -131.32 | 11 | $72 | Tyler Bass (21.00) |
 
@@ -60,13 +60,12 @@ Ranked by net roster improvement from successful waiver claims. When a claim als
 | therealbulker | Devaughn Vele | Malik Washington | $25 | 2–6 | 39.00 | 33.90 | +5.10 | scored |
 | DiscipleJack | Washington Commanders | Carolina Panthers | $0 | 12–13 | 21.00 | 16.00 | +5.00 | scored |
 | oneyjb | Pat Bryant | — | $4 | 10–11 | 4.70 | 0.00 | +4.70 | scored |
+| SethLL | Sam Darnold | Corey Kiner | $0 | 13–13 | 6.28 | 1.60 | +4.68 | scored |
 | JabneyTheKing | Jordan Addison | — | $0 | 13–13 | 4.10 | 0.00 | +4.10 | scored |
 | TheRealNoodleMan | Buffalo Bills | Carolina Panthers | $3 | 4–4 | 5.00 | 1.00 | +4.00 | scored |
 | DiscipleJack | Devaughn Vele | Mack Hollins | $0 | 13–13 | 10.50 | 6.70 | +3.80 | scored |
 | lfain20 | Kyler Murray | Chris Rodriguez Jr. | $41 | 3–4 | 22.90 | 19.20 | +3.70 | scored |
 | Dawg2003 | Dohnte Meyers | Joshua Palmer | $15 | 5–8 | 7.10 | 4.20 | +2.90 | scored |
-| krunky | Malachi Fields | Ryan Flournoy | $0 | 13–13 | 3.40 | 0.90 | +2.50 | scored |
-| SethLL | Sam Darnold | Corey Kiner | $0 | 13–13 | 4.04 | 1.60 | +2.44 | scored |
 | AfootCoronet56 | Konata Mumpfield | — | $0 | 7–8 | 2.00 | 0.00 | +2.00 | scored |
 | krunky | Jacksonville Jaguars | Kansas City Chiefs | $1 | 5–5 | 2.00 | 0.00 | +2.00 | scored |
 | oneyjb | Baltimore Ravens | San Francisco 49ers | $3 | 4–4 | 7.00 | 5.00 | +2.00 | scored |
@@ -88,10 +87,10 @@ Ranked by net roster improvement from successful waiver claims. When a claim als
 | TheRealNoodleMan | Cam Ward | Brenton Strange | $4 | No completed week | 0.00 | 0.00 | +0.00 | scored |
 | SethLL | Mike Washington Jr. | — | $35 | 9–9 | -0.30 | 0.00 | -0.30 | scored |
 | AfootCoronet56 | Will Shipley | Wan'Dale Robinson | $20 | 5–5 | 7.80 | 8.30 | -0.50 | scored |
-| TheRealNoodleMan | Makai Lemon | Ryan Flournoy | $10 | 8–13 | 35.80 | 36.50 | -0.70 | scored |
 | oneyjb | Jacksonville Jaguars | Kansas City Chiefs | $5 | 8–12 | 42.00 | 43.00 | -1.00 | scored |
 | TheRealNoodleMan | Dallas Cowboys | Buffalo Bills | $3 | 5–5 | 1.00 | 2.00 | -1.00 | scored |
 | JabneyTheKing | Jaylen Wright | Zach Ertz | $27 | 4–5 | 1.80 | 3.30 | -1.50 | scored |
+| krunky | Malachi Fields | Ryan Flournoy | $0 | 13–13 | 3.40 | 5.30 | -1.90 | scored |
 | TheRealNoodleMan | Carolina Panthers | Baltimore Ravens | $3 | 3–3 | 4.00 | 6.00 | -2.00 | scored |
 | DiscipleJack | Zonovan Knight | Roschon Johnson | $5 | 8–9 | 0.30 | 3.30 | -3.00 | scored |
 | krunky | Tampa Bay Buccaneers | Los Angeles Chargers | $2 | 2–2 | 2.00 | 5.00 | -3.00 | scored |
@@ -101,6 +100,7 @@ Ranked by net roster improvement from successful waiver claims. When a claim als
 | therealbulker | Terrance Ferguson | Brenton Strange | $11 | 3–3 | 1.90 | 6.20 | -4.30 | scored |
 | AfootCoronet56 | Xavier Worthy | Konata Mumpfield | $0 | 9–10 | 7.80 | 12.60 | -4.80 | scored |
 | krunky | Omar Cooper Jr. | Kyler Murray | $23 | 7–9 | 29.80 | 34.80 | -5.00 | scored |
+| TheRealNoodleMan | Makai Lemon | Ryan Flournoy | $10 | 8–13 | 35.80 | 40.90 | -5.10 | scored |
 | therealbulker | Michael Mayer | Sam Darnold | $21 | 5–6 | 17.70 | 23.32 | -5.62 | scored |
 | SethLL | Konata Mumpfield | Devaughn Vele | $0 | 13–13 | 4.80 | 10.50 | -5.70 | scored |
 | AfootCoronet56 | New York Giants | Chicago Bears | $0 | 12–13 | 11.00 | 17.00 | -6.00 | scored |
@@ -120,7 +120,3 @@ Ranked by net roster improvement from successful waiver claims. When a claim als
 | AfootCoronet56 | Mark Andrews | T.J. Hockenson | $5 | 6–13 | 38.60 | 77.20 | -38.60 | scored |
 | oneyjb | Tyler Allgeier | C.J. Stroud | $5 | 5–10 | 54.90 | 119.24 | -64.34 | scored |
 | oneyjb | Kaelon Black | Emmett Johnson | $26 | 8–13 | 26.80 | 108.70 | -81.90 | scored |
-
-
-Week 13 is PARTIAL: available points only; totals are recalculated on every refresh, never appended.
-

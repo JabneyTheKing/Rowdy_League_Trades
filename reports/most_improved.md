@@ -1,23 +1,23 @@
 # Most Improved
 
-Updated 2026-12-08T02:21:26.523822+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 13.
+Updated 2026-12-08T18:50:01.454509+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 13.
 
 Most Improved Score = trade +/- + net waiver improvement + net free-agent improvement. For an add/drop transaction, acquisition improvement is added-player production minus dropped-player production over the added player's ownership window. Standalone drops are ignored. Bench points count. All components use the same August 23 transaction cutoff.
 
 | Rank | Manager | Team | Trade +/- | Waivers | Free agents | Most Improved Score |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | TheRealNoodleMan | Gibbs of War | +271.18 | 30.38 | 117.58 | +419.14 |
-| 2 | lfain20 | Mortal Kombat: DARTside | -41.08 | 114.12 | 221.68 | +294.72 |
-| 3 | DiscipleJack | JEFFERSON'S CREED | +25.00 | 126.22 | 125.12 | +276.34 |
-| 4 | RollnWithJesus | Breach & Touchdown | +158.48 | -11.20 | 111.90 | +259.18 |
-| 5 | JabneyTheKing | Josh Jacobs: Most Wanted | -150.48 | 217.20 | 136.44 | +203.16 |
-| 6 | AfootCoronet56 | Suicide Squad (the game) | +1.02 | 34.00 | 147.06 | +182.08 |
-| 7 | Potatomain | The Lost Cause Fallacy | -145.40 | 99.90 | 186.20 | +140.70 |
-| 8 | oneyjb | Bower's Inside Story | +164.74 | -131.32 | 93.12 | +126.54 |
-| 9 | SethLL | Red Dead Zachdemption | +17.46 | 3.20 | 103.82 | +124.48 |
+| 1 | TheRealNoodleMan | Gibbs of War | +277.04 | 25.98 | 117.58 | +420.60 |
+| 2 | lfain20 | Mortal Kombat: DARTside | -34.78 | 114.12 | 221.68 | +301.02 |
+| 3 | DiscipleJack | JEFFERSON'S CREED | +24.00 | 126.22 | 119.02 | +269.24 |
+| 4 | RollnWithJesus | Breach & Touchdown | +159.98 | -11.20 | 102.90 | +251.68 |
+| 5 | JabneyTheKing | Josh Jacobs: Most Wanted | -156.78 | 217.20 | 136.44 | +196.86 |
+| 6 | AfootCoronet56 | Suicide Squad (the game) | -5.04 | 34.00 | 153.16 | +182.12 |
+| 7 | Potatomain | The Lost Cause Fallacy | -145.40 | 99.90 | 180.10 | +134.60 |
+| 8 | oneyjb | Bower's Inside Story | +165.74 | -131.32 | 93.12 | +127.54 |
+| 9 | SethLL | Red Dead Zachdemption | +17.46 | 5.44 | 103.82 | +126.72 |
 | 10 | therealbulker | MidnightClub Rice Edition | +38.96 | 39.80 | 26.32 | +105.08 |
-| 11 | krunky | Grand Theft Aubrey | +7.48 | 60.82 | -24.32 | +43.98 |
-| 12 | Dawg2003 | The Windhelm Nords  | -347.36 | 115.70 | 197.50 | -34.16 |
+| 11 | krunky | Grand Theft Aubrey | +8.88 | 56.42 | -24.32 | +40.98 |
+| 12 | Dawg2003 | The Windhelm Nords  | -350.06 | 115.70 | 197.50 | -36.86 |
 
 ## Free-agent transactions
 
@@ -41,7 +41,6 @@ Most Improved Score = trade +/- + net waiver improvement + net free-agent improv
 | therealbulker | Tyler Shough | Malik Willis | 1–3 | 72.38 | 41.18 | +31.20 | scored |
 | oneyjb | Trey Smack | Tank Bigsby | 1–7 | 46.00 | 15.60 | +30.40 | scored |
 | DiscipleJack | Dontayvion Wicks | — | 2–9 | 29.60 | 0.00 | +29.60 | scored |
-| DiscipleJack | T.J. Hockenson | AJ Barner | 7–13 | 77.20 | 48.90 | +28.30 | scored |
 | lfain20 | Jacoby Brissett | Malik Willis | 10–11 | 27.54 | 0.00 | +27.54 | scored |
 | Dawg2003 | Wan'Dale Robinson | — | 5–9 | 27.40 | 0.00 | +27.40 | scored |
 | RollnWithJesus | Tyler Allgeier | Audric Estime | 11–13 | 39.70 | 12.70 | +27.00 | scored |
@@ -49,15 +48,16 @@ Most Improved Score = trade +/- + net waiver improvement + net free-agent improv
 | RollnWithJesus | Darius Cooper | — | 5–10 | 24.10 | 0.00 | +24.10 | scored |
 | Dawg2003 | New England Patriots | — | 5–9 | 24.00 | 0.00 | +24.00 | scored |
 | Dawg2003 | Samaje Perine | — | 11–13 | 23.80 | 0.00 | +23.80 | scored |
+| DiscipleJack | T.J. Hockenson | AJ Barner | 7–13 | 77.20 | 55.00 | +22.20 | scored |
 | lfain20 | Shedeur Sanders | — | 13–13 | 21.86 | 0.00 | +21.86 | scored |
 | krunky | C.J. Stroud | — | 10–10 | 21.44 | 0.00 | +21.44 | scored |
 | lfain20 | Detroit Lions | — | 11–13 | 21.00 | 0.00 | +21.00 | scored |
-| RollnWithJesus | Chris Boswell | Jason Myers | 11–13 | 30.00 | 9.00 | +21.00 | scored |
 | TheRealNoodleMan | Chase McLaughlin | Nick Folk | 7–9 | 34.00 | 13.00 | +21.00 | scored |
 | Dawg2003 | Devin Singletary | — | 9–13 | 19.80 | 0.00 | +19.80 | scored |
 | oneyjb | Kansas City Chiefs | Adonai Mitchell | 6–7 | 19.00 | 0.00 | +19.00 | scored |
 | RollnWithJesus | MarShawn Lloyd | — | 5–6 | 17.20 | 0.00 | +17.20 | scored |
 | SethLL | Tyler Bass | Brian Thomas Jr. | 6–6 | 17.00 | 0.00 | +17.00 | scored |
+| AfootCoronet56 | AJ Barner | Rachaad White | 13–13 | 16.60 | 0.00 | +16.60 | scored |
 | RollnWithJesus | Indianapolis Colts | — | 10–11 | 16.00 | 0.00 | +16.00 | scored |
 | lfain20 | Tyler Higbee | Isaiah Williams | 4–7 | 32.60 | 17.10 | +15.50 | scored |
 | AfootCoronet56 | Chimere Dike | Courtland Sutton | 11–13 | 16.20 | 0.90 | +15.30 | scored |
@@ -68,15 +68,14 @@ Most Improved Score = trade +/- + net waiver improvement + net free-agent improv
 | lfain20 | Malik Willis | Jameis Winston | 8–9 | 20.46 | 7.94 | +12.52 | scored |
 | Potatomain | Chase McLaughlin | Oronde Gadsden | 6–6 | 17.00 | 4.70 | +12.30 | scored |
 | Dawg2003 | Jason Sanders | Cairo Santos | 10–13 | 36.00 | 24.00 | +12.00 | scored |
+| RollnWithJesus | Chris Boswell | Jason Myers | 11–13 | 30.00 | 18.00 | +12.00 | scored |
 | lfain20 | Darren Waller | Chig Okonkwo | 3–13 | 79.90 | 68.30 | +11.60 | scored |
 | TheRealNoodleMan | Rashod Bateman | Kyler Murray | 2–3 | 23.00 | 11.42 | +11.58 | scored |
 | JabneyTheKing | Kayshon Boutte | — | 1–3 | 10.90 | 0.00 | +10.90 | scored |
-| AfootCoronet56 | AJ Barner | Rachaad White | 13–13 | 10.50 | 0.00 | +10.50 | scored |
 | AfootCoronet56 | New Orleans Saints | Atlanta Falcons | 9–10 | 9.00 | -1.00 | +10.00 | scored |
 | Dawg2003 | Drew Stevens | Kenny Gainwell | 13–13 | 10.00 | 0.00 | +10.00 | scored |
 | Dawg2003 | Cairo Santos | Tyler Loop | 9–9 | 9.00 | 0.00 | +9.00 | scored |
 | TheRealNoodleMan | Ryan Flournoy | — | 7–7 | 9.00 | 0.00 | +9.00 | scored |
-| Potatomain | Chris Rodriguez Jr. | AJ Barner | 10–13 | 29.60 | 21.00 | +8.60 | scored |
 | lfain20 | Chris Boswell | Mike Washington Jr. | 7–9 | 19.00 | 10.70 | +8.30 | scored |
 | DiscipleJack | Carolina Panthers | Cleveland Browns | 11–11 | 8.00 | 0.00 | +8.00 | scored |
 | lfain20 | Zonovan Knight | — | 7–7 | 7.80 | 0.00 | +7.80 | scored |
@@ -109,6 +108,7 @@ Most Improved Score = trade +/- + net waiver improvement + net free-agent improv
 | lfain20 | Isaiah Williams | — | 3–3 | 2.60 | 0.00 | +2.60 | scored |
 | lfain20 | Jahan Dotson | — | 9–9 | 2.60 | 0.00 | +2.60 | scored |
 | oneyjb | Josh Cameron | — | 13–13 | 2.50 | 0.00 | +2.50 | scored |
+| Potatomain | Chris Rodriguez Jr. | AJ Barner | 10–13 | 29.60 | 27.10 | +2.50 | scored |
 | lfain20 | Mason Taylor | Tyler Higbee | 8–13 | 25.50 | 23.10 | +2.40 | scored |
 | DiscipleJack | Chicago Bears | Philadelphia Eagles | 4–4 | 7.00 | 5.00 | +2.00 | scored |
 | DiscipleJack | Baltimore Ravens | New York Jets | 6–6 | 9.00 | 7.00 | +2.00 | scored |
@@ -190,7 +190,3 @@ Most Improved Score = trade +/- + net waiver improvement + net free-agent improv
 | oneyjb | Emmett Johnson | Malachi Fields | 2–7 | 13.80 | 35.30 | -21.50 | scored |
 | DiscipleJack | Mack Hollins | Alvin Kamara | 2–12 | 50.40 | 84.60 | -34.20 | scored |
 | krunky | James Conner | Los Angeles Chargers | 1–13 | 0.00 | 57.00 | -57.00 | scored |
-
-
-Week 13 is PARTIAL: available points only; totals are recalculated on every refresh, never appended.
-

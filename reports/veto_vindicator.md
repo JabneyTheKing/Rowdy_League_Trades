@@ -1,6 +1,6 @@
 # Rowdy League Trades
 
-Updated 2026-12-08T02:21:26.523822+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 13.
+Updated 2026-12-08T18:50:01.454509+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 13.
 
 Player production includes bench points and continues after subsequent trades or drops. Each trade is a separate counterfactual: received minus sent over the same weeks. Repeated players can appear in multiple trades. This is a production leaderboard, not a complete dynasty-value ranking. Picks and FAAB remain listed but unvalued.
 
@@ -14,8 +14,8 @@ First scoring week: **1**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| SethLL / Red Dead Zachdemption | Jaxon Smith-Njigba (248.26) | Xavier Worthy (68.10), Marvin Harrison Jr. (53.10) | 248.26 | 121.20 | +127.06 | scored |
-| AfootCoronet56 / Risk of Rome | Xavier Worthy (68.10), Marvin Harrison Jr. (53.10) | Jaxon Smith-Njigba (248.26) | 121.20 | 248.26 | -127.06 | scored |
+| SethLL / Red Dead Zachdemption | Jaxon Smith-Njigba (251.16) | Xavier Worthy (68.10), Marvin Harrison Jr. (53.10) | 251.16 | 121.20 | +129.96 | scored |
+| AfootCoronet56 / Risk of Rome | Xavier Worthy (68.10), Marvin Harrison Jr. (53.10) | Jaxon Smith-Njigba (251.16) | 121.20 | 251.16 | -129.96 | scored |
 
 SethLL picks sent: 2027 round 2. Value not included in points.
 
@@ -38,7 +38,3 @@ First scoring week: **5**
 |---|---|---|---:|---:|---:|---|
 | JabneyTheKing / Allen Wake | James Conner (0.00) | Jadarian Price (29.30) | 0.00 | 29.30 | -29.30 | scored |
 | krunky / Grand Theft Aubrey | Jadarian Price (29.30) | James Conner (0.00) | 29.30 | 0.00 | +29.30 | scored |
-
-
-Week 13 is PARTIAL: available points only; totals are recalculated on every refresh, never appended.
-
