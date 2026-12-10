@@ -2,7 +2,7 @@
 
 Use rostered players with recorded game participation first. Fill remaining legal slots with a temporary waiver estimate: the mean of the five highest-scoring available players at that position that week (fewer if fewer exist). Availability is reconstructed from the draft and completed league transactions: unowned at the first NFL game's calendar-day start, clear of the league's drop-to-waiver delay, and not acquired by any team during that NFL week. Exclude players already in the hypothetical roster. Multiple replacement slots use distinct candidates from that sample, each valued at the sample mean; a sample player cannot cover two slots. Use actual league scoring, not top-12/24 starter averages. Replacements do not persist to future weeks or count as real transactions. This is a hindsight, optimistic pickup assumption, not guaranteed claim success or a forecast. Nonparticipation can reflect injury, bye or another absence; no injury diagnosis is inferred. No auto-upgrade for a participating starter who scored poorly. Partial weeks get no replacement estimates until complete. All roster scenarios use this same rule. No cap/FAAB constraints or changes to other managers' choices are simulated.
 
-Updated 2026-12-09T11:43:46.133488+00:00. Through Week 13.
+Updated 2026-12-10T03:22:37.484573+00:00. Through Week 13.
 
 The samples below belong to each hypothetical roster; they are not real claims. All source pool candidates are stored in data/report.json.
 
@@ -41,7 +41,7 @@ The samples below belong to each hypothetical roster; they are not real claims. 
 | Jabney | team_impact | 12 | trades_only | QB | 14.39 | Mac Jones (17.80), Baker Mayfield (16.92), Tommy DeVito (15.72), Kyle McCord (11.82), Michael Penix Jr. (9.70) |
 | Jabney | team_impact | 12 | trades_only | FLEX | 12.70 | Xavier Gipson (16.90), Jerry Jeudy (15.50), Cooper Kupp (11.80), KaVontae Turpin (10.60), Tre' Harris (8.70) |
 | Jabney | team_impact | 12 | trades_only | K | 12.80 | Brandon McManus (17.00), Matt Gay (13.00), Drew Stevens (12.00), Jake Elliott (12.00), Trey Smack (10.00) |
-| Jabney | team_impact | 13 | drafted | TE | 9.72 | Noah Fant (11.00), Luke Farrell (9.80), Cade Otton (9.80), Marlin Klein (9.20), David Njoku (8.80) |
+| Jabney | team_impact | 13 | drafted | TE | 9.48 | Noah Fant (11.00), Luke Farrell (9.80), Marlin Klein (9.20), David Njoku (8.80), Max Klare (8.60) |
 | Jabney | team_impact | 13 | drafted | K | 16.00 | Trey Smack (18.00), Andy Borregales (17.00), Chad Ryland (16.00), Cameron Dicker (15.00), Wil Lutz (14.00) |
 | Jabney | team_impact | 13 | trades_only | QB | 19.99 | Kedon Slovis (22.36), Tommy DeVito (21.70), Baker Mayfield (20.36), Marcus Mariota (19.50), J.J. McCarthy (16.02) |
 | Jabney | team_impact | 13 | trades_only | FLEX | 14.82 | Reggie Virgil (24.40), Harrison Wallace III (16.40), Darnell Mooney (12.10), Zavion Thomas (10.90), Xavier Hutchinson (10.30) |
@@ -123,7 +123,7 @@ The samples below belong to each hypothetical roster; they are not real claims. 
 | Jabney | injury_adjusted | 11 | trades_only | FLEX | 16.94 | Ted Hurst III (20.10), Jack Bech (18.80), Sterling Shepard (15.40), Calvin Ridley (15.30), Max Hurleman (15.10) |
 | Jabney | injury_adjusted | 11 | trades_only | FLEX | 16.94 | Ted Hurst III (20.10), Jack Bech (18.80), Sterling Shepard (15.40), Calvin Ridley (15.30), Max Hurleman (15.10) |
 | Jabney | injury_adjusted | 11 | wire_only | RB | 5.42 | Ty Johnson (9.20), Austin Ekeler (5.40), Mike Washington Jr. (4.20), Jashaun Corbin (4.20), Trevor Etienne (4.10) |
-| Jabney | injury_adjusted | 13 | drafted | TE | 9.72 | Noah Fant (11.00), Luke Farrell (9.80), Cade Otton (9.80), Marlin Klein (9.20), David Njoku (8.80) |
+| Jabney | injury_adjusted | 13 | drafted | TE | 9.48 | Noah Fant (11.00), Luke Farrell (9.80), Marlin Klein (9.20), David Njoku (8.80), Max Klare (8.60) |
 | Jabney | injury_adjusted | 13 | drafted | K | 16.00 | Trey Smack (18.00), Andy Borregales (17.00), Chad Ryland (16.00), Cameron Dicker (15.00), Wil Lutz (14.00) |
 | Jabney | injury_adjusted | 13 | trades_only | QB | 19.99 | Kedon Slovis (22.36), Tommy DeVito (21.70), Baker Mayfield (20.36), Marcus Mariota (19.50), J.J. McCarthy (16.02) |
 | Jabney | injury_adjusted | 13 | trades_only | K | 16.00 | Trey Smack (18.00), Andy Borregales (17.00), Chad Ryland (16.00), Cameron Dicker (15.00), Wil Lutz (14.00) |

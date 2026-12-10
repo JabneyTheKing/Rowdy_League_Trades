@@ -1,6 +1,6 @@
 # Jabney — Injury-Adjusted Team Impact
 
-Updated 2026-12-09T11:43:46.133488+00:00; through Week 13.
+Updated 2026-12-10T03:22:37.484573+00:00; through Week 13.
 ## Temporary waiver coverage
 
 Use rostered players with recorded game participation first. Fill remaining legal slots with a temporary waiver estimate: the mean of the five highest-scoring available players at that position that week (fewer if fewer exist). Availability is reconstructed from the draft and completed league transactions: unowned at the first NFL game's calendar-day start, clear of the league's drop-to-waiver delay, and not acquired by any team during that NFL week. Exclude players already in the hypothetical roster. Multiple replacement slots use distinct candidates from that sample, each valued at the sample mean; a sample player cannot cover two slots. Use actual league scoring, not top-12/24 starter averages. Replacements do not persist to future weeks or count as real transactions. This is a hindsight, optimistic pickup assumption, not guaranteed claim success or a forecast. Nonparticipation can reflect injury, bye or another absence; no injury diagnosis is inferred. No auto-upgrade for a participating starter who scored poorly. Partial weeks get no replacement estimates until complete. All roster scenarios use this same rule. No cap/FAAB constraints or changes to other managers' choices are simulated.
@@ -17,8 +17,8 @@ Wire impact = wire-only minus draft. Trade impact = all-moves minus wire-only, i
 | Metric | Actual | Injury-adjusted estimate | Adjustment |
 |---|---:|---:|---:|
 | Trade Impact | -3.54 | +43.45 | +46.99 |
-| Wire Impact | +129.78 | +146.32 | +16.54 |
-| Total Impact | +126.24 | +189.77 | +63.53 |
+| Wire Impact | +130.02 | +146.56 | +16.54 |
+| Total Impact | +126.48 | +190.01 | +63.53 |
 
 ## Estimated absences
 
@@ -63,27 +63,27 @@ Wire impact = wire-only minus draft. Trade impact = all-moves minus wire-only, i
 ## Other zero-participation games left unchanged
 
 These are not classified as injuries; they may be healthy scratches or other absences.
-- Week 1: Josh Jacobs.
 - Week 1: Zach Charbonnet.
-- Week 2: Josh Jacobs.
+- Week 1: Josh Jacobs.
 - Week 2: Zach Charbonnet.
+- Week 2: Josh Jacobs.
 - Week 3: Omar Cooper Jr..
-- Week 3: Josh Jacobs.
 - Week 3: Zach Charbonnet.
+- Week 3: Josh Jacobs.
 - Week 4: Omar Cooper Jr..
 - Week 4: Josh Jacobs.
 - Week 5: Omar Cooper Jr..
 - Week 5: Josh Jacobs.
 - Week 6: Josh Jacobs.
-- Week 9: Travis Etienne Jr..
 - Week 9: De'Von Achane.
+- Week 9: Travis Etienne Jr..
 - Week 10: De'Von Achane.
 - Week 11: De'Von Achane.
-- Week 12: Davante Adams.
 - Week 12: De'Von Achane.
-- Week 13: Davante Adams.
+- Week 12: Davante Adams.
 - Week 13: Daniel Jones.
 - Week 13: De'Von Achane.
+- Week 13: Davante Adams.
 
 ## Weekly impact
 
@@ -101,7 +101,7 @@ These are not classified as injuries; they may be healthy scratches or other abs
 | 10 | +2.44 | +8.07 | +18.84 | +19.75 |
 | 11 | -0.08 | +7.54 | -2.94 | +11.96 |
 | 12 | +3.40 | +23.31 | +20.40 | +44.99 |
-| 13 | -30.00 | -11.97 | -18.52 | -0.49 |
+| 13 | -30.00 | -11.97 | -18.28 | -0.25 |
 
 ## Week 1 adjusted optimal lineups
 
