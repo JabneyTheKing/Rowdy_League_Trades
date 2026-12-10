@@ -1,6 +1,6 @@
 # Most Improved
 
-Updated 2026-12-10T03:22:37.484573+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 13.
+Updated 2026-12-10T23:11:13.211671+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 13.
 
 Most Improved Score = trade +/- + net waiver improvement + net free-agent improvement. For an add/drop transaction, acquisition improvement is added-player production minus dropped-player production over the added player's ownership window. Standalone drops are ignored. Bench points count. All components use the same August 23 transaction cutoff.
 
@@ -156,6 +156,7 @@ Most Improved Score = trade +/- + net waiver improvement + net free-agent improv
 | Potatomain | Audric Estime | Alvin Kamara | No completed week | 0.00 | 0.00 | +0.00 | pending |
 | RollnWithJesus | Geno Smith | — | 13–13 | 0.00 | 0.00 | +0.00 | scored |
 | SethLL | Jacksonville Jaguars | Zach Wilson | No completed week | 0.00 | 0.00 | +0.00 | scored |
+| SethLL | Las Vegas Raiders | Sam Darnold | No completed week | 0.00 | 0.00 | +0.00 | pending |
 | therealbulker | Malik Willis | Cam Ward | No completed week | 0.00 | 0.00 | +0.00 | scored |
 | therealbulker | Tyreek Hill | Joe Flacco | 4–8 | 0.00 | 0.00 | +0.00 | scored |
 | therealbulker | Cyrus Allen | Keaton Mitchell | No completed week | 0.00 | 0.00 | +0.00 | scored |

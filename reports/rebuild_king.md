@@ -1,6 +1,6 @@
 # Rebuild King
 
-Updated 2026-12-10T03:22:37.484573+00:00. Season 2026; scored through Week 13. Only moves whose first eligible scoring week is Week 2 or later are included.
+Updated 2026-12-10T23:11:13.211671+00:00. Season 2026; scored through Week 13. Only moves whose first eligible scoring week is Week 2 or later are included.
 
 Rebuild King Score = post-Week-1 trade +/- + net waiver improvement + net free-agent improvement. Add/drop transactions subtract the dropped player's production over the added player's ownership window; standalone drops are ignored.
 
@@ -134,6 +134,7 @@ Rebuild King Score = post-Week-1 trade +/- + net waiver improvement + net free-a
 | Potatomain | AJ Barner | — | No completed week | 0.00 | 0.00 | +0.00 | scored |
 | Potatomain | Audric Estime | Alvin Kamara | No completed week | 0.00 | 0.00 | +0.00 | pending |
 | RollnWithJesus | Geno Smith | — | 13–13 | 0.00 | 0.00 | +0.00 | scored |
+| SethLL | Las Vegas Raiders | Sam Darnold | No completed week | 0.00 | 0.00 | +0.00 | pending |
 | therealbulker | Tyreek Hill | Joe Flacco | 4–8 | 0.00 | 0.00 | +0.00 | scored |
 | therealbulker | Cyrus Allen | Keaton Mitchell | No completed week | 0.00 | 0.00 | +0.00 | scored |
 | therealbulker | J.J. McCarthy | — | No completed week | 0.00 | 0.00 | +0.00 | scored |
