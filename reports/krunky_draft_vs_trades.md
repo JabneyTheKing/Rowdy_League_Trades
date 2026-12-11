@@ -1,6 +1,6 @@
 # Krunky — Draft vs. Trades
 
-Updated 2026-12-10T23:11:13.211671+00:00. Through Week 13 (complete).
+Updated 2026-12-11T15:26:34.001774+00:00. Through Week 14 (PARTIAL; available scores and baselines will change).
 ## Temporary waiver coverage
 
 Use rostered players with recorded game participation first. Fill remaining legal slots with a temporary waiver estimate: the mean of the five highest-scoring available players at that position that week (fewer if fewer exist). Availability is reconstructed from the draft and completed league transactions: unowned at the first NFL game's calendar-day start, clear of the league's drop-to-waiver delay, and not acquired by any team during that NFL week. Exclude players already in the hypothetical roster. Multiple replacement slots use distinct candidates from that sample, each valued at the sample mean; a sample player cannot cover two slots. Use actual league scoring, not top-12/24 starter averages. Replacements do not persist to future weeks or count as real transactions. This is a hindsight, optimistic pickup assumption, not guaranteed claim success or a forecast. Nonparticipation can reflect injury, bye or another absence; no injury diagnosis is inferred. No auto-upgrade for a participating starter who scored poorly. Partial weeks get no replacement estimates until complete. All roster scenarios use this same rule. No cap/FAAB constraints or changes to other managers' choices are simulated.
@@ -25,7 +25,8 @@ Each week compares two hindsight-optimal legal starting lineups using raw league
 | 11 | 126.64 | 122.14 | -4.50 |
 | 12 | 208.40 | 202.50 | -5.90 |
 | 13 | 105.76 | 103.56 | -2.20 |
-| **Total** | **1813.51** | **1922.65** | **+109.14** |
+| 14 | 5.50 | 0.00 | -5.50 |
+| **Total** | **1819.01** | **1922.65** | **+103.64** |
 
 ## Original drafted roster
 
@@ -213,3 +214,17 @@ Chris Rodriguez Jr., Brandon Aubrey, Caleb Williams, Malik Nabers, Jalen Coker, 
 | FLEX | Tyler Allgeier | 21.30 | Jaxon Smith-Njigba | 4.20 |
 | K | Brandon Aubrey | 4.00 | Brandon Aubrey | 4.00 |
 | DEF | Waiver cover (DEF) | 9.40 | Waiver cover (DEF) | 9.40 |
+## Week 14 optimal lineups
+
+| Slot | Drafted player | Points | Trade-adjusted player | Points |
+|---|---|---:|---|---:|
+| QB | Caleb Williams | 0.00 | Caleb Williams | 0.00 |
+| RB | Chris Rodriguez Jr. | 0.00 | Chris Rodriguez Jr. | 0.00 |
+| RB | Rhamondre Stevenson | 5.50 | D'Andre Swift | 0.00 |
+| WR | Malik Nabers | 0.00 | Marvin Harrison Jr. | 0.00 |
+| WR | Jalen Coker | 0.00 | Malik Nabers | 0.00 |
+| TE | Travis Kelce | 0.00 | Colston Loveland | 0.00 |
+| FLEX | Jayden Higgins | 0.00 | Jalen Coker | 0.00 |
+| FLEX | Emeka Egbuka | 0.00 | Jayden Higgins | 0.00 |
+| K | Brandon Aubrey | 0.00 | Brandon Aubrey | 0.00 |
+| DEF | Empty slot | 0.00 | Empty slot | 0.00 |

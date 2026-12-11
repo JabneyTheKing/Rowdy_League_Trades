@@ -1,6 +1,6 @@
 # Rowdy League Trades
 
-Updated 2026-12-10T23:11:13.211671+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 13.
+Updated 2026-12-11T15:26:34.001774+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 14.
 
 Player production includes bench points and continues after subsequent trades or drops. Each trade is a separate counterfactual: received minus sent over the same weeks. Repeated players can appear in multiple trades. This is a production leaderboard, not a complete dynasty-value ranking. Picks and FAAB remain listed but unvalued.
 
@@ -27,8 +27,8 @@ First scoring week: **5**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| Krunky | Aaron Jones Sr. (79.00) | Rachaad White (42.90) | 79.00 | 42.90 | +36.10 | scored |
-| Ryan | Rachaad White (42.90) | Aaron Jones Sr. (79.00) | 42.90 | 79.00 | -36.10 | scored |
+| Krunky | Aaron Jones Sr. (87.20) | Rachaad White (42.90) | 87.20 | 42.90 | +44.30 | scored |
+| Ryan | Rachaad White (42.90) | Aaron Jones Sr. (87.20) | 42.90 | 87.20 | -44.30 | scored |
 
 ### Before Week 5: Jabney sends Jadarian Price; Krunky sends James Conner
 
@@ -38,3 +38,7 @@ First scoring week: **5**
 |---|---|---|---:|---:|---:|---|
 | JabneyTheKing / Allen Wake | James Conner (0.00) | Jadarian Price (29.30) | 0.00 | 29.30 | -29.30 | scored |
 | krunky / Grand Theft Aubrey | Jadarian Price (29.30) | James Conner (0.00) | 29.30 | 0.00 | +29.30 | scored |
+
+
+Week 14 is PARTIAL: available points only; totals are recalculated on every refresh, never appended.
+
