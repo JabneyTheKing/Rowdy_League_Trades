@@ -1,6 +1,6 @@
 # Most Improved
 
-Updated 2026-12-11T15:26:34.001774+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 14.
+Updated 2026-12-12T09:47:10.446780+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 14.
 
 Most Improved Score = trade +/- + net waiver improvement + net free-agent improvement. For an add/drop transaction, acquisition improvement is added-player production minus dropped-player production over the added player's ownership window. Standalone drops are ignored. Bench points count. All components use the same August 23 transaction cutoff.
 

@@ -2875,7 +2875,7 @@
     },
     "2026-12": {
       "complete": false,
-      "fetched_at": "2026-12-11T15:26:50.625945+00:00",
+      "fetched_at": "2026-12-12T09:47:28.888021+00:00",
       "rows": [
         {
           "date": "2026-12-01",
@@ -2951,173 +2951,188 @@
           "date": "2026-12-04",
           "description": "Reserve/Injured",
           "name": "Jarrian Jones",
-          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAACAAAAAAAOrMs=",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAADAAAAAAAOrRE=",
           "team": "JAX"
         },
         {
           "date": "2026-12-04",
           "description": "Reserve/Injured",
           "name": "Walker Little",
-          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAACAAAAAAAOrMs=",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAADAAAAAAAOrRE=",
           "team": "JAX"
         },
         {
           "date": "2026-12-05",
           "description": "Reserve/Injured",
           "name": "Ale Kaho",
-          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAACAAAAAAAOrMs=",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAADAAAAAAAOrRE=",
           "team": "WAS"
         },
         {
           "date": "2026-12-05",
           "description": "Reserve/Injured",
           "name": "Brenen Thompson",
-          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAACAAAAAAAOrMs=",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAADAAAAAAAOrRE=",
           "team": "LAC"
         },
         {
           "date": "2026-12-05",
           "description": "Reserve/Injured",
           "name": "Chimere Dike",
-          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAACAAAAAAAOrMs=",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAADAAAAAAAOrRE=",
           "team": "TEN"
         },
         {
           "date": "2026-12-05",
           "description": "Reserve/Injured",
           "name": "Divine Deablo",
-          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAACAAAAAAAOrMs=",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAADAAAAAAAOrRE=",
           "team": "ATL"
         },
         {
           "date": "2026-12-05",
           "description": "Reserve/Injured",
           "name": "Jacob Hummel",
-          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAACAAAAAAAOrMs=",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAADAAAAAAAOrRE=",
           "team": "HOU"
         },
         {
           "date": "2026-12-05",
           "description": "Reserve/Injured",
           "name": "Malcolm Rodriguez",
-          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAACAAAAAAAOrMs=",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAADAAAAAAAOrRE=",
           "team": "DET"
         },
         {
           "date": "2026-12-07",
           "description": "Reserve/Injured",
           "name": "LT Overton",
-          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAACAAAAAAAOrMs=",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAADAAAAAAAOrRE=",
           "team": "DAL"
         },
         {
           "date": "2026-12-07",
           "description": "Reserve/Injured",
           "name": "Matt Dickerson",
-          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAACAAAAAAAOrMs=",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAADAAAAAAAOrRE=",
           "team": "JAX"
         },
         {
           "date": "2026-12-07",
           "description": "Reserve/Injured",
           "name": "TJ Bass",
-          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAACAAAAAAAOrMs=",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAADAAAAAAAOrRE=",
           "team": "DAL"
         },
         {
           "date": "2026-12-08",
           "description": "Reserve/Injured",
           "name": "Bradley Pinion",
-          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAACAAAAAAAOrMs=",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAADAAAAAAAOrRE=",
           "team": "MIA"
         },
         {
           "date": "2026-12-08",
           "description": "Reserve/Injured",
           "name": "Carson Schwesinger",
-          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAACAAAAAAAOrMs=",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAADAAAAAAAOrRE=",
           "team": "CLE"
         },
         {
           "date": "2026-12-08",
           "description": "Reserve/Injured",
           "name": "Chris Johnson",
-          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAACAAAAAAAOrMs=",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAADAAAAAAAOrRE=",
           "team": "MIA"
         },
         {
           "date": "2026-12-08",
           "description": "Reserve/Injured",
           "name": "Ethan Evans",
-          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAACAAAAAAAOrMs=",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAADAAAAAAAOrRE=",
           "team": "LAR"
         },
         {
           "date": "2026-12-08",
           "description": "Reserve/Injured",
           "name": "Malik Mustapha",
-          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAACAAAAAAAOrMs=",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAADAAAAAAAOrRE=",
           "team": "SF"
         },
         {
           "date": "2026-12-08",
           "description": "Reserve/Injured",
           "name": "Rodney McGraw",
-          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAACAAAAAAAOrMs=",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAADAAAAAAAOrRE=",
           "team": "MIA"
         },
         {
           "date": "2026-12-08",
           "description": "Reserve/Injured",
           "name": "Seydou Traore",
-          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAACAAAAAAAOrMs=",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAADAAAAAAAOrRE=",
           "team": "MIA"
         },
         {
           "date": "2026-12-09",
           "description": "Reserve/Injured",
           "name": "Anthony Bradford",
-          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAACAAAAAAAOrMs=",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAADAAAAAAAOrRE=",
           "team": "SEA"
         },
         {
           "date": "2026-12-09",
           "description": "Reserve/Injured",
           "name": "C.J. West",
-          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAACAAAAAAAOrMs=",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAADAAAAAAAOrRE=",
           "team": "SF"
         },
         {
           "date": "2026-12-09",
           "description": "Reserve/Injured",
           "name": "David Montgomery",
-          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAACAAAAAAAOrMs=",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAADAAAAAAAOrRE=",
           "team": "HOU"
         },
         {
           "date": "2026-12-09",
           "description": "Reserve/Injured",
           "name": "Jadarian Price",
-          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAACAAAAAAAOrMs=",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAADAAAAAAAOrRE=",
           "team": "SEA"
         },
         {
           "date": "2026-12-09",
           "description": "Reserve/Injured",
           "name": "Michael Penix Jr.",
-          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAACAAAAAAAOrMs=",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAADAAAAAAAOrRE=",
           "team": "ATL"
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Reserve/Injured",
+          "name": "CJ Donaldson",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAADAAAAAAAOrRE=",
+          "team": "NO"
+        },
+        {
+          "date": "2026-12-11",
+          "description": "Reserve/Injured",
+          "name": "Josh Blackwell",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAADAAAAAAAOrRE=",
+          "team": "CHI"
         }
       ],
       "sources": [
         "https://www.nfl.com/transactions/league/reserve-list/2026/12",
         "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAABAAAAAAAOq7c=",
-        "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAACAAAAAAAOrMs="
+        "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAACAAAAAAAOrMs=",
+        "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAADAAAAAAAOrRE="
       ]
     }
   },
   "season": "2026",
-  "updated_at": "2026-12-11T15:26:50.626199+00:00",
+  "updated_at": "2026-12-12T09:47:28.888396+00:00",
   "weekly": {
     "1": {
       "complete": true,
@@ -13957,7 +13972,7 @@
     },
     "14": {
       "complete": false,
-      "fetched_at": "2026-12-11T15:26:50.103791+00:00",
+      "fetched_at": "2026-12-12T09:47:28.512693+00:00",
       "rows": [
         {
           "injury": "",
@@ -14128,11 +14143,11 @@
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Knee",
           "name": "Omarr Norman-Lott",
           "position": "DT",
           "practice": "Limited Participation in Practice",
-          "status": ""
+          "status": "Out"
         },
         {
           "injury": "",
@@ -14149,11 +14164,11 @@
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Knee",
           "name": "L'Jarius Sneed",
           "position": "CB",
           "practice": "Limited Participation in Practice",
-          "status": ""
+          "status": "Out"
         },
         {
           "injury": "",
@@ -14173,7 +14188,7 @@
           "injury": "",
           "name": "Jonathan Allen",
           "position": "DT",
-          "practice": "Did Not Participate In Practice",
+          "practice": "Limited Participation in Practice",
           "status": ""
         },
         {
@@ -14194,7 +14209,7 @@
           "injury": "",
           "name": "B.J. Hill",
           "position": "DT",
-          "practice": "Limited Participation in Practice",
+          "practice": "Did Not Participate In Practice",
           "status": ""
         },
         {
@@ -14206,31 +14221,38 @@
         },
         {
           "injury": "",
+          "name": "Dexter Lawrence",
+          "position": "DT",
+          "practice": "Did Not Participate In Practice",
+          "status": ""
+        },
+        {
+          "injury": "Hip",
           "name": "Kayshon Boutte",
           "position": "WR",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Out"
         },
         {
-          "injury": "",
+          "injury": "Finger",
           "name": "Trent Brown",
           "position": "T",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Out"
         },
         {
-          "injury": "",
+          "injury": "Shoulder",
           "name": "Tank Dell",
           "position": "WR",
-          "practice": "Limited Participation in Practice",
-          "status": ""
+          "practice": "Full Participation in Practice",
+          "status": "Questionable"
         },
         {
-          "injury": "",
+          "injury": "Groin",
           "name": "Aireontae Ersery",
           "position": "T",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Out"
         },
         {
           "injury": "",
@@ -14240,17 +14262,17 @@
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Back",
           "name": "Jake Hansen",
           "position": "LB",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Out"
         },
         {
           "injury": "",
           "name": "Danielle Hunter",
           "position": "DE",
-          "practice": "Limited Participation in Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
@@ -14279,6 +14301,13 @@
           "name": "Nikko Remigio",
           "position": "WR",
           "practice": "Full Participation in Practice",
+          "status": ""
+        },
+        {
+          "injury": "",
+          "name": "Tremon Smith",
+          "position": "CB",
+          "practice": "Did Not Participate In Practice",
           "status": ""
         },
         {
@@ -14320,29 +14349,29 @@
           "injury": "",
           "name": "Frankie Luvu",
           "position": "LB",
-          "practice": "Limited Participation in Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Ankle",
           "name": "Jordan Magee",
           "position": "LB",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Questionable"
         },
         {
-          "injury": "",
+          "injury": "Neck",
           "name": "Luke McCaffrey",
           "position": "WR",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Out"
         },
         {
-          "injury": "",
+          "injury": "Calf",
           "name": "Charles Omenihu",
           "position": "DE",
-          "practice": "Limited Participation in Practice",
-          "status": ""
+          "practice": "Did Not Participate In Practice",
+          "status": "Out"
         },
         {
           "injury": "",
@@ -14369,14 +14398,21 @@
           "injury": "",
           "name": "Amik Robertson",
           "position": "CB",
-          "practice": "Limited Participation in Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Knee",
           "name": "Antonio Williams",
           "position": "WR",
           "practice": "Did Not Participate In Practice",
+          "status": "Out"
+        },
+        {
+          "injury": "",
+          "name": "Deatrich Wise",
+          "position": "DE",
+          "practice": "Limited Participation in Practice",
           "status": ""
         },
         {
@@ -14394,18 +14430,18 @@
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Shoulder",
           "name": "Eyioma Uwazurike",
           "position": "DE",
           "practice": "Full Participation in Practice",
-          "status": ""
+          "status": "Questionable"
         },
         {
-          "injury": "",
+          "injury": "Shoulder",
           "name": "Anez Cooper",
           "position": "G",
           "practice": "Full Participation in Practice",
-          "status": ""
+          "status": "Questionable"
         },
         {
           "injury": "",
@@ -14415,59 +14451,59 @@
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Back",
           "name": "Blake Freeland",
           "position": "T",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Out"
         },
         {
-          "injury": "",
+          "injury": "Ankle",
           "name": "Marcelino McCrary-Ball",
           "position": "LB",
           "practice": "Full Participation in Practice",
-          "status": ""
+          "status": "Questionable"
         },
         {
-          "injury": "",
+          "injury": "Knee",
           "name": "Malachi Moore",
           "position": "S",
           "practice": "Limited Participation in Practice",
-          "status": ""
+          "status": "Questionable"
         },
         {
           "injury": "",
           "name": "Harrison Phillips",
           "position": "DT",
-          "practice": "Limited Participation in Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Toe",
           "name": "Jamien Sherwood",
           "position": "LB",
           "practice": "Limited Participation in Practice",
-          "status": ""
+          "status": "Questionable"
         },
         {
           "injury": "",
           "name": "Ayden Garnes",
           "position": "CB",
-          "practice": "Did Not Participate In Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Shoulder",
           "name": "Chris Godwin Jr.",
           "position": "WR",
-          "practice": "Limited Participation in Practice",
-          "status": ""
+          "practice": "Full Participation in Practice",
+          "status": "Questionable"
         },
         {
           "injury": "",
           "name": "Bucky Irving",
           "position": "RB",
-          "practice": "Did Not Participate In Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
@@ -14485,11 +14521,11 @@
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Knee, Hamstring",
           "name": "Cody Mauch",
           "position": "G",
-          "practice": "Limited Participation in Practice",
-          "status": ""
+          "practice": "Full Participation in Practice",
+          "status": "Questionable"
         },
         {
           "injury": "",
@@ -14509,7 +14545,7 @@
           "injury": "",
           "name": "A'Shawn Robinson",
           "position": "DT",
-          "practice": "Limited Participation in Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
@@ -14520,31 +14556,31 @@
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Calf",
           "name": "Justin Skule",
           "position": "T",
-          "practice": "Limited Participation in Practice",
-          "status": ""
+          "practice": "Did Not Participate In Practice",
+          "status": "Out"
         },
         {
-          "injury": "",
+          "injury": "Ankle",
           "name": "Antoine Winfield Jr.",
           "position": "S",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Out"
         },
         {
-          "injury": "",
+          "injury": "Illness",
           "name": "Rashod Bateman",
           "position": "WR",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Doubtful"
         },
         {
           "injury": "",
           "name": "Calais Campbell",
           "position": "DT",
-          "practice": "Full Participation in Practice",
+          "practice": "Did Not Participate In Practice",
           "status": ""
         },
         {
@@ -14555,80 +14591,87 @@
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Elbow",
           "name": "Trey Hendrickson",
           "position": "LB",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Out"
         },
         {
-          "injury": "",
+          "injury": "Hand",
           "name": "Olaivavega Ioane",
           "position": "G",
-          "practice": "Full Participation in Practice",
-          "status": ""
+          "practice": "Did Not Participate In Practice",
+          "status": "Questionable"
         },
         {
-          "injury": "",
+          "injury": "Quadricep",
           "name": "Bilhal Kone",
           "position": "CB",
           "practice": "Full Participation in Practice",
-          "status": ""
+          "status": "Questionable"
         },
         {
-          "injury": "",
+          "injury": "Groin",
           "name": "Tyler Loop",
           "position": "K",
           "practice": "Limited Participation in Practice",
-          "status": ""
+          "status": "Questionable"
         },
         {
           "injury": "",
           "name": "Nnamdi Madubuike",
           "position": "DT",
-          "practice": "Limited Participation in Practice",
-          "status": ""
-        },
-        {
-          "injury": "",
-          "name": "Micheal Clemons",
-          "position": "DE",
           "practice": "Full Participation in Practice",
           "status": ""
         },
         {
           "injury": "",
+          "name": "Ronnie Stanley",
+          "position": "T",
+          "practice": "Did Not Participate In Practice",
+          "status": ""
+        },
+        {
+          "injury": "Toe",
+          "name": "Micheal Clemons",
+          "position": "DE",
+          "practice": "Full Participation in Practice",
+          "status": "Questionable"
+        },
+        {
+          "injury": "Ankle",
           "name": "Arden Key",
           "position": "DE",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Out"
         },
         {
-          "injury": "",
+          "injury": "Hamstring",
           "name": "Will Mallory",
           "position": "TE",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Out"
         },
         {
-          "injury": "",
+          "injury": "Hamstring",
           "name": "Seth McGowan",
           "position": "RB",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Questionable"
         },
         {
-          "injury": "",
+          "injury": "Knee",
           "name": "Andrew Ogletree",
           "position": "TE",
-          "practice": "Limited Participation in Practice",
-          "status": ""
+          "practice": "Did Not Participate In Practice",
+          "status": "Questionable"
         },
         {
           "injury": "",
           "name": "Grover Stewart",
           "position": "DT",
-          "practice": "Did Not Participate In Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
@@ -14649,7 +14692,7 @@
           "injury": "",
           "name": "Charvarius Ward",
           "position": "CB",
-          "practice": "Full Participation in Practice",
+          "practice": "Did Not Participate In Practice",
           "status": ""
         },
         {
@@ -14660,9 +14703,16 @@
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Abdomen",
           "name": "Tank Bigsby",
           "position": "RB",
+          "practice": "Full Participation in Practice",
+          "status": "Questionable"
+        },
+        {
+          "injury": "",
+          "name": "Grant Calcaterra",
+          "position": "TE",
           "practice": "Full Participation in Practice",
           "status": ""
         },
@@ -14670,14 +14720,14 @@
           "injury": "",
           "name": "Jihaad Campbell",
           "position": "LB",
-          "practice": "Limited Participation in Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
           "injury": "",
           "name": "Jalen Carter",
           "position": "DT",
-          "practice": "Full Participation in Practice",
+          "practice": "Limited Participation in Practice",
           "status": ""
         },
         {
@@ -14698,7 +14748,7 @@
           "injury": "",
           "name": "Landon Dickerson",
           "position": "G",
-          "practice": "Limited Participation in Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
@@ -14716,17 +14766,17 @@
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Shoulder",
           "name": "Dallas Goedert",
           "position": "TE",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Out"
         },
         {
           "injury": "",
           "name": "Jonathan Greenard",
           "position": "LB",
-          "practice": "Full Participation in Practice",
+          "practice": "Limited Participation in Practice",
           "status": ""
         },
         {
@@ -14737,17 +14787,24 @@
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Ankle",
           "name": "Jonathan Jones",
           "position": "CB",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Out"
         },
         {
           "injury": "",
           "name": "Drew Kendall",
           "position": "C",
-          "practice": "Limited Participation in Practice",
+          "practice": "Full Participation in Practice",
+          "status": ""
+        },
+        {
+          "injury": "",
+          "name": "Makai Lemon",
+          "position": "WR",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
@@ -14775,7 +14832,7 @@
           "injury": "",
           "name": "Quinyon Mitchell",
           "position": "CB",
-          "practice": "Limited Participation in Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
@@ -14793,18 +14850,18 @@
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Foot",
           "name": "Kenny Moore II",
           "position": "CB",
           "practice": "Limited Participation in Practice",
-          "status": ""
+          "status": "Questionable"
         },
         {
-          "injury": "",
+          "injury": "Hamstring",
           "name": "Kelee Ringo",
           "position": "CB",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Out"
         },
         {
           "injury": "",
@@ -14817,28 +14874,28 @@
           "injury": "",
           "name": "DeVonta Smith",
           "position": "WR",
-          "practice": "Limited Participation in Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Concussion, Elbow",
           "name": "Jeremiah Trotter Jr.",
           "position": "LB",
-          "practice": "Did Not Participate In Practice",
-          "status": ""
+          "practice": "Limited Participation in Practice",
+          "status": "Out"
         },
         {
-          "injury": "",
+          "injury": "Quadricep",
           "name": "Riq Woolen",
           "position": "CB",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Out"
         },
         {
           "injury": "",
           "name": "Byron Young",
           "position": "DT",
-          "practice": "Limited Participation in Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
@@ -14849,60 +14906,60 @@
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Hamstring",
           "name": "Billy Bowman Jr.",
           "position": "CB",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Out"
         },
         {
           "injury": "",
           "name": "Zachariah Branch",
           "position": "WR",
-          "practice": "Limited Participation in Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Calf",
           "name": "Sydney Brown",
           "position": "S",
-          "practice": "Limited Participation in Practice",
-          "status": ""
+          "practice": "Did Not Participate In Practice",
+          "status": "Questionable"
         },
         {
-          "injury": "",
+          "injury": "Concussion",
           "name": "Beaux Collins",
           "position": "WR",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Out"
         },
         {
           "injury": "",
           "name": "Kendal Daniels",
           "position": "LB",
-          "practice": "Limited Participation in Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Knee",
           "name": "Gervon Dexter Sr.",
           "position": "DT",
-          "practice": "Did Not Participate In Practice",
-          "status": ""
+          "practice": "Limited Participation in Practice",
+          "status": "Questionable"
         },
         {
           "injury": "",
           "name": "Jahan Dotson",
           "position": "WR",
-          "practice": "Limited Participation in Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Hamstring",
           "name": "Samson Ebukam",
           "position": "DE",
-          "practice": "Limited Participation in Practice",
-          "status": ""
+          "practice": "Full Participation in Practice",
+          "status": "Questionable"
         },
         {
           "injury": "",
@@ -14912,144 +14969,165 @@
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Hip",
           "name": "LaCale London",
           "position": "DT",
           "practice": "Did Not Participate In Practice",
+          "status": "Out"
+        },
+        {
+          "injury": "",
+          "name": "Jake Matthews",
+          "position": "T",
+          "practice": "Limited Participation in Practice",
           "status": ""
         },
         {
           "injury": "",
-          "name": "Kyle Pitts",
-          "position": "TE",
+          "name": "Ethan Onianwa",
+          "position": "T",
           "practice": "Did Not Participate In Practice",
           "status": ""
+        },
+        {
+          "injury": "Foot",
+          "name": "Kyle Pitts",
+          "position": "TE",
+          "practice": "Limited Participation in Practice",
+          "status": "Questionable"
         },
         {
           "injury": "",
           "name": "Za'Darius Smith",
           "position": "DE",
-          "practice": "Full Participation in Practice",
+          "practice": "Did Not Participate In Practice",
           "status": ""
         },
         {
           "injury": "",
           "name": "Jawaan Taylor",
           "position": "T",
-          "practice": "Did Not Participate In Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
           "injury": "",
+          "name": "Cameron Thomas",
+          "position": "DE",
+          "practice": "Limited Participation in Practice",
+          "status": ""
+        },
+        {
+          "injury": "Illness",
           "name": "Cameron Williams",
           "position": "T",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Questionable"
         },
         {
           "injury": "",
           "name": "Derek Barnett",
           "position": "DE",
-          "practice": "Limited Participation in Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
           "injury": "",
           "name": "Denzel Boston",
           "position": "WR",
-          "practice": "Limited Participation in Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
           "injury": "",
           "name": "KC Concepcion",
           "position": "WR",
-          "practice": "Limited Participation in Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
           "injury": "",
           "name": "Malachi Corley",
           "position": "WR",
-          "practice": "Limited Participation in Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
           "injury": "",
           "name": "Harold Fannin Jr.",
           "position": "TE",
-          "practice": "Limited Participation in Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
           "injury": "",
           "name": "Mason Graham",
           "position": "DT",
-          "practice": "Limited Participation in Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Ankle, Knee",
           "name": "Mike Hall Jr.",
           "position": "DT",
           "practice": "Limited Participation in Practice",
-          "status": ""
+          "status": "Questionable"
         },
         {
           "injury": "",
           "name": "Tytus Howard",
           "position": "T",
-          "practice": "Limited Participation in Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
           "injury": "",
           "name": "Elgton Jenkins",
           "position": "C",
-          "practice": "Limited Participation in Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
           "injury": "",
           "name": "Jerry Jeudy",
           "position": "WR",
-          "practice": "Limited Participation in Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Concussion",
           "name": "Quinshon Judkins",
           "position": "RB",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Out"
         },
         {
           "injury": "",
           "name": "Toriano Pride Jr.",
           "position": "CB",
-          "practice": "Limited Participation in Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
           "injury": "",
           "name": "Quincy Williams",
           "position": "LB",
-          "practice": "Limited Participation in Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Knee",
           "name": "Barion Brown",
           "position": "WR",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Out"
         },
         {
-          "injury": "",
+          "injury": "Knee",
           "name": "CJ Donaldson",
           "position": "RB",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Out"
         },
         {
           "injury": "",
@@ -15059,11 +15137,18 @@
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Shin",
           "name": "Martin Emerson",
           "position": "CB",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Out"
+        },
+        {
+          "injury": "Hip",
+          "name": "Carl Granderson",
+          "position": "LB",
+          "practice": "Did Not Participate In Practice",
+          "status": "Questionable"
         },
         {
           "injury": "",
@@ -15080,32 +15165,32 @@
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Shoulder",
           "name": "Tyler Shough",
           "position": "QB",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Out"
         },
         {
-          "injury": "",
+          "injury": "Hip",
           "name": "Charlie Smyth",
           "position": "K",
-          "practice": "Limited Participation in Practice",
-          "status": ""
+          "practice": "Full Participation in Practice",
+          "status": "Questionable"
         },
         {
-          "injury": "",
+          "injury": "Knee",
           "name": "Ikem Ekwonu",
           "position": "T",
           "practice": "Limited Participation in Practice",
-          "status": ""
+          "status": "Questionable"
         },
         {
-          "injury": "",
+          "injury": "Wrist",
           "name": "Feleipe Franks",
           "position": "TE",
-          "practice": "Limited Participation in Practice",
-          "status": ""
+          "practice": "Full Participation in Practice",
+          "status": "Questionable"
         },
         {
           "injury": "",
@@ -15118,21 +15203,21 @@
           "injury": "",
           "name": "Robert Hunt",
           "position": "G",
-          "practice": "Limited Participation in Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Ankle",
           "name": "Patrick Jones II",
           "position": "LB",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Out"
         },
         {
           "injury": "",
           "name": "Damien Lewis",
           "position": "G",
-          "practice": "Limited Participation in Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
@@ -15146,15 +15231,15 @@
           "injury": "",
           "name": "Tommy Tremble",
           "position": "TE",
-          "practice": "Limited Participation in Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Knee",
           "name": "Darren Waller",
           "position": "TE",
-          "practice": "Limited Participation in Practice",
-          "status": ""
+          "practice": "Did Not Participate In Practice",
+          "status": "Questionable"
         },
         {
           "injury": "",
@@ -15164,11 +15249,11 @@
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Ankle",
           "name": "Josh Blackwell",
           "position": "CB",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Out"
         },
         {
           "injury": "",
@@ -15178,31 +15263,31 @@
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Abdomen",
           "name": "Hayden Large",
           "position": "TE",
           "practice": "Full Participation in Practice",
-          "status": ""
+          "status": "Questionable"
         },
         {
-          "injury": "",
+          "injury": "Knee",
           "name": "Colston Loveland",
           "position": "TE",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Out"
         },
         {
-          "injury": "",
+          "injury": "Knee",
           "name": "D'Andre Swift",
           "position": "RB",
           "practice": "Limited Participation in Practice",
-          "status": ""
+          "status": "Questionable"
         },
         {
           "injury": "",
           "name": "Zayne Anderson",
           "position": "S",
-          "practice": "Limited Participation in Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
@@ -15220,25 +15305,25 @@
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Ankle",
           "name": "Ollie Gordon II",
           "position": "RB",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Doubtful"
         },
         {
-          "injury": "",
+          "injury": "Elbow, Knee",
           "name": "Austin Jackson",
           "position": "T",
-          "practice": "Did Not Participate In Practice",
-          "status": ""
+          "practice": "Limited Participation in Practice",
+          "status": "Doubtful"
         },
         {
-          "injury": "",
+          "injury": "Ankle",
           "name": "Trey Moore",
           "position": "LB",
           "practice": "Limited Participation in Practice",
-          "status": ""
+          "status": "Doubtful"
         },
         {
           "injury": "",
@@ -15248,31 +15333,31 @@
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Groin, Quadricep",
           "name": "Dante Trader Jr.",
           "position": "S",
           "practice": "Limited Participation in Practice",
-          "status": ""
+          "status": "Questionable"
         },
         {
-          "injury": "",
+          "injury": "Quadricep",
           "name": "Jared Wayne",
           "position": "WR",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Out"
         },
         {
-          "injury": "",
+          "injury": "Groin",
           "name": "Malik Willis",
           "position": "QB",
           "practice": "Limited Participation in Practice",
-          "status": ""
+          "status": "Questionable"
         },
         {
           "injury": "",
           "name": "Jackson Woodard",
           "position": "LB",
-          "practice": "Limited Participation in Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
@@ -15286,43 +15371,50 @@
           "injury": "",
           "name": "Cordale Flott",
           "position": "CB",
-          "practice": "Did Not Participate In Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Back, Foot",
           "name": "John Franklin-Myers",
           "position": "DE",
-          "practice": "Limited Participation in Practice",
-          "status": ""
+          "practice": "Full Participation in Practice",
+          "status": "Questionable"
         },
         {
-          "injury": "",
+          "injury": "Hamstring",
           "name": "Truman Jones",
           "position": "DE",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Out"
         },
         {
-          "injury": "",
+          "injury": "Biceps",
           "name": "Dan Moore Jr.",
           "position": "T",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Out"
         },
         {
           "injury": "",
           "name": "Tony Pollard",
           "position": "RB",
-          "practice": "Did Not Participate In Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Illness",
+          "name": "Micah Robinson",
+          "position": "CB",
+          "practice": "Did Not Participate In Practice",
+          "status": "Questionable"
+        },
+        {
+          "injury": "Foot",
           "name": "Jackson Slater",
           "position": "G",
           "practice": "Full Participation in Practice",
-          "status": ""
+          "status": "Questionable"
         },
         {
           "injury": "",
@@ -15339,67 +15431,74 @@
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Hamstring",
           "name": "Chandler Zavala",
           "position": "G",
-          "practice": "Limited Participation in Practice",
-          "status": ""
+          "practice": "Full Participation in Practice",
+          "status": "Questionable"
         },
         {
-          "injury": "",
+          "injury": "Knee",
           "name": "Joe Bachie",
           "position": "LB",
-          "practice": "Limited Participation in Practice",
-          "status": ""
+          "practice": "Did Not Participate In Practice",
+          "status": "Out"
         },
         {
-          "injury": "",
+          "injury": "Ankle",
           "name": "Jahmyr Gibbs",
           "position": "RB",
-          "practice": "Did Not Participate In Practice",
-          "status": ""
+          "practice": "Limited Participation in Practice",
+          "status": "Questionable"
         },
         {
-          "injury": "",
+          "injury": "Shoulder",
           "name": "Tyler Lacy",
           "position": "DE",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Out"
         },
         {
-          "injury": "",
+          "injury": "Back",
+          "name": "Seth McLaughlin",
+          "position": "C",
+          "practice": "Did Not Participate In Practice",
+          "status": "Questionable"
+        },
+        {
+          "injury": "Ankle",
           "name": "Derrick Moore",
           "position": "DE",
           "practice": "Limited Participation in Practice",
-          "status": ""
+          "status": "Questionable"
         },
         {
-          "injury": "",
+          "injury": "Back",
           "name": "Isiah Pacheco",
           "position": "RB",
           "practice": "Full Participation in Practice",
-          "status": ""
+          "status": "Questionable"
         },
         {
-          "injury": "",
+          "injury": "Shoulder",
           "name": "Ennis Rakestraw Jr.",
           "position": "CB",
           "practice": "Limited Participation in Practice",
-          "status": ""
+          "status": "Questionable"
         },
         {
-          "injury": "",
+          "injury": "Knee",
           "name": "Penei Sewell",
           "position": "T",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Out"
         },
         {
-          "injury": "",
+          "injury": "Shoulder",
           "name": "Travis Burke",
           "position": "T",
           "practice": "Limited Participation in Practice",
-          "status": ""
+          "status": "Questionable"
         },
         {
           "injury": "",
@@ -15412,22 +15511,22 @@
           "injury": "",
           "name": "Bud Dupree",
           "position": "DE",
-          "practice": "Did Not Participate In Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Back",
           "name": "Tre Harris",
           "position": "WR",
-          "practice": "Limited Participation in Practice",
-          "status": ""
+          "practice": "Did Not Participate In Practice",
+          "status": "Questionable"
         },
         {
-          "injury": "",
+          "injury": "Knee",
           "name": "Daiyan Henley",
           "position": "LB",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Out"
         },
         {
           "injury": "",
@@ -15454,7 +15553,7 @@
           "injury": "",
           "name": "Teair Tart",
           "position": "DT",
-          "practice": "Limited Participation in Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
@@ -15472,25 +15571,25 @@
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Knee",
           "name": "Kimani Vidal",
           "position": "RB",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Out"
         },
         {
-          "injury": "",
+          "injury": "Groin",
           "name": "Theo Wease Jr.",
           "position": "WR",
-          "practice": "Did Not Participate In Practice",
-          "status": ""
+          "practice": "Limited Participation in Practice",
+          "status": "Questionable"
         },
         {
-          "injury": "",
+          "injury": "Ankle",
           "name": "Brock Bowers",
           "position": "TE",
           "practice": "Limited Participation in Practice",
-          "status": ""
+          "status": "Questionable"
         },
         {
           "injury": "",
@@ -15503,7 +15602,7 @@
           "injury": "",
           "name": "Maxx Crosby",
           "position": "DE",
-          "practice": "Limited Participation in Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
@@ -15521,11 +15620,11 @@
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Hamstring",
           "name": "Darrell Luter Jr.",
           "position": "CB",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Out"
         },
         {
           "injury": "",
@@ -15535,11 +15634,11 @@
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Elbow",
           "name": "JJ Pegues",
           "position": "DT",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Out"
         },
         {
           "injury": "",
@@ -15563,11 +15662,11 @@
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Groin",
           "name": "Korie Black",
           "position": "CB",
           "practice": "Full Participation in Practice",
-          "status": ""
+          "status": "Questionable"
         },
         {
           "injury": "",
@@ -15587,7 +15686,7 @@
           "injury": "",
           "name": "Jermaine Eluemunor",
           "position": "T",
-          "practice": "Limited Participation in Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
@@ -15601,7 +15700,7 @@
           "injury": "",
           "name": "Colton Hood",
           "position": "CB",
-          "practice": "Limited Participation in Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
@@ -15627,16 +15726,23 @@
         },
         {
           "injury": "",
+          "name": "Von Miller",
+          "position": "LB",
+          "practice": "Did Not Participate In Practice",
+          "status": ""
+        },
+        {
+          "injury": "",
           "name": "Malik Nabers",
           "position": "WR",
-          "practice": "Limited Participation in Practice",
+          "practice": "Did Not Participate In Practice",
           "status": ""
         },
         {
           "injury": "",
           "name": "Tyler Nubin",
           "position": "S",
-          "practice": "Limited Participation in Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
@@ -15661,46 +15767,46 @@
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Hamstring",
           "name": "Tyrone Tracy Jr.",
           "position": "RB",
           "practice": "Limited Participation in Practice",
-          "status": ""
+          "status": "Questionable"
         },
         {
           "injury": "",
           "name": "Irvin Charles",
           "position": "WR",
-          "practice": "Limited Participation in Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Not injury related - personal matter",
           "name": "Michael Dickson",
           "position": "P",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Questionable"
         },
         {
           "injury": "",
           "name": "Ernest Jones",
           "position": "LB",
-          "practice": "Limited Participation in Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Ankle",
           "name": "Abraham Lucas",
           "position": "T",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Out"
         },
         {
-          "injury": "",
+          "injury": "Knee",
           "name": "Quenton Nelson",
           "position": "G",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Questionable"
         },
         {
           "injury": "",
@@ -15710,18 +15816,18 @@
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Hamstring",
           "name": "Nehemiah Pritchett",
           "position": "CB",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Out"
         },
         {
-          "injury": "",
+          "injury": "Toe",
           "name": "Jarran Reed",
           "position": "DT",
-          "practice": "Limited Participation in Practice",
-          "status": ""
+          "practice": "Did Not Participate In Practice",
+          "status": "Doubtful"
         },
         {
           "injury": "",
@@ -15734,7 +15840,7 @@
           "injury": "",
           "name": "Emanuel Wilson",
           "position": "RB",
-          "practice": "Limited Participation in Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
@@ -15753,15 +15859,29 @@
         },
         {
           "injury": "",
-          "name": "Emmanuel Forbes",
-          "position": "CB",
-          "practice": "Limited Participation in Practice",
+          "name": "Aaron Donald",
+          "position": "DT",
+          "practice": "Did Not Participate In Practice",
           "status": ""
         },
         {
           "injury": "",
+          "name": "Emmanuel Forbes",
+          "position": "CB",
+          "practice": "Full Participation in Practice",
+          "status": ""
+        },
+        {
+          "injury": "Hamstring, Knee",
           "name": "Myles Garrett",
           "position": "LB",
+          "practice": "Limited Participation in Practice",
+          "status": "Questionable"
+        },
+        {
+          "injury": "",
+          "name": "Tyler Higbee",
+          "position": "TE",
           "practice": "Did Not Participate In Practice",
           "status": ""
         },
@@ -15773,11 +15893,11 @@
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Knee",
           "name": "Omar Speights",
           "position": "LB",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Out"
         },
         {
           "injury": "",
@@ -15787,10 +15907,24 @@
           "status": ""
         },
         {
+          "injury": "Hamstring",
+          "name": "Josh Wallace",
+          "position": "CB",
+          "practice": "Limited Participation in Practice",
+          "status": "Doubtful"
+        },
+        {
           "injury": "",
           "name": "Kyren Williams",
           "position": "RB",
-          "practice": "Limited Participation in Practice",
+          "practice": "Full Participation in Practice",
+          "status": ""
+        },
+        {
+          "injury": "",
+          "name": "Byron Young",
+          "position": "LB",
+          "practice": "Did Not Participate In Practice",
           "status": ""
         },
         {
@@ -15801,11 +15935,11 @@
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Achilles",
           "name": "Mike Evans",
           "position": "WR",
-          "practice": "Did Not Participate In Practice",
-          "status": ""
+          "practice": "Limited Participation in Practice",
+          "status": "Questionable"
         },
         {
           "injury": "",
@@ -15818,7 +15952,7 @@
           "injury": "",
           "name": "Mac Jones",
           "position": "QB",
-          "practice": "Limited Participation in Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
@@ -15836,25 +15970,25 @@
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Knee",
           "name": "Dominick Puni",
           "position": "G",
-          "practice": "Did Not Participate In Practice",
-          "status": ""
+          "practice": "Limited Participation in Practice",
+          "status": "Questionable"
         },
         {
-          "injury": "",
+          "injury": "Shoulder",
           "name": "Deebo Samuel Sr.",
           "position": "WR",
           "practice": "Limited Participation in Practice",
-          "status": ""
+          "status": "Questionable"
         },
         {
-          "injury": "",
+          "injury": "Shoulder",
           "name": "Upton Stout",
           "position": "CB",
           "practice": "Limited Participation in Practice",
-          "status": ""
+          "status": "Questionable"
         },
         {
           "injury": "",
@@ -15872,6 +16006,13 @@
         },
         {
           "injury": "",
+          "name": "Terrel Bernard",
+          "position": "LB",
+          "practice": "Did Not Participate In Practice",
+          "status": ""
+        },
+        {
+          "injury": "",
           "name": "Dion Dawkins",
           "position": "T",
           "practice": "Full Participation in Practice",
@@ -15879,10 +16020,17 @@
         },
         {
           "injury": "",
+          "name": "Ed Oliver",
+          "position": "DE",
+          "practice": "Did Not Participate In Practice",
+          "status": ""
+        },
+        {
+          "injury": "Knee",
           "name": "Greg Rousseau",
           "position": "LB",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Out"
         },
         {
           "injury": "",
@@ -15892,18 +16040,18 @@
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Elbow, Shoulder",
           "name": "Aaron Banks",
           "position": "G",
           "practice": "Limited Participation in Practice",
-          "status": ""
+          "status": "Questionable"
         },
         {
-          "injury": "",
+          "injury": "Calf",
           "name": "Jonathan Ford",
           "position": "DT",
           "practice": "Limited Participation in Practice",
-          "status": ""
+          "status": "Questionable"
         },
         {
           "injury": "",
@@ -15913,32 +16061,32 @@
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Finger, Ankle",
           "name": "Josh Jacobs",
           "position": "RB",
           "practice": "Limited Participation in Practice",
-          "status": ""
+          "status": "Questionable"
         },
         {
-          "injury": "",
+          "injury": "Quadricep",
           "name": "Jacob Monk",
           "position": "C",
           "practice": "Limited Participation in Practice",
-          "status": ""
+          "status": "Questionable"
         },
         {
-          "injury": "",
+          "injury": "Rib",
           "name": "Skyy Moore",
           "position": "WR",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Out"
         },
         {
-          "injury": "",
+          "injury": "Calf",
           "name": "Collin Oliver",
           "position": "LB",
           "practice": "Limited Participation in Practice",
-          "status": ""
+          "status": "Out"
         },
         {
           "injury": "",
@@ -15948,10 +16096,17 @@
           "status": ""
         },
         {
+          "injury": "Ankle",
+          "name": "Sean Rhyan",
+          "position": "C",
+          "practice": "Limited Participation in Practice",
+          "status": "Questionable"
+        },
+        {
           "injury": "",
           "name": "Lukas Van Ness",
           "position": "LB",
-          "practice": "Did Not Participate In Practice",
+          "practice": "Limited Participation in Practice",
           "status": ""
         },
         {
@@ -15972,7 +16127,7 @@
           "injury": "",
           "name": "Rico Dowdle",
           "position": "RB",
-          "practice": "Limited Participation in Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
@@ -15984,9 +16139,16 @@
         },
         {
           "injury": "",
+          "name": "Cameron Heyward",
+          "position": "DT",
+          "practice": "Did Not Participate In Practice",
+          "status": ""
+        },
+        {
+          "injury": "",
           "name": "Donte Kent",
           "position": "CB",
-          "practice": "Limited Participation in Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
@@ -16000,20 +16162,27 @@
           "injury": "",
           "name": "Jack Sawyer",
           "position": "LB",
-          "practice": "Limited Participation in Practice",
+          "practice": "Did Not Participate In Practice",
           "status": ""
         },
         {
           "injury": "",
           "name": "Robert Tonyan",
           "position": "TE",
-          "practice": "Did Not Participate In Practice",
+          "practice": "Limited Participation in Practice",
           "status": ""
         },
         {
           "injury": "",
           "name": "Darnell Washington",
           "position": "TE",
+          "practice": "Full Participation in Practice",
+          "status": ""
+        },
+        {
+          "injury": "",
+          "name": "T.J. Watt",
+          "position": "LB",
           "practice": "Did Not Participate In Practice",
           "status": ""
         },
@@ -16035,7 +16204,7 @@
           "injury": "",
           "name": "Jalen McLeod",
           "position": "LB",
-          "practice": "Limited Participation in Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
@@ -16068,9 +16237,16 @@
         },
         {
           "injury": "",
+          "name": "Foyesade Oluokun",
+          "position": "LB",
+          "practice": "Did Not Participate In Practice",
+          "status": ""
+        },
+        {
+          "injury": "",
           "name": "Caleb Ransaw",
           "position": "S",
-          "practice": "Limited Participation in Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
