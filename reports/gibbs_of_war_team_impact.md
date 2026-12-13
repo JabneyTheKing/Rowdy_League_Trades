@@ -1,6 +1,6 @@
 # Gibbs of War — Team Impact
 
-Updated 2026-12-13T04:42:41.926116+00:00. Through Week 14 (PARTIAL).
+Updated 2026-12-13T21:58:18.173679+00:00. Through Week 14 (PARTIAL).
 ## Temporary waiver coverage
 
 Use rostered players with recorded game participation first. Fill remaining legal slots with a temporary waiver estimate: the mean of the five highest-scoring available players at that position that week (fewer if fewer exist). Availability is reconstructed from the draft and completed league transactions: unowned at the first NFL game's calendar-day start, clear of the league's drop-to-waiver delay, and not acquired by any team during that NFL week. Exclude players already in the hypothetical roster. Multiple replacement slots use distinct candidates from that sample, each valued at the sample mean; a sample player cannot cover two slots. Use actual league scoring, not top-12/24 starter averages. Replacements do not persist to future weeks or count as real transactions. This is a hindsight, optimistic pickup assumption, not guaranteed claim success or a forecast. Nonparticipation can reflect injury, bye or another absence; no injury diagnosis is inferred. No auto-upgrade for a participating starter who scored poorly. Partial weeks get no replacement estimates until complete. All roster scenarios use this same rule. No cap/FAAB constraints or changes to other managers' choices are simulated.
@@ -14,18 +14,18 @@ Each week optimizes the legal starting lineup for four roster scenarios, using t
 
 | Scenario | Cumulative optimal points |
 |---|---:|
-| Original draft | 1568.47 |
-| Draft + trades only | 1953.04 |
-| Draft + waiver / FA moves only | 1616.56 |
-| All moves (weekly team) | 1955.94 |
+| Original draft | 1674.71 |
+| Draft + trades only | 2037.64 |
+| Draft + waiver / FA moves only | 1724.70 |
+| All moves (weekly team) | 2039.30 |
 
 | Attribution | Improvement |
 |---|---:|
-| Waiver / FA baseline impact | +48.09 |
-| Trade impact with wire moves held fixed | +339.38 |
-| **Total improvement** | **+387.47** |
-| Trades-only effect (reference, not additive) | +384.57 |
-| Trade / wire interaction (included in trade impact) | -45.19 |
+| Waiver / FA baseline impact | +49.99 |
+| Trade impact with wire moves held fixed | +314.60 |
+| **Total improvement** | **+364.59** |
+| Trades-only effect (reference, not additive) | +362.93 |
+| Trade / wire interaction (included in trade impact) | -48.33 |
 
 | Week | Draft | Trades only | Wire only | All moves | Wire impact | Trade impact | Total gain |
 |---:|---:|---:|---:|---:|---:|---:|---:|
@@ -42,7 +42,7 @@ Each week optimizes the legal starting lineup for four roster scenarios, using t
 | 11 | 111.64 | 180.60 | 98.24 | 167.20 | -13.40 | 68.96 | 55.56 |
 | 12 | 166.79 | 208.54 | 165.02 | 197.14 | -1.77 | 32.12 | 30.35 |
 | 13 | 97.16 | 130.22 | 107.90 | 122.24 | 10.74 | 14.34 | 25.08 |
-| 14 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| 14 | 106.24 | 84.60 | 108.14 | 83.36 | 1.90 | -24.78 | -22.88 |
 
 ## Current roster inventory
 
@@ -238,13 +238,13 @@ Replaying completed eligible moves from the draft matches this live roster.
 
 | Slot | Wire-only player | Points | All-moves player | Points |
 |---|---|---:|---|---:|
-| QB | Cam Ward | 0.00 | Dak Prescott | 0.00 |
-| RB | Woody Marks | 0.00 | Bucky Irving | 0.00 |
-| RB | Kyle Monangai | 0.00 | Woody Marks | 0.00 |
-| WR | Jordyn Tyson | 0.00 | Jordyn Tyson | 0.00 |
-| WR | KC Concepcion Jr. | 0.00 | KC Concepcion Jr. | 0.00 |
-| TE | Sam LaPorta | 0.00 | Eli Raridon | 0.00 |
-| FLEX | Eli Raridon | 0.00 | Kyle Monangai | 0.00 |
-| FLEX | Terry McLaurin | 0.00 | Nico Collins | 0.00 |
-| K | Chase McLaughlin | 0.00 | Chase McLaughlin | 0.00 |
-| DEF | Kansas City Chiefs | 0.00 | Kansas City Chiefs | 0.00 |
+| QB | Cam Ward | 21.54 | Matthew Stafford | 1.76 |
+| RB | Woody Marks | 7.00 | Bucky Irving | 7.80 |
+| RB | Kyle Monangai | 15.70 | Kyle Monangai | 15.70 |
+| WR | Jordyn Tyson | 10.10 | KC Concepcion Jr. | 12.40 |
+| WR | KC Concepcion Jr. | 12.40 | Nico Collins | 11.80 |
+| TE | Sam LaPorta | 5.80 | Eli Raridon | 0.00 |
+| FLEX | Nico Collins | 11.80 | Jordyn Tyson | 10.10 |
+| FLEX | Zay Flowers | 16.80 | Zay Flowers | 16.80 |
+| K | Chase McLaughlin | 2.00 | Chase McLaughlin | 2.00 |
+| DEF | Kansas City Chiefs | 5.00 | Kansas City Chiefs | 5.00 |

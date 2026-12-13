@@ -1,6 +1,6 @@
 # Jabney — Team Impact
 
-Updated 2026-12-13T04:42:41.926116+00:00. Through Week 14 (PARTIAL).
+Updated 2026-12-13T21:58:18.173679+00:00. Through Week 14 (PARTIAL).
 ## Temporary waiver coverage
 
 Use rostered players with recorded game participation first. Fill remaining legal slots with a temporary waiver estimate: the mean of the five highest-scoring available players at that position that week (fewer if fewer exist). Availability is reconstructed from the draft and completed league transactions: unowned at the first NFL game's calendar-day start, clear of the league's drop-to-waiver delay, and not acquired by any team during that NFL week. Exclude players already in the hypothetical roster. Multiple replacement slots use distinct candidates from that sample, each valued at the sample mean; a sample player cannot cover two slots. Use actual league scoring, not top-12/24 starter averages. Replacements do not persist to future weeks or count as real transactions. This is a hindsight, optimistic pickup assumption, not guaranteed claim success or a forecast. Nonparticipation can reflect injury, bye or another absence; no injury diagnosis is inferred. No auto-upgrade for a participating starter who scored poorly. Partial weeks get no replacement estimates until complete. All roster scenarios use this same rule. No cap/FAAB constraints or changes to other managers' choices are simulated.
@@ -14,18 +14,18 @@ Each week optimizes the legal starting lineup for four roster scenarios, using t
 
 | Scenario | Cumulative optimal points |
 |---|---:|
-| Original draft | 1530.36 |
-| Draft + trades only | 1569.64 |
-| Draft + waiver / FA moves only | 1666.92 |
-| All moves (weekly team) | 1663.38 |
+| Original draft | 1599.76 |
+| Draft + trades only | 1629.14 |
+| Draft + waiver / FA moves only | 1751.92 |
+| All moves (weekly team) | 1739.28 |
 
 | Attribution | Improvement |
 |---|---:|
-| Waiver / FA baseline impact | +136.56 |
-| Trade impact with wire moves held fixed | -3.54 |
-| **Total improvement** | **+133.02** |
-| Trades-only effect (reference, not additive) | +39.28 |
-| Trade / wire interaction (included in trade impact) | -42.82 |
+| Waiver / FA baseline impact | +152.16 |
+| Trade impact with wire moves held fixed | -12.64 |
+| **Total improvement** | **+139.52** |
+| Trades-only effect (reference, not additive) | +29.38 |
+| Trade / wire interaction (included in trade impact) | -42.02 |
 
 | Week | Draft | Trades only | Wire only | All moves | Wire impact | Trade impact | Total gain |
 |---:|---:|---:|---:|---:|---:|---:|---:|
@@ -42,7 +42,7 @@ Each week optimizes the legal starting lineup for four roster scenarios, using t
 | 11 | 100.94 | 115.46 | 98.08 | 98.00 | -2.86 | -0.08 | -2.94 |
 | 12 | 68.64 | 92.29 | 85.64 | 89.04 | 17.00 | 3.40 | 20.40 |
 | 13 | 128.86 | 98.81 | 140.58 | 110.58 | 11.72 | -30.00 | -18.28 |
-| 14 | 0.00 | 0.00 | 6.54 | 6.54 | 6.54 | 0.00 | 6.54 |
+| 14 | 69.40 | 59.50 | 91.54 | 82.44 | 22.14 | -9.10 | 13.04 |
 
 ## Current roster inventory
 
@@ -239,12 +239,12 @@ Replaying completed eligible moves from the draft matches this live roster.
 | Slot | Wire-only player | Points | All-moves player | Points |
 |---|---|---:|---|---:|
 | QB | Kirk Cousins | 6.54 | Kirk Cousins | 6.54 |
-| RB | Braelon Allen | 0.00 | Braelon Allen | 0.00 |
-| RB | Quinshon Judkins | 0.00 | Joe Mixon | 0.00 |
-| WR | Luther Burden III | 0.00 | Luther Burden III | 0.00 |
-| WR | Antonio Williams | 0.00 | Germie Bernard | 0.00 |
-| TE | Kenyon Sadiq | 0.00 | Harold Fannin Jr. | 0.00 |
-| FLEX | Jadarian Price | 0.00 | Antonio Williams | 0.00 |
-| FLEX | Keenan Allen | 0.00 | Keenan Allen | 0.00 |
-| K | Spencer Shrader | 0.00 | Spencer Shrader | 0.00 |
-| DEF | Houston Texans | 0.00 | Houston Texans | 0.00 |
+| RB | Braelon Allen | 7.80 | Braelon Allen | 7.80 |
+| RB | Zach Charbonnet | 7.90 | Breece Hall | 7.10 |
+| WR | Luther Burden III | 13.10 | Luther Burden III | 13.10 |
+| WR | Chris Olave | 24.10 | Keenan Allen | 1.80 |
+| TE | Chig Okonkwo | 4.20 | Harold Fannin Jr. | 16.50 |
+| FLEX | Kenyon Sadiq | 4.40 | Travis Etienne Jr. | 13.40 |
+| FLEX | Ja'Marr Chase | 11.50 | Chig Okonkwo | 4.20 |
+| K | Spencer Shrader | 7.00 | Spencer Shrader | 7.00 |
+| DEF | Houston Texans | 5.00 | Houston Texans | 5.00 |

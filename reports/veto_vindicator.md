@@ -1,6 +1,6 @@
 # Rowdy League Trades
 
-Updated 2026-12-13T04:42:41.926116+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 14.
+Updated 2026-12-13T21:58:18.173679+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 14.
 
 Player production includes bench points and continues after subsequent trades or drops. Each trade is a separate counterfactual: received minus sent over the same weeks. Repeated players can appear in multiple trades. This is a production leaderboard, not a complete dynasty-value ranking. Picks and FAAB remain listed but unvalued.
 
@@ -14,8 +14,8 @@ First scoring week: **1**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| SethLL / Red Dead Zachdemption | Jaxon Smith-Njigba (251.16) | Xavier Worthy (68.10), Marvin Harrison Jr. (53.10) | 251.16 | 121.20 | +129.96 | scored |
-| AfootCoronet56 / Risk of Rome | Xavier Worthy (68.10), Marvin Harrison Jr. (53.10) | Jaxon Smith-Njigba (251.16) | 121.20 | 251.16 | -129.96 | scored |
+| SethLL / Red Dead Zachdemption | Jaxon Smith-Njigba (251.16) | Xavier Worthy (68.10), Marvin Harrison Jr. (59.40) | 251.16 | 127.50 | +123.66 | scored |
+| AfootCoronet56 / Risk of Rome | Xavier Worthy (68.10), Marvin Harrison Jr. (59.40) | Jaxon Smith-Njigba (251.16) | 127.50 | 251.16 | -123.66 | scored |
 
 SethLL picks sent: 2027 round 2. Value not included in points.
 
@@ -27,8 +27,8 @@ First scoring week: **5**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| Krunky | Aaron Jones Sr. (87.20) | Rachaad White (42.90) | 87.20 | 42.90 | +44.30 | scored |
-| Ryan | Rachaad White (42.90) | Aaron Jones Sr. (87.20) | 42.90 | 87.20 | -44.30 | scored |
+| Krunky | Aaron Jones Sr. (87.20) | Rachaad White (45.90) | 87.20 | 45.90 | +41.30 | scored |
+| Ryan | Rachaad White (45.90) | Aaron Jones Sr. (87.20) | 45.90 | 87.20 | -41.30 | scored |
 
 ### Before Week 5: Jabney sends Jadarian Price; Krunky sends James Conner
 
