@@ -1,6 +1,6 @@
 # Jabney — Injury-Adjusted Team Impact
 
-Updated 2026-12-13T21:58:18.173679+00:00; through Week 14.
+Updated 2026-12-14T14:34:15.446519+00:00; through Week 14.
 ## Temporary waiver coverage
 
 Use rostered players with recorded game participation first. Fill remaining legal slots with a temporary waiver estimate: the mean of the five highest-scoring available players at that position that week (fewer if fewer exist). Availability is reconstructed from the draft and completed league transactions: unowned at the first NFL game's calendar-day start, clear of the league's drop-to-waiver delay, and not acquired by any team during that NFL week. Exclude players already in the hypothetical roster. Multiple replacement slots use distinct candidates from that sample, each valued at the sample mean; a sample player cannot cover two slots. Use actual league scoring, not top-12/24 starter averages. Replacements do not persist to future weeks or count as real transactions. This is a hindsight, optimistic pickup assumption, not guaranteed claim success or a forecast. Nonparticipation can reflect injury, bye or another absence; no injury diagnosis is inferred. No auto-upgrade for a participating starter who scored poorly. Partial weeks get no replacement estimates until complete. All roster scenarios use this same rule. No cap/FAAB constraints or changes to other managers' choices are simulated.
@@ -16,9 +16,9 @@ Wire impact = wire-only minus draft. Trade impact = all-moves minus wire-only, i
 
 | Metric | Actual | Injury-adjusted estimate | Adjustment |
 |---|---:|---:|---:|
-| Trade Impact | -12.64 | +34.35 | +46.99 |
-| Wire Impact | +152.16 | +168.70 | +16.54 |
-| Total Impact | +139.52 | +203.05 | +63.53 |
+| Trade Impact | -47.64 | -0.65 | +46.99 |
+| Wire Impact | +141.42 | +157.96 | +16.54 |
+| Total Impact | +93.78 | +157.31 | +63.53 |
 
 ## Estimated absences
 
@@ -75,8 +75,8 @@ These are not classified as injuries; they may be healthy scratches or other abs
 - Week 5: Omar Cooper Jr..
 - Week 5: Josh Jacobs.
 - Week 6: Josh Jacobs.
-- Week 9: De'Von Achane.
 - Week 9: Travis Etienne Jr..
+- Week 9: De'Von Achane.
 - Week 10: De'Von Achane.
 - Week 11: De'Von Achane.
 - Week 12: Davante Adams.
@@ -85,9 +85,10 @@ These are not classified as injuries; they may be healthy scratches or other abs
 - Week 13: Davante Adams.
 - Week 13: De'Von Achane.
 - Week 14: Joe Mixon.
+- Week 14: Daniel Jones.
 - Week 14: Davante Adams.
-- Week 14: De'Von Achane.
 - Week 14: Tyler Loop.
+- Week 14: De'Von Achane.
 
 ## Weekly impact
 
@@ -106,7 +107,7 @@ These are not classified as injuries; they may be healthy scratches or other abs
 | 11 | -0.08 | +7.54 | -2.94 | +11.96 |
 | 12 | +3.40 | +23.31 | +20.40 | +44.99 |
 | 13 | -30.00 | -11.97 | -18.28 | -0.25 |
-| 14 | -9.10 | -9.10 | +13.04 | +13.04 |
+| 14 | -44.10 | -44.10 | -32.70 | -32.70 |
 
 ## Week 1 adjusted optimal lineups
 
@@ -307,14 +308,14 @@ These are not classified as injuries; they may be healthy scratches or other abs
 
 | Slot | Wire-only player | Points | All-moves player | Points |
 |---|---|---:|---|---:|
-| QB | Kirk Cousins | 6.54 | Kirk Cousins | 6.54 |
+| QB | Josh Allen | 36.14 | Kirk Cousins | 6.54 |
 | RB | Braelon Allen | 7.80 | Braelon Allen | 7.80 |
-| RB | Zach Charbonnet | 7.90 | Breece Hall | 7.10 |
+| RB | Josh Jacobs | 16.60 | Breece Hall | 7.10 |
 | WR | Luther Burden III | 13.10 | Luther Burden III | 13.10 |
-| WR | Chris Olave | 24.10 | Keenan Allen | 1.80 |
-| TE | Chig Okonkwo | 4.20 | Harold Fannin Jr. | 16.50 |
-| FLEX | Kenyon Sadiq | 4.40 | Travis Etienne Jr. | 13.40 |
-| FLEX | Ja'Marr Chase | 11.50 | Chig Okonkwo | 4.20 |
+| WR | Chris Olave | 24.10 | Keenan Allen | 4.40 |
+| TE | Kenyon Sadiq | 4.40 | Harold Fannin Jr. | 16.50 |
+| FLEX | Ja'Marr Chase | 11.50 | Josh Jacobs | 16.60 |
+| FLEX | Zach Charbonnet | 15.90 | Travis Etienne Jr. | 13.40 |
 | K | Spencer Shrader | 7.00 | Spencer Shrader | 7.00 |
 | DEF | Houston Texans | 5.00 | Houston Texans | 5.00 |
 

@@ -1,6 +1,6 @@
 # Rowdy League Trades
 
-Updated 2026-12-13T21:58:18.173679+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 14.
+Updated 2026-12-14T14:34:15.446519+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 14.
 
 Player production includes bench points and continues after subsequent trades or drops. Each trade is a separate counterfactual: received minus sent over the same weeks. Repeated players can appear in multiple trades. This is a production leaderboard, not a complete dynasty-value ranking. Picks and FAAB remain listed but unvalued.
 
@@ -30,7 +30,7 @@ First scoring week: **5**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| Potatomain / The Lost Cause Fallacy | Quinshon Judkins (71.90), Jaxon Smith-Njigba (150.50) | James Cook III (149.10), Chris Olave (101.90) | 222.40 | 251.00 | -28.60 | scored |
+| Potatomain / The Lost Cause Fallacy | Quinshon Judkins (71.90), Jaxon Smith-Njigba (189.10) | James Cook III (174.30), Chris Olave (101.90) | 261.00 | 276.20 | -15.20 | scored |
 
 ### Trade 1413329747487772672
 
@@ -38,7 +38,7 @@ First scoring week: **5**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| Potatomain / The Lost Cause Fallacy | Jaylen Warren (104.40), Puka Nacua (105.50) | Aaron Jones Sr. (87.20), Jaxon Smith-Njigba (150.50) | 209.90 | 237.70 | -27.80 | scored |
+| Potatomain / The Lost Cause Fallacy | Jaylen Warren (104.40), Puka Nacua (105.50) | Aaron Jones Sr. (87.20), Jaxon Smith-Njigba (189.10) | 209.90 | 276.30 | -66.40 | scored |
 
 ### Trade 1418087545975111680
 
@@ -58,7 +58,7 @@ First scoring week: **7**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| Potatomain / The Lost Cause Fallacy | Christian Watson (86.10) | Tee Higgins (100.50), Jaylen Warren (61.80) | 86.10 | 162.30 | -76.20 | scored |
+| Potatomain / The Lost Cause Fallacy | Christian Watson (99.90) | Tee Higgins (100.50), Jaylen Warren (61.80) | 99.90 | 162.30 | -62.40 | scored |
 
 Potatomain picks received: 2027 round 12 (original roster 7), 2027 round 5 (original roster 7). Value not included in points.
 

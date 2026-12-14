@@ -1,6 +1,6 @@
 # Gibbs of War — Injury-Adjusted Team Impact
 
-Updated 2026-12-13T21:58:18.173679+00:00; through Week 14.
+Updated 2026-12-14T14:34:15.446519+00:00; through Week 14.
 ## Temporary waiver coverage
 
 Use rostered players with recorded game participation first. Fill remaining legal slots with a temporary waiver estimate: the mean of the five highest-scoring available players at that position that week (fewer if fewer exist). Availability is reconstructed from the draft and completed league transactions: unowned at the first NFL game's calendar-day start, clear of the league's drop-to-waiver delay, and not acquired by any team during that NFL week. Exclude players already in the hypothetical roster. Multiple replacement slots use distinct candidates from that sample, each valued at the sample mean; a sample player cannot cover two slots. Use actual league scoring, not top-12/24 starter averages. Replacements do not persist to future weeks or count as real transactions. This is a hindsight, optimistic pickup assumption, not guaranteed claim success or a forecast. Nonparticipation can reflect injury, bye or another absence; no injury diagnosis is inferred. No auto-upgrade for a participating starter who scored poorly. Partial weeks get no replacement estimates until complete. All roster scenarios use this same rule. No cap/FAAB constraints or changes to other managers' choices are simulated.
@@ -16,9 +16,9 @@ Wire impact = wire-only minus draft. Trade impact = all-moves minus wire-only, i
 
 | Metric | Actual | Injury-adjusted estimate | Adjustment |
 |---|---:|---:|---:|
-| Trade Impact | +314.60 | +296.53 | -18.07 |
-| Wire Impact | +49.99 | +43.01 | -6.98 |
-| Total Impact | +364.59 | +339.54 | -25.05 |
+| Trade Impact | +325.24 | +307.17 | -18.07 |
+| Wire Impact | +45.09 | +38.11 | -6.98 |
+| Total Impact | +370.33 | +345.28 | -25.05 |
 
 ## Estimated absences
 
@@ -58,21 +58,21 @@ These are not classified as injuries; they may be healthy scratches or other abs
 - Week 10: Harrison Mevis.
 - Week 10: De'Von Achane.
 - Week 10: Michael Pittman Jr..
-- Week 11: Michael Pittman Jr..
-- Week 11: De'Von Achane.
 - Week 11: Jalen Hurts.
-- Week 12: Terry McLaurin.
-- Week 12: De'Von Achane.
+- Week 11: De'Von Achane.
+- Week 11: Michael Pittman Jr..
 - Week 12: Kyler Murray.
 - Week 12: Jalen Hurts.
-- Week 13: Terry McLaurin.
-- Week 13: De'Von Achane.
+- Week 12: Terry McLaurin.
+- Week 12: De'Von Achane.
 - Week 13: Kyler Murray.
 - Week 13: Jalen Hurts.
-- Week 14: Terry McLaurin.
-- Week 14: De'Von Achane.
+- Week 13: Terry McLaurin.
+- Week 13: De'Von Achane.
 - Week 14: Kyler Murray.
 - Week 14: Jalen Hurts.
+- Week 14: Terry McLaurin.
+- Week 14: De'Von Achane.
 
 ## Weekly impact
 
@@ -91,7 +91,7 @@ These are not classified as injuries; they may be healthy scratches or other abs
 | 11 | +68.96 | +62.68 | +55.56 | +49.28 |
 | 12 | +32.12 | +32.12 | +30.35 | +30.35 |
 | 13 | +14.34 | +14.34 | +25.08 | +25.08 |
-| 14 | -24.78 | -24.78 | -22.88 | -22.88 |
+| 14 | -14.14 | -14.14 | -17.14 | -17.14 |
 
 ## Week 1 adjusted optimal lineups
 
@@ -292,9 +292,9 @@ These are not classified as injuries; they may be healthy scratches or other abs
 
 | Slot | Wire-only player | Points | All-moves player | Points |
 |---|---|---:|---|---:|
-| QB | Cam Ward | 21.54 | Matthew Stafford | 1.76 |
-| RB | Woody Marks | 7.00 | Bucky Irving | 7.80 |
-| RB | Kyle Monangai | 15.70 | Kyle Monangai | 15.70 |
+| QB | Justin Herbert | 33.58 | Matthew Stafford | 7.04 |
+| RB | Woody Marks | 7.00 | Kyle Monangai | 15.70 |
+| RB | Kyle Monangai | 15.70 | James Cook III | 25.20 |
 | WR | Jordyn Tyson | 10.10 | KC Concepcion Jr. | 12.40 |
 | WR | KC Concepcion Jr. | 12.40 | Nico Collins | 11.80 |
 | TE | Sam LaPorta | 5.80 | Eli Raridon | 0.00 |

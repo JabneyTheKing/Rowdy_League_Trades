@@ -1,6 +1,6 @@
 # Krunky — Team Impact
 
-Updated 2026-12-13T21:58:18.173679+00:00. Through Week 14 (PARTIAL).
+Updated 2026-12-14T14:34:15.446519+00:00. Through Week 14 (PARTIAL).
 ## Temporary waiver coverage
 
 Use rostered players with recorded game participation first. Fill remaining legal slots with a temporary waiver estimate: the mean of the five highest-scoring available players at that position that week (fewer if fewer exist). Availability is reconstructed from the draft and completed league transactions: unowned at the first NFL game's calendar-day start, clear of the league's drop-to-waiver delay, and not acquired by any team during that NFL week. Exclude players already in the hypothetical roster. Multiple replacement slots use distinct candidates from that sample, each valued at the sample mean; a sample player cannot cover two slots. Use actual league scoring, not top-12/24 starter averages. Replacements do not persist to future weeks or count as real transactions. This is a hindsight, optimistic pickup assumption, not guaranteed claim success or a forecast. Nonparticipation can reflect injury, bye or another absence; no injury diagnosis is inferred. No auto-upgrade for a participating starter who scored poorly. Partial weeks get no replacement estimates until complete. All roster scenarios use this same rule. No cap/FAAB constraints or changes to other managers' choices are simulated.
@@ -14,18 +14,18 @@ Each week optimizes the legal starting lineup for four roster scenarios, using t
 
 | Scenario | Cumulative optimal points |
 |---|---:|
-| Original draft | 1921.99 |
-| Draft + trades only | 2035.63 |
-| Draft + waiver / FA moves only | 1925.04 |
-| All moves (weekly team) | 1987.74 |
+| Original draft | 1940.89 |
+| Draft + trades only | 2075.93 |
+| Draft + waiver / FA moves only | 1946.74 |
+| All moves (weekly team) | 2034.74 |
 
 | Attribution | Improvement |
 |---|---:|
-| Waiver / FA baseline impact | +3.05 |
-| Trade impact with wire moves held fixed | +62.70 |
-| **Total improvement** | **+65.75** |
-| Trades-only effect (reference, not additive) | +113.64 |
-| Trade / wire interaction (included in trade impact) | -50.94 |
+| Waiver / FA baseline impact | +5.85 |
+| Trade impact with wire moves held fixed | +88.00 |
+| **Total improvement** | **+93.85** |
+| Trades-only effect (reference, not additive) | +135.04 |
+| Trade / wire interaction (included in trade impact) | -47.04 |
 
 | Week | Draft | Trades only | Wire only | All moves | Wire impact | Trade impact | Total gain |
 |---:|---:|---:|---:|---:|---:|---:|---:|
@@ -42,7 +42,7 @@ Each week optimizes the legal starting lineup for four roster scenarios, using t
 | 11 | 126.64 | 122.14 | 121.26 | 112.14 | -5.38 | -9.12 | -14.50 |
 | 12 | 208.40 | 202.50 | 187.70 | 183.10 | -20.70 | -4.60 | -25.30 |
 | 13 | 105.76 | 103.56 | 89.66 | 82.96 | -16.10 | -6.70 | -22.80 |
-| 14 | 108.48 | 112.98 | 143.18 | 141.90 | 34.70 | -1.28 | 33.42 |
+| 14 | 127.38 | 153.28 | 164.88 | 188.90 | 37.50 | 24.02 | 61.52 |
 
 ## Current roster inventory
 
@@ -239,12 +239,12 @@ Replaying completed eligible moves from the draft matches this live roster.
 | Slot | Wire-only player | Points | All-moves player | Points |
 |---|---|---:|---|---:|
 | QB | Bryce Young | 28.18 | Anthony Richardson Sr. | 26.50 |
-| RB | Rhamondre Stevenson | 5.50 | Jonathan Taylor | 21.50 |
+| RB | Jonathan Taylor | 21.50 | Jonathan Taylor | 21.50 |
 | RB | Chase Brown | 19.00 | Kenneth Walker III | 9.00 |
-| WR | Adonai Mitchell | 6.60 | Adonai Mitchell | 6.60 |
-| WR | Jalen Coker | 13.00 | Malik Nabers | 2.10 |
+| WR | Adonai Mitchell | 6.60 | Malik Nabers | 10.10 |
+| WR | Malik Nabers | 10.10 | Jalen Coker | 13.00 |
 | TE | Travis Kelce | 23.00 | Travis Kelce | 23.00 |
-| FLEX | Emeka Egbuka | 6.40 | Jalen Coker | 13.00 |
-| FLEX | Jonathan Taylor | 21.50 | Amon-Ra St. Brown | 20.20 |
-| K | Matt Gay | 6.00 | Matt Gay | 6.00 |
+| FLEX | Jalen Coker | 13.00 | Amon-Ra St. Brown | 20.20 |
+| FLEX | DJ Moore | 16.50 | Jaxon Smith-Njigba | 38.60 |
+| K | Matt Gay | 13.00 | Matt Gay | 13.00 |
 | DEF | Tampa Bay Buccaneers | 14.00 | Tampa Bay Buccaneers | 14.00 |
