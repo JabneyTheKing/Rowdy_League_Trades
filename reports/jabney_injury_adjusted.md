@@ -1,6 +1,6 @@
 # Jabney — Injury-Adjusted Team Impact
 
-Updated 2026-12-14T14:34:15.446519+00:00; through Week 14.
+Updated 2026-12-15T14:12:30.814091+00:00; through Week 14.
 ## Temporary waiver coverage
 
 Use rostered players with recorded game participation first. Fill remaining legal slots with a temporary waiver estimate: the mean of the five highest-scoring available players at that position that week (fewer if fewer exist). Availability is reconstructed from the draft and completed league transactions: unowned at the first NFL game's calendar-day start, clear of the league's drop-to-waiver delay, and not acquired by any team during that NFL week. Exclude players already in the hypothetical roster. Multiple replacement slots use distinct candidates from that sample, each valued at the sample mean; a sample player cannot cover two slots. Use actual league scoring, not top-12/24 starter averages. Replacements do not persist to future weeks or count as real transactions. This is a hindsight, optimistic pickup assumption, not guaranteed claim success or a forecast. Nonparticipation can reflect injury, bye or another absence; no injury diagnosis is inferred. No auto-upgrade for a participating starter who scored poorly. Partial weeks get no replacement estimates until complete. All roster scenarios use this same rule. No cap/FAAB constraints or changes to other managers' choices are simulated.
@@ -16,9 +16,9 @@ Wire impact = wire-only minus draft. Trade impact = all-moves minus wire-only, i
 
 | Metric | Actual | Injury-adjusted estimate | Adjustment |
 |---|---:|---:|---:|
-| Trade Impact | -47.64 | -0.65 | +46.99 |
-| Wire Impact | +141.42 | +157.96 | +16.54 |
-| Total Impact | +93.78 | +157.31 | +63.53 |
+| Trade Impact | -47.64 | +24.56 | +72.20 |
+| Wire Impact | +129.42 | +143.46 | +14.04 |
+| Total Impact | +81.78 | +168.02 | +86.24 |
 
 ## Estimated absences
 
@@ -52,6 +52,10 @@ Wire impact = wire-only minus draft. Trade impact = all-moves minus wire-only, i
 | 12 | Puka Nacua | 0.00 | 20.13 | W1: 9.90, W4: 23.20, W5: 29.20, W6: 11.00, W8: 19.50, W9: 28.00 | [Injured reserve: first four team games after placement](https://www.nfl.com/transactions/league/reserve-list/2026/11) |
 | 13 | Puka Nacua | 0.00 | 20.13 | W1: 9.90, W4: 23.20, W5: 29.20, W6: 11.00, W8: 19.50, W9: 28.00 | [Injured reserve: first four team games after placement](https://www.nfl.com/transactions/league/reserve-list/2026/11) |
 | 13 | A.J. Brown | 0.00 | 5.20 | W1: 4.10, W7: 6.30 | [Injured reserve: first four team games after placement](https://www.nfl.com/transactions/league/reserve-list/2026/11?after=AAAH6gAAAAsAAAASAAAAAAAOp0U=) |
+| 14 | Lamar Jackson | 0.00 | 16.02 | W1: 24.96, W2: 15.80, W3: 20.44, W4: 18.88, W8: 0.00 | [Injured reserve: first four team games after placement](https://www.nfl.com/transactions/league/reserve-list/2026/11?after=AAAH6gAAAAsAAAARAAAAAAAOpmY=) |
+| 14 | Puka Nacua | 0.00 | 20.13 | W1: 9.90, W4: 23.20, W5: 29.20, W6: 11.00, W8: 19.50, W9: 28.00 | [Injured reserve: first four team games after placement](https://www.nfl.com/transactions/league/reserve-list/2026/11) |
+| 14 | A.J. Brown | 0.00 | 5.20 | W1: 4.10, W7: 6.30 | [Injured reserve: first four team games after placement](https://www.nfl.com/transactions/league/reserve-list/2026/11?after=AAAH6gAAAAsAAAASAAAAAAAOp0U=) |
+| 14 | Jadarian Price | 0.00 | 5.90 | W1: 6.80, W2: 4.50, W3: 0.70, W8: 4.70, W9: 9.80, W10: 10.90, W12: 3.90 | [Injured reserve: first four team games after placement](https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAFAAAAAAAOrZc=) |
 
 ## Confirmed absences without enough baseline data
 
@@ -67,13 +71,13 @@ These are not classified as injuries; they may be healthy scratches or other abs
 - Week 1: Josh Jacobs.
 - Week 2: Zach Charbonnet.
 - Week 2: Josh Jacobs.
-- Week 3: Omar Cooper Jr..
 - Week 3: Zach Charbonnet.
 - Week 3: Josh Jacobs.
-- Week 4: Omar Cooper Jr..
+- Week 3: Omar Cooper Jr..
 - Week 4: Josh Jacobs.
-- Week 5: Omar Cooper Jr..
+- Week 4: Omar Cooper Jr..
 - Week 5: Josh Jacobs.
+- Week 5: Omar Cooper Jr..
 - Week 6: Josh Jacobs.
 - Week 9: Travis Etienne Jr..
 - Week 9: De'Von Achane.
@@ -86,8 +90,8 @@ These are not classified as injuries; they may be healthy scratches or other abs
 - Week 13: De'Von Achane.
 - Week 14: Joe Mixon.
 - Week 14: Daniel Jones.
-- Week 14: Davante Adams.
 - Week 14: Tyler Loop.
+- Week 14: Davante Adams.
 - Week 14: De'Von Achane.
 
 ## Weekly impact
@@ -107,7 +111,7 @@ These are not classified as injuries; they may be healthy scratches or other abs
 | 11 | -0.08 | +7.54 | -2.94 | +11.96 |
 | 12 | +3.40 | +23.31 | +20.40 | +44.99 |
 | 13 | -30.00 | -11.97 | -18.28 | -0.25 |
-| 14 | -44.10 | -44.10 | -32.70 | -32.70 |
+| 14 | -44.10 | -18.89 | -44.70 | -21.99 |
 
 ## Week 1 adjusted optimal lineups
 
@@ -308,13 +312,13 @@ These are not classified as injuries; they may be healthy scratches or other abs
 
 | Slot | Wire-only player | Points | All-moves player | Points |
 |---|---|---:|---|---:|
-| QB | Josh Allen | 36.14 | Kirk Cousins | 6.54 |
+| QB | Josh Allen | 36.14 | Lamar Jackson | 16.02 |
 | RB | Braelon Allen | 7.80 | Braelon Allen | 7.80 |
 | RB | Josh Jacobs | 16.60 | Breece Hall | 7.10 |
 | WR | Luther Burden III | 13.10 | Luther Burden III | 13.10 |
-| WR | Chris Olave | 24.10 | Keenan Allen | 4.40 |
+| WR | Ja'Marr Chase | 11.50 | Puka Nacua | 20.13 |
 | TE | Kenyon Sadiq | 4.40 | Harold Fannin Jr. | 16.50 |
-| FLEX | Ja'Marr Chase | 11.50 | Josh Jacobs | 16.60 |
+| FLEX | Chris Olave | 24.10 | Josh Jacobs | 16.60 |
 | FLEX | Zach Charbonnet | 15.90 | Travis Etienne Jr. | 13.40 |
 | K | Spencer Shrader | 7.00 | Spencer Shrader | 7.00 |
 | DEF | Houston Texans | 5.00 | Houston Texans | 5.00 |

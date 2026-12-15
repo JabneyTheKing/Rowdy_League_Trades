@@ -1,6 +1,6 @@
 # Rowdy League Trades
 
-Updated 2026-12-14T14:34:15.446519+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 14.
+Updated 2026-12-15T14:12:30.814091+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 14.
 
 Player production includes bench points and continues after subsequent trades or drops. Each trade is a separate counterfactual: received minus sent over the same weeks. Repeated players can appear in multiple trades. This is a production leaderboard, not a complete dynasty-value ranking. Picks and FAAB remain listed but unvalued.
 
@@ -124,12 +124,8 @@ First scoring week: **11**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| JabneyTheKing / Josh Jacobs: Most Wanted | Germie Bernard (14.10) | CeeDee Lamb (60.00) | 14.10 | 60.00 | -45.90 | scored |
+| JabneyTheKing / Josh Jacobs: Most Wanted | Germie Bernard (18.20) | CeeDee Lamb (60.00) | 18.20 | 60.00 | -41.80 | scored |
 
 JabneyTheKing picks received: 2027 round 3 (original roster 12). Value not included in points.
 
 JabneyTheKing picks sent: 2027 round 16 (original roster 7). Value not included in points.
-
-
-Week 14 is PARTIAL: available points only; totals are recalculated on every refresh, never appended.
-

@@ -1,6 +1,6 @@
 # Rowdy League Trades
 
-Updated 2026-12-14T14:34:15.446519+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 14.
+Updated 2026-12-15T14:12:30.814091+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 14.
 
 Player production includes bench points and continues after subsequent trades or drops. Each trade is a separate counterfactual: received minus sent over the same weeks. Repeated players can appear in multiple trades. This is a production leaderboard, not a complete dynasty-value ranking. Picks and FAAB remain listed but unvalued.
 
@@ -8,17 +8,17 @@ Player production includes bench points and continues after subsequent trades or
 
 | Rank | Manager | Team | Trade +/- | Scored | Total trades | Unvalued assets |
 |---:|---|---|---:|---:|---:|---|
-| 1 | TheRealNoodleMan | Gibbs of War | +242.42 | 8 | 8 | Yes |
-| 2 | RollnWithJesus | Breach & Touchdown | +181.38 | 6 | 6 | Yes |
-| 3 | oneyjb | Bower's Inside Story | +155.42 | 7 | 7 | Yes |
-| 4 | therealbulker | MidnightClub Rice Edition | +72.46 | 7 | 8 | Yes |
+| 1 | TheRealNoodleMan | Gibbs of War | +243.62 | 8 | 8 | Yes |
+| 2 | RollnWithJesus | Breach & Touchdown | +173.48 | 6 | 6 | Yes |
+| 3 | oneyjb | Bower's Inside Story | +136.92 | 7 | 7 | Yes |
+| 4 | therealbulker | MidnightClub Rice Edition | +81.96 | 7 | 8 | Yes |
 | 5 | DiscipleJack | JEFFERSON'S CREED | +46.30 | 1 | 1 | No |
 | 6 | AfootCoronet56 | Suicide Squad (the game) | +42.34 | 6 | 6 | Yes |
-| 7 | krunky | Grand Theft Aubrey | -1.20 | 10 | 10 | Yes |
-| 8 | SethLL | Red Dead Zachdemption | -8.40 | 7 | 7 | Yes |
-| 9 | lfain20 | Mortal Kombat: DARTside | -19.40 | 5 | 5 | Yes |
-| 10 | Potatomain | The Lost Cause Fallacy | -194.10 | 6 | 6 | Yes |
-| 11 | JabneyTheKing | Josh Jacobs: Most Wanted | -208.32 | 11 | 12 | Yes |
+| 7 | SethLL | Red Dead Zachdemption | +3.80 | 7 | 7 | Yes |
+| 8 | lfain20 | Mortal Kombat: DARTside | -7.90 | 5 | 5 | Yes |
+| 9 | krunky | Grand Theft Aubrey | -11.80 | 10 | 10 | Yes |
+| 10 | Potatomain | The Lost Cause Fallacy | -195.60 | 6 | 6 | Yes |
+| 11 | JabneyTheKing | Josh Jacobs: Most Wanted | -204.22 | 11 | 12 | Yes |
 | 12 | Dawg2003 | The Windhelm Nords  | -308.90 | 7 | 7 | Yes |
 
 ### Trade 1397438171741986816
@@ -27,8 +27,8 @@ First scoring week: **1**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| SethLL / Red Dead Zachdemption | Carnell Tate (139.10), J.K. Dobbins (58.00) | Travis Etienne Jr. (73.60) | 197.10 | 73.60 | +123.50 | scored |
-| oneyjb / Bower's Inside Story | Travis Etienne Jr. (73.60) | Carnell Tate (139.10), J.K. Dobbins (58.00) | 73.60 | 197.10 | -123.50 | scored |
+| SethLL / Red Dead Zachdemption | Carnell Tate (139.10), J.K. Dobbins (68.70) | Travis Etienne Jr. (73.60) | 207.80 | 73.60 | +134.20 | scored |
+| oneyjb / Bower's Inside Story | Travis Etienne Jr. (73.60) | Carnell Tate (139.10), J.K. Dobbins (68.70) | 73.60 | 207.80 | -134.20 | scored |
 
 ### Trade 1399902563167449088
 
@@ -54,8 +54,8 @@ First scoring week: **1**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| TheRealNoodleMan / Gibbs of War | Michael Pittman Jr. (17.50) | Justin Herbert (170.88) | 17.50 | 170.88 | -153.38 | scored |
-| oneyjb / Bower's Inside Story | Justin Herbert (170.88) | Michael Pittman Jr. (17.50) | 170.88 | 17.50 | +153.38 | scored |
+| TheRealNoodleMan / Gibbs of War | Michael Pittman Jr. (18.70) | Justin Herbert (170.88) | 18.70 | 170.88 | -152.18 | scored |
+| oneyjb / Bower's Inside Story | Justin Herbert (170.88) | Michael Pittman Jr. (18.70) | 170.88 | 18.70 | +152.18 | scored |
 
 ### Trade 1402742518440792064
 
@@ -63,8 +63,8 @@ First scoring week: **1**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| krunky / Grand Theft Aubrey | Brian Thomas Jr. (42.60), Kenneth Walker III (209.90) | Emeka Egbuka (96.80), Rhamondre Stevenson (160.80) | 252.50 | 257.60 | -5.10 | scored |
-| Potatomain / The Lost Cause Fallacy | Emeka Egbuka (96.80), Rhamondre Stevenson (160.80) | Brian Thomas Jr. (42.60), Kenneth Walker III (209.90) | 257.60 | 252.50 | +5.10 | scored |
+| krunky / Grand Theft Aubrey | Brian Thomas Jr. (44.10), Kenneth Walker III (209.90) | Emeka Egbuka (96.80), Rhamondre Stevenson (160.80) | 254.00 | 257.60 | -3.60 | scored |
+| Potatomain / The Lost Cause Fallacy | Emeka Egbuka (96.80), Rhamondre Stevenson (160.80) | Brian Thomas Jr. (44.10), Kenneth Walker III (209.90) | 257.60 | 254.00 | +3.60 | scored |
 
 ### Trade 1408228309090742272
 
@@ -72,8 +72,8 @@ First scoring week: **3**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| krunky / Grand Theft Aubrey | Marvin Harrison Jr. (55.60) | Brian Thomas Jr. (31.60) | 55.60 | 31.60 | +24.00 | scored |
-| SethLL / Red Dead Zachdemption | Brian Thomas Jr. (31.60) | Marvin Harrison Jr. (55.60) | 31.60 | 55.60 | -24.00 | scored |
+| krunky / Grand Theft Aubrey | Marvin Harrison Jr. (55.60) | Brian Thomas Jr. (33.10) | 55.60 | 33.10 | +22.50 | scored |
+| SethLL / Red Dead Zachdemption | Brian Thomas Jr. (33.10) | Marvin Harrison Jr. (55.60) | 33.10 | 55.60 | -22.50 | scored |
 
 ### Trade 1410301096538144768
 
@@ -143,8 +143,8 @@ First scoring week: **5**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| Potatomain / The Lost Cause Fallacy | Jaylen Warren (104.40), Puka Nacua (105.50) | Aaron Jones Sr. (87.20), Jaxon Smith-Njigba (189.10) | 209.90 | 276.30 | -66.40 | scored |
-| RollnWithJesus / Breach & Touchdown | Aaron Jones Sr. (87.20), Jaxon Smith-Njigba (189.10) | Jaylen Warren (104.40), Puka Nacua (105.50) | 276.30 | 209.90 | +66.40 | scored |
+| Potatomain / The Lost Cause Fallacy | Jaylen Warren (112.30), Puka Nacua (105.50) | Aaron Jones Sr. (87.20), Jaxon Smith-Njigba (189.10) | 217.80 | 276.30 | -58.50 | scored |
+| RollnWithJesus / Breach & Touchdown | Aaron Jones Sr. (87.20), Jaxon Smith-Njigba (189.10) | Jaylen Warren (112.30), Puka Nacua (105.50) | 276.30 | 217.80 | +58.50 | scored |
 
 ### Trade 1413594244643360768
 
@@ -188,8 +188,8 @@ First scoring week: **6**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| lfain20 / Mortal Kombat: DARTside | Roman Wilson (13.60) | DeVonta Smith (75.10) | 13.60 | 75.10 | -61.50 | scored |
-| oneyjb / Bower's Inside Story | DeVonta Smith (75.10) | Roman Wilson (13.60) | 75.10 | 13.60 | +61.50 | scored |
+| lfain20 / Mortal Kombat: DARTside | Roman Wilson (16.10) | DeVonta Smith (75.10) | 16.10 | 75.10 | -59.00 | scored |
+| oneyjb / Bower's Inside Story | DeVonta Smith (75.10) | Roman Wilson (16.10) | 75.10 | 16.10 | +59.00 | scored |
 
 lfain20 picks received: 2027 round 6 (original roster 12). Value not included in points.
 
@@ -316,8 +316,8 @@ First scoring week: **7**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| lfain20 / Mortal Kombat: DARTside | Cam Little (72.00), Omarion Hampton (72.70) | Evan McPherson (68.00), Chase Brown (90.10) | 144.70 | 158.10 | -13.40 | scored |
-| therealbulker / MidnightClub Rice Edition | Evan McPherson (68.00), Chase Brown (90.10) | Cam Little (72.00), Omarion Hampton (72.70) | 158.10 | 144.70 | +13.40 | scored |
+| lfain20 / Mortal Kombat: DARTside | Cam Little (81.00), Omarion Hampton (72.70) | Evan McPherson (68.00), Chase Brown (90.10) | 153.70 | 158.10 | -4.40 | scored |
+| therealbulker / MidnightClub Rice Edition | Evan McPherson (68.00), Chase Brown (90.10) | Cam Little (81.00), Omarion Hampton (72.70) | 158.10 | 153.70 | +4.40 | scored |
 
 lfain20 picks received: 2027 round 3 (original roster 7). Value not included in points.
 
@@ -333,8 +333,8 @@ First scoring week: **7**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| Potatomain / The Lost Cause Fallacy | Christian Watson (99.90) | Tee Higgins (100.50), Jaylen Warren (61.80) | 99.90 | 162.30 | -62.40 | scored |
-| therealbulker / MidnightClub Rice Edition | Tee Higgins (100.50), Jaylen Warren (61.80) | Christian Watson (99.90) | 162.30 | 99.90 | +62.40 | scored |
+| Potatomain / The Lost Cause Fallacy | Christian Watson (99.90) | Tee Higgins (100.50), Jaylen Warren (69.70) | 99.90 | 170.20 | -70.30 | scored |
+| therealbulker / MidnightClub Rice Edition | Tee Higgins (100.50), Jaylen Warren (69.70) | Christian Watson (99.90) | 170.20 | 99.90 | +70.30 | scored |
 
 Potatomain picks received: 2027 round 12 (original roster 7), 2027 round 5 (original roster 7). Value not included in points.
 
@@ -401,8 +401,8 @@ First scoring week: **7**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| krunky / Grand Theft Aubrey | Michael Mayer (50.40) | DK Metcalf (41.60) | 50.40 | 41.60 | +8.80 | scored |
-| therealbulker / MidnightClub Rice Edition | DK Metcalf (41.60) | Michael Mayer (50.40) | 41.60 | 50.40 | -8.80 | scored |
+| krunky / Grand Theft Aubrey | Michael Mayer (50.40) | DK Metcalf (52.20) | 50.40 | 52.20 | -1.80 | scored |
+| therealbulker / MidnightClub Rice Edition | DK Metcalf (52.20) | Michael Mayer (50.40) | 52.20 | 50.40 | +1.80 | scored |
 
 ### Trade 1418998741427363840
 
@@ -563,8 +563,8 @@ First scoring week: **11**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| JabneyTheKing / Josh Jacobs: Most Wanted | Germie Bernard (14.10) | CeeDee Lamb (60.00) | 14.10 | 60.00 | -45.90 | scored |
-| oneyjb / Bower's Inside Story | CeeDee Lamb (60.00) | Germie Bernard (14.10) | 60.00 | 14.10 | +45.90 | scored |
+| JabneyTheKing / Josh Jacobs: Most Wanted | Germie Bernard (18.20) | CeeDee Lamb (60.00) | 18.20 | 60.00 | -41.80 | scored |
+| oneyjb / Bower's Inside Story | CeeDee Lamb (60.00) | Germie Bernard (18.20) | 60.00 | 18.20 | +41.80 | scored |
 
 JabneyTheKing picks received: 2027 round 3 (original roster 12). Value not included in points.
 
@@ -590,7 +590,3 @@ krunky picks sent: 2027 round 10 (original roster 9). Value not included in poin
 SethLL picks received: 2027 round 10 (original roster 9). Value not included in points.
 
 SethLL picks sent: 2027 round 9 (original roster 10). Value not included in points.
-
-
-Week 14 is PARTIAL: available points only; totals are recalculated on every refresh, never appended.
-

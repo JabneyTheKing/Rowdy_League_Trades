@@ -2875,7 +2875,7 @@
     },
     "2026-12": {
       "complete": false,
-      "fetched_at": "2026-12-14T14:34:42.697680+00:00",
+      "fetched_at": "2026-12-15T14:12:53.544763+00:00",
       "rows": [
         {
           "date": "2026-12-01",
@@ -3142,6 +3142,27 @@
           "name": "Penei Sewell",
           "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAFAAAAAAAOrZc=",
           "team": "DET"
+        },
+        {
+          "date": "2026-12-14",
+          "description": "Reserve/Suspended By Commissioner-Less than One Year",
+          "name": "Chuck Clark",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAFAAAAAAAOrZc=",
+          "team": "DET"
+        },
+        {
+          "date": "2026-12-14",
+          "description": "Reserve/Injured",
+          "name": "Chukwuebuka Godrick",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAFAAAAAAAOrZc=",
+          "team": "MIA"
+        },
+        {
+          "date": "2026-12-14",
+          "description": "Reserve/Injured",
+          "name": "Denzel Perryman",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAFAAAAAAAOrZc=",
+          "team": "LAC"
         }
       ],
       "sources": [
@@ -3149,12 +3170,13 @@
         "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAABAAAAAAAOq7c=",
         "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAACAAAAAAAOrMs=",
         "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAADAAAAAAAOrRE=",
+        "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAFAAAAAAAOrWw=",
         "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAFAAAAAAAOrZc="
       ]
     }
   },
   "season": "2026",
-  "updated_at": "2026-12-14T14:34:42.698051+00:00",
+  "updated_at": "2026-12-15T14:12:53.545055+00:00",
   "weekly": {
     "1": {
       "complete": true,
@@ -13993,8 +14015,8 @@
       "url": "https://www.nfl.com/injuries/league/2026/reg13"
     },
     "14": {
-      "complete": false,
-      "fetched_at": "2026-12-14T14:34:42.305190+00:00",
+      "complete": true,
+      "fetched_at": "2026-12-15T14:12:52.721234+00:00",
       "rows": [
         {
           "injury": "",

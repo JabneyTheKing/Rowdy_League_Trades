@@ -1,6 +1,6 @@
 # Waiver Champion
 
-Updated 2026-12-14T14:34:15.446519+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 14.
+Updated 2026-12-15T14:12:30.814091+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 14.
 
 Ranked by net roster improvement from successful waiver claims. When a claim also drops a player, net improvement is pickup production minus dropped-player production over the pickup's ownership window. Standalone drops are ignored. Bench points count; free-agent adds are excluded.
 
@@ -13,8 +13,8 @@ Ranked by net roster improvement from successful waiver claims. When a claim als
 | 5 | lfain20 | Mortal Kombat: DARTside | 114.12 | 4 | $85 | Emanuel Wilson (62.30) |
 | 6 | krunky | Grand Theft Aubrey | 107.92 | 15 | $120 | Anthony Richardson Sr. (44.42) |
 | 7 | AfootCoronet56 | Suicide Squad (the game) | 36.60 | 12 | $43 | Ryan Flournoy (35.60) |
-| 8 | SethLL | Red Dead Zachdemption | 29.54 | 9 | $80 | Fernando Mendoza (45.00) |
-| 9 | therealbulker | MidnightClub Rice Edition | 26.80 | 10 | $106 | Brian Robinson Jr. (22.30) |
+| 8 | therealbulker | MidnightClub Rice Edition | 26.80 | 10 | $106 | Brian Robinson Jr. (22.30) |
+| 9 | SethLL | Red Dead Zachdemption | 18.84 | 9 | $80 | Fernando Mendoza (45.00) |
 | 10 | TheRealNoodleMan | Gibbs of War | 13.82 | 12 | $62 | Matthew Stafford (45.62) |
 | 11 | RollnWithJesus | Breach & Touchdown | -11.20 | 4 | $25 | Tampa Bay Buccaneers (19.00) |
 | 12 | oneyjb | Bower's Inside Story | -115.62 | 12 | $72 | Tyler Bass (18.00) |
@@ -45,7 +45,6 @@ Ranked by net roster improvement from successful waiver claims. When a claim als
 | Potatomain | Marvin Harrison Jr. | Tyrone Tracy Jr. | $31 | 4–14 | 50.10 | 31.40 | +18.70 | scored |
 | DiscipleJack | Cleveland Browns | Baltimore Ravens | $4 | 7–10 | 24.00 | 6.00 | +18.00 | scored |
 | oneyjb | Tyler Bass | Trey Smack | $0 | 8–14 | 73.00 | 55.00 | +18.00 | scored |
-| SethLL | Joe Milton | J.K. Dobbins | $0 | 13–14 | 14.76 | 0.00 | +14.76 | scored |
 | JabneyTheKing | Keon Coleman | Chris Bell | $6 | 5–7 | 21.10 | 6.60 | +14.50 | scored |
 | therealbulker | Sam Darnold | Terrance Ferguson | $14 | 4–4 | 14.32 | 0.00 | +14.32 | scored |
 | Potatomain | DeMario Douglas | — | $13 | 9–11 | 13.60 | 0.00 | +13.60 | scored |
@@ -67,6 +66,7 @@ Ranked by net roster improvement from successful waiver claims. When a claim als
 | SethLL | Sam Darnold | Corey Kiner | $0 | 13–13 | 6.28 | 1.60 | +4.68 | scored |
 | AfootCoronet56 | Chris Bell | — | $0 | 14–14 | 4.60 | 0.00 | +4.60 | scored |
 | JabneyTheKing | Jordan Addison | — | $0 | 13–13 | 4.10 | 0.00 | +4.10 | scored |
+| SethLL | Joe Milton | J.K. Dobbins | $0 | 13–14 | 14.76 | 10.70 | +4.06 | scored |
 | TheRealNoodleMan | Buffalo Bills | Carolina Panthers | $3 | 4–4 | 5.00 | 1.00 | +4.00 | scored |
 | lfain20 | Kyler Murray | Chris Rodriguez Jr. | $41 | 3–4 | 22.90 | 19.20 | +3.70 | scored |
 | Dawg2003 | Dohnte Meyers | Joshua Palmer | $15 | 5–8 | 7.10 | 4.20 | +2.90 | scored |
@@ -126,7 +126,3 @@ Ranked by net roster improvement from successful waiver claims. When a claim als
 | AfootCoronet56 | Mark Andrews | T.J. Hockenson | $5 | 6–14 | 40.50 | 87.00 | -46.50 | scored |
 | oneyjb | Tyler Allgeier | C.J. Stroud | $5 | 5–10 | 54.90 | 119.24 | -64.34 | scored |
 | oneyjb | Kaelon Black | Emmett Johnson | $26 | 8–14 | 39.30 | 109.10 | -69.80 | scored |
-
-
-Week 14 is PARTIAL: available points only; totals are recalculated on every refresh, never appended.
-

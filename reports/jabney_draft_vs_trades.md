@@ -1,6 +1,6 @@
 # Jabney — Draft vs. Trades
 
-Updated 2026-12-14T14:34:15.446519+00:00. Through Week 14 (PARTIAL; available scores and baselines will change).
+Updated 2026-12-15T14:12:30.814091+00:00. Through Week 14 (complete).
 ## Temporary waiver coverage
 
 Use rostered players with recorded game participation first. Fill remaining legal slots with a temporary waiver estimate: the mean of the five highest-scoring available players at that position that week (fewer if fewer exist). Availability is reconstructed from the draft and completed league transactions: unowned at the first NFL game's calendar-day start, clear of the league's drop-to-waiver delay, and not acquired by any team during that NFL week. Exclude players already in the hypothetical roster. Multiple replacement slots use distinct candidates from that sample, each valued at the sample mean; a sample player cannot cover two slots. Use actual league scoring, not top-12/24 starter averages. Replacements do not persist to future weeks or count as real transactions. This is a hindsight, optimistic pickup assumption, not guaranteed claim success or a forecast. Nonparticipation can reflect injury, bye or another absence; no injury diagnosis is inferred. No auto-upgrade for a participating starter who scored poorly. Partial weeks get no replacement estimates until complete. All roster scenarios use this same rule. No cap/FAAB constraints or changes to other managers' choices are simulated.
@@ -25,8 +25,8 @@ Each week compares two hindsight-optimal legal starting lineups using raw league
 | 11 | 100.94 | 115.46 | +14.52 |
 | 12 | 68.64 | 92.29 | +23.65 |
 | 13 | 128.86 | 98.81 | -30.05 |
-| 14 | 130.14 | 78.60 | -51.54 |
-| **Total** | **1660.50** | **1648.24** | **-12.26** |
+| 14 | 142.14 | 118.36 | -23.78 |
+| **Total** | **1672.50** | **1688.00** | **+15.50** |
 
 ## Original drafted roster
 
@@ -218,13 +218,13 @@ Quinshon Judkins, Luther Burden III, Tyler Loop, Omar Cooper Jr., Jadarian Price
 
 | Slot | Drafted player | Points | Trade-adjusted player | Points |
 |---|---|---:|---|---:|
-| QB | Josh Allen | 36.14 | Lamar Jackson | 0.00 |
+| QB | Josh Allen | 36.14 | Waiver cover (QB) | 27.06 |
 | RB | Josh Jacobs | 16.60 | Travis Etienne Jr. | 13.40 |
-| RB | Zach Charbonnet | 15.90 | Breece Hall | 7.10 |
+| RB | Zach Charbonnet | 15.90 | Kyren Williams | 3.50 |
 | WR | Luther Burden III | 13.10 | Luther Burden III | 13.10 |
-| WR | Omar Cooper Jr. | 3.40 | Omar Cooper Jr. | 3.40 |
+| WR | Omar Cooper Jr. | 3.40 | Germie Bernard | 4.10 |
 | TE | Kenyon Sadiq | 4.40 | Harold Fannin Jr. | 16.50 |
 | FLEX | Ja'Marr Chase | 11.50 | Josh Jacobs | 16.60 |
-| FLEX | Chris Olave | 24.10 | Kyren Williams | 3.50 |
-| K | Tyler Loop | 0.00 | Tyler Loop | 0.00 |
+| FLEX | Chris Olave | 24.10 | Breece Hall | 7.10 |
+| K | Waiver cover (K) | 12.00 | Waiver cover (K) | 12.00 |
 | DEF | Houston Texans | 5.00 | Houston Texans | 5.00 |

@@ -1,6 +1,6 @@
 # Krunky — Injury-Adjusted Team Impact
 
-Updated 2026-12-14T14:34:15.446519+00:00; through Week 14.
+Updated 2026-12-15T14:12:30.814091+00:00; through Week 14.
 ## Temporary waiver coverage
 
 Use rostered players with recorded game participation first. Fill remaining legal slots with a temporary waiver estimate: the mean of the five highest-scoring available players at that position that week (fewer if fewer exist). Availability is reconstructed from the draft and completed league transactions: unowned at the first NFL game's calendar-day start, clear of the league's drop-to-waiver delay, and not acquired by any team during that NFL week. Exclude players already in the hypothetical roster. Multiple replacement slots use distinct candidates from that sample, each valued at the sample mean; a sample player cannot cover two slots. Use actual league scoring, not top-12/24 starter averages. Replacements do not persist to future weeks or count as real transactions. This is a hindsight, optimistic pickup assumption, not guaranteed claim success or a forecast. Nonparticipation can reflect injury, bye or another absence; no injury diagnosis is inferred. No auto-upgrade for a participating starter who scored poorly. Partial weeks get no replacement estimates until complete. All roster scenarios use this same rule. No cap/FAAB constraints or changes to other managers' choices are simulated.
@@ -16,9 +16,9 @@ Wire impact = wire-only minus draft. Trade impact = all-moves minus wire-only, i
 
 | Metric | Actual | Injury-adjusted estimate | Adjustment |
 |---|---:|---:|---:|
-| Trade Impact | +88.00 | +88.00 | +0.00 |
-| Wire Impact | +5.85 | +5.85 | +0.00 |
-| Total Impact | +93.85 | +93.85 | +0.00 |
+| Trade Impact | +84.00 | +84.00 | +0.00 |
+| Wire Impact | -18.95 | -18.95 | +0.00 |
+| Total Impact | +65.05 | +65.05 | +0.00 |
 
 ## Estimated absences
 
@@ -27,6 +27,7 @@ Wire impact = wire-only minus draft. Trade impact = all-moves minus wire-only, i
 | 11 | Wan'Dale Robinson | 0.00 | 6.92 | W1: 6.30, W2: 1.40, W3: 15.20, W4: 9.50, W5: 8.30, W6: 3.70, W7: 2.70, W8: 12.70, W10: 2.50 | [Injured reserve: first four team games after placement](https://www.nfl.com/transactions/league/reserve-list/2026/11) |
 | 12 | Wan'Dale Robinson | 0.00 | 6.92 | W1: 6.30, W2: 1.40, W3: 15.20, W4: 9.50, W5: 8.30, W6: 3.70, W7: 2.70, W8: 12.70, W10: 2.50 | [Injured reserve: first four team games after placement](https://www.nfl.com/transactions/league/reserve-list/2026/11) |
 | 13 | Wan'Dale Robinson | 0.00 | 6.92 | W1: 6.30, W2: 1.40, W3: 15.20, W4: 9.50, W5: 8.30, W6: 3.70, W7: 2.70, W8: 12.70, W10: 2.50 | [Injured reserve: first four team games after placement](https://www.nfl.com/transactions/league/reserve-list/2026/11) |
+| 14 | Wan'Dale Robinson | 0.00 | 6.92 | W1: 6.30, W2: 1.40, W3: 15.20, W4: 9.50, W5: 8.30, W6: 3.70, W7: 2.70, W8: 12.70, W10: 2.50 | [Injured reserve: first four team games after placement](https://www.nfl.com/transactions/league/reserve-list/2026/11) |
 
 ## Confirmed absences without enough baseline data
 
@@ -52,23 +53,23 @@ These are not classified as injuries; they may be healthy scratches or other abs
 - Week 9: James Conner.
 - Week 9: Jayden Higgins.
 - Week 10: James Conner.
-- Week 10: Kendre Miller.
 - Week 10: Jayden Higgins.
-- Week 11: James Conner.
-- Week 11: Kendre Miller.
+- Week 10: Kendre Miller.
 - Week 11: Jayden Higgins.
-- Week 12: Kyler Murray.
+- Week 11: Kendre Miller.
+- Week 11: James Conner.
 - Week 12: James Conner.
-- Week 12: Kendre Miller.
-- Week 12: Brandon Aiyuk.
 - Week 12: Jayden Higgins.
-- Week 13: Kyler Murray.
+- Week 12: Brandon Aiyuk.
+- Week 12: Kendre Miller.
+- Week 12: Kyler Murray.
 - Week 13: James Conner.
-- Week 13: Brandon Aiyuk.
 - Week 13: Jayden Higgins.
-- Week 14: Kyler Murray.
-- Week 14: Brandon Aiyuk.
+- Week 13: Brandon Aiyuk.
+- Week 13: Kyler Murray.
 - Week 14: Jayden Higgins.
+- Week 14: Brandon Aiyuk.
+- Week 14: Kyler Murray.
 
 ## Weekly impact
 
@@ -87,7 +88,7 @@ These are not classified as injuries; they may be healthy scratches or other abs
 | 11 | -9.12 | -9.12 | -14.50 | -14.50 |
 | 12 | -4.60 | -4.60 | -25.30 | -25.30 |
 | 13 | -6.70 | -6.70 | -22.80 | -22.80 |
-| 14 | +24.02 | +24.02 | +61.52 | +61.52 |
+| 14 | +20.02 | +20.02 | +32.72 | +32.72 |
 
 ## Week 1 adjusted optimal lineups
 
@@ -291,11 +292,11 @@ These are not classified as injuries; they may be healthy scratches or other abs
 | QB | Bryce Young | 28.18 | Anthony Richardson Sr. | 26.50 |
 | RB | Jonathan Taylor | 21.50 | Jonathan Taylor | 21.50 |
 | RB | Chase Brown | 19.00 | Kenneth Walker III | 9.00 |
-| WR | Adonai Mitchell | 6.60 | Malik Nabers | 10.10 |
-| WR | Malik Nabers | 10.10 | Jalen Coker | 13.00 |
+| WR | Malik Nabers | 10.10 | Malik Nabers | 10.10 |
+| WR | Jalen Coker | 13.00 | Jalen Coker | 13.00 |
 | TE | Travis Kelce | 23.00 | Travis Kelce | 23.00 |
-| FLEX | Jalen Coker | 13.00 | Amon-Ra St. Brown | 20.20 |
-| FLEX | DJ Moore | 16.50 | Jaxon Smith-Njigba | 38.60 |
+| FLEX | DJ Moore | 16.50 | Amon-Ra St. Brown | 20.20 |
+| FLEX | DK Metcalf | 10.60 | Jaxon Smith-Njigba | 38.60 |
 | K | Matt Gay | 13.00 | Matt Gay | 13.00 |
 | DEF | Tampa Bay Buccaneers | 14.00 | Tampa Bay Buccaneers | 14.00 |
 
