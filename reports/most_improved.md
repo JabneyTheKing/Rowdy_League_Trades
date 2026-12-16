@@ -1,6 +1,6 @@
 # Most Improved
 
-Updated 2026-12-16T08:43:24.280249+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 14.
+Updated 2026-12-16T21:15:46.558472+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 14.
 
 Most Improved Score = trade +/- + net waiver improvement + net free-agent improvement. For an add/drop transaction, acquisition improvement is added-player production minus dropped-player production over the added player's ownership window. Standalone drops are ignored. Bench points count. All components use the same August 23 transaction cutoff.
 
@@ -129,6 +129,7 @@ Most Improved Score = trade +/- + net waiver improvement + net free-agent improv
 | therealbulker | Buffalo Bills | Adonai Mitchell | 10–12 | 26.00 | 25.40 | +0.60 | scored |
 | Potatomain | Chris Rodriguez Jr. | AJ Barner | 10–14 | 29.60 | 29.10 | +0.50 | scored |
 | AfootCoronet56 | Atlanta Falcons | Los Angeles Rams | No completed week | 0.00 | 0.00 | +0.00 | scored |
+| AfootCoronet56 | Green Bay Packers | Jacksonville Jaguars | No completed week | 0.00 | 0.00 | +0.00 | pending |
 | DiscipleJack | New York Jets | Chicago Bears | No completed week | 0.00 | 0.00 | +0.00 | scored |
 | DiscipleJack | Carolina Panthers | Washington Commanders | 14–14 | 4.00 | 4.00 | +0.00 | scored |
 | JabneyTheKing | Samaje Perine | — | No completed week | 0.00 | 0.00 | +0.00 | scored |
@@ -150,11 +151,15 @@ Most Improved Score = trade +/- + net waiver improvement + net free-agent improv
 | oneyjb | Roman Wilson | — | 5–5 | 0.00 | 0.00 | +0.00 | scored |
 | oneyjb | Washington Commanders | Baltimore Ravens | No completed week | 0.00 | 0.00 | +0.00 | scored |
 | oneyjb | Austin Ekeler | Jadarian Price | No completed week | 0.00 | 0.00 | +0.00 | scored |
+| oneyjb | Brandon Aubrey | Tyler Bass | No completed week | 0.00 | 0.00 | +0.00 | pending |
 | Potatomain | Cincinnati Bengals | Ja'Kobi Lane | No completed week | 0.00 | 0.00 | +0.00 | scored |
 | Potatomain | New York Jets | — | No completed week | 0.00 | 0.00 | +0.00 | scored |
 | Potatomain | Brian Robinson Jr. | — | 7–14 | 0.00 | 0.00 | +0.00 | scored |
 | Potatomain | AJ Barner | — | No completed week | 0.00 | 0.00 | +0.00 | scored |
 | SethLL | Jacksonville Jaguars | Zach Wilson | No completed week | 0.00 | 0.00 | +0.00 | scored |
+| SethLL | Josh Williams | Joe Milton | No completed week | 0.00 | 0.00 | +0.00 | pending |
+| SethLL | Washington Commanders | Las Vegas Raiders | No completed week | 0.00 | 0.00 | +0.00 | pending |
+| SethLL | Tommy Tremble | Konata Mumpfield | No completed week | 0.00 | 0.00 | +0.00 | pending |
 | therealbulker | Malik Willis | Cam Ward | No completed week | 0.00 | 0.00 | +0.00 | scored |
 | therealbulker | Tyreek Hill | Joe Flacco | 4–8 | 0.00 | 0.00 | +0.00 | scored |
 | therealbulker | Cyrus Allen | Keaton Mitchell | No completed week | 0.00 | 0.00 | +0.00 | scored |
