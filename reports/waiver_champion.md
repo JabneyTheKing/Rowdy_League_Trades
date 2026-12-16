@@ -1,6 +1,6 @@
 # Waiver Champion
 
-Updated 2026-12-15T14:12:30.814091+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 14.
+Updated 2026-12-16T08:43:24.280249+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 14.
 
 Ranked by net roster improvement from successful waiver claims. When a claim also drops a player, net improvement is pickup production minus dropped-player production over the pickup's ownership window. Standalone drops are ignored. Bench points count; free-agent adds are excluded.
 
@@ -15,9 +15,9 @@ Ranked by net roster improvement from successful waiver claims. When a claim als
 | 7 | AfootCoronet56 | Suicide Squad (the game) | 36.60 | 12 | $43 | Ryan Flournoy (35.60) |
 | 8 | therealbulker | MidnightClub Rice Edition | 26.80 | 10 | $106 | Brian Robinson Jr. (22.30) |
 | 9 | SethLL | Red Dead Zachdemption | 18.84 | 9 | $80 | Fernando Mendoza (45.00) |
-| 10 | TheRealNoodleMan | Gibbs of War | 13.82 | 12 | $62 | Matthew Stafford (45.62) |
-| 11 | RollnWithJesus | Breach & Touchdown | -11.20 | 4 | $25 | Tampa Bay Buccaneers (19.00) |
-| 12 | oneyjb | Bower's Inside Story | -115.62 | 12 | $72 | Tyler Bass (18.00) |
+| 10 | TheRealNoodleMan | Gibbs of War | 13.82 | 13 | $100 | Matthew Stafford (45.62) |
+| 11 | RollnWithJesus | Breach & Touchdown | -11.20 | 5 | $99 | Tampa Bay Buccaneers (19.00) |
+| 12 | oneyjb | Bower's Inside Story | -115.62 | 13 | $112 | Tyler Bass (18.00) |
 
 ## Individual waiver transactions
 
@@ -84,12 +84,15 @@ Ranked by net roster improvement from successful waiver claims. When a claim als
 | krunky | Brandon Aiyuk | — | $0 | 12–14 | 0.00 | 0.00 | +0.00 | scored |
 | krunky | Ryan Flournoy | Elic Ayomanor | $0 | No completed week | 0.00 | 0.00 | +0.00 | scored |
 | oneyjb | Jack Bech | Pat Bryant | $10 | No completed week | 0.00 | 0.00 | +0.00 | scored |
+| oneyjb | Baker Mayfield | Tyler Shough | $40 | No completed week | 0.00 | 0.00 | +0.00 | pending |
 | Potatomain | Cade Otton | Chase McLaughlin | $11 | No completed week | 0.00 | 0.00 | +0.00 | scored |
+| RollnWithJesus | Ollie Gordon II | Dawson Knox | $74 | No completed week | 0.00 | 0.00 | +0.00 | pending |
 | SethLL | Carson Wentz | Chicago Bears | $2 | No completed week | 0.00 | 0.00 | +0.00 | scored |
 | therealbulker | Alec Pierce | — | $7 | No completed week | 0.00 | 0.00 | +0.00 | scored |
 | therealbulker | Terrance Ferguson | — | $5 | 7–11 | 0.00 | 0.00 | +0.00 | scored |
 | TheRealNoodleMan | Ryan Fitzgerald | Harrison Butker | $1 | No completed week | 0.00 | 0.00 | +0.00 | scored |
 | TheRealNoodleMan | Cam Ward | Brenton Strange | $4 | No completed week | 0.00 | 0.00 | +0.00 | scored |
+| TheRealNoodleMan | Sean Tucker | Eli Raridon | $38 | No completed week | 0.00 | 0.00 | +0.00 | pending |
 | SethLL | Mike Washington Jr. | — | $35 | 9–9 | -0.30 | 0.00 | -0.30 | scored |
 | AfootCoronet56 | Will Shipley | Wan'Dale Robinson | $20 | 5–5 | 7.80 | 8.30 | -0.50 | scored |
 | oneyjb | Jacksonville Jaguars | Kansas City Chiefs | $5 | 8–12 | 42.00 | 43.00 | -1.00 | scored |
