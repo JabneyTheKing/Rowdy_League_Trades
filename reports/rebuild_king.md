@@ -1,6 +1,6 @@
 # Rebuild King
 
-Updated 2026-12-17T06:12:18.000912+00:00. Season 2026; scored through Week 14. Only moves whose first eligible scoring week is Week 2 or later are included.
+Updated 2026-12-17T13:31:05.964924+00:00. Season 2026; scored through Week 14. Only moves whose first eligible scoring week is Week 2 or later are included.
 
 Rebuild King Score = post-Week-1 trade +/- + net waiver improvement + net free-agent improvement. Add/drop transactions subtract the dropped player's production over the added player's ownership window; standalone drops are ignored.
 
