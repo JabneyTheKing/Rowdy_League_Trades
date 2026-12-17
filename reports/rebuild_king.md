@@ -1,6 +1,6 @@
 # Rebuild King
 
-Updated 2026-12-16T21:15:46.558472+00:00. Season 2026; scored through Week 14. Only moves whose first eligible scoring week is Week 2 or later are included.
+Updated 2026-12-17T06:12:18.000912+00:00. Season 2026; scored through Week 14. Only moves whose first eligible scoring week is Week 2 or later are included.
 
 Rebuild King Score = post-Week-1 trade +/- + net waiver improvement + net free-agent improvement. Add/drop transactions subtract the dropped player's production over the added player's ownership window; standalone drops are ignored.
 
@@ -115,6 +115,7 @@ Rebuild King Score = post-Week-1 trade +/- + net waiver improvement + net free-a
 | Potatomain | Chris Rodriguez Jr. | AJ Barner | 10–14 | 29.60 | 29.10 | +0.50 | scored |
 | AfootCoronet56 | Atlanta Falcons | Los Angeles Rams | No completed week | 0.00 | 0.00 | +0.00 | scored |
 | AfootCoronet56 | Green Bay Packers | Jacksonville Jaguars | No completed week | 0.00 | 0.00 | +0.00 | pending |
+| AfootCoronet56 | Jordan Addison | Romeo Doubs | No completed week | 0.00 | 0.00 | +0.00 | pending |
 | DiscipleJack | New York Jets | Chicago Bears | No completed week | 0.00 | 0.00 | +0.00 | scored |
 | DiscipleJack | Carolina Panthers | Washington Commanders | 14–14 | 4.00 | 4.00 | +0.00 | scored |
 | JabneyTheKing | Tyreek Hill | — | No completed week | 0.00 | 0.00 | +0.00 | scored |
