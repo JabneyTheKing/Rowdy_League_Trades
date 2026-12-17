@@ -2875,7 +2875,7 @@
     },
     "2026-12": {
       "complete": false,
-      "fetched_at": "2026-12-17T13:31:30.475420+00:00",
+      "fetched_at": "2026-12-17T22:17:50.052316+00:00",
       "rows": [
         {
           "date": "2026-12-01",
@@ -3261,6 +3261,13 @@
           "name": "Warren McClendon Jr.",
           "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAJAAAAAAAOsCY=",
           "team": "LAR"
+        },
+        {
+          "date": "2026-12-17",
+          "description": "Reserve/Injured",
+          "name": "Bryan Hudson",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAJAAAAAAAOsCY=",
+          "team": "NYG"
         }
       ],
       "sources": [
@@ -3271,12 +3278,13 @@
         "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAFAAAAAAAOrWw=",
         "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAFAAAAAAAOrZc=",
         "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAIAAAAAAAOruM=",
+        "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAJAAAAAAAOr8o=",
         "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAJAAAAAAAOsCY="
       ]
     }
   },
   "season": "2026",
-  "updated_at": "2026-12-17T13:31:30.681567+00:00",
+  "updated_at": "2026-12-17T22:17:50.052610+00:00",
   "weekly": {
     "1": {
       "complete": true,
@@ -14116,7 +14124,7 @@
     },
     "14": {
       "complete": true,
-      "fetched_at": "2026-12-17T13:31:30.681141+00:00",
+      "fetched_at": "2026-12-17T22:17:49.137829+00:00",
       "rows": [
         {
           "injury": "",
