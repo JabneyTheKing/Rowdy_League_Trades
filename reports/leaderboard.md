@@ -1,6 +1,6 @@
 # Rowdy League Trades
 
-Updated 2026-12-17T22:17:26.672559+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 14.
+Updated 2026-12-18T05:39:17.883396+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 15.
 
 Player production includes bench points and continues after subsequent trades or drops. Each trade is a separate counterfactual: received minus sent over the same weeks. Repeated players can appear in multiple trades. This is a production leaderboard, not a complete dynasty-value ranking. Picks and FAAB remain listed but unvalued.
 
@@ -8,14 +8,14 @@ Player production includes bench points and continues after subsequent trades or
 
 | Rank | Manager | Team | Trade +/- | Scored | Total trades | Unvalued assets |
 |---:|---|---|---:|---:|---:|---|
-| 1 | TheRealNoodleMan | Gibbs of War | +243.62 | 8 | 8 | Yes |
+| 1 | TheRealNoodleMan | Gibbs of War | +221.18 | 8 | 8 | Yes |
 | 2 | RollnWithJesus | Breach & Touchdown | +173.48 | 6 | 6 | Yes |
-| 3 | oneyjb | Bower's Inside Story | +136.92 | 7 | 7 | Yes |
-| 4 | therealbulker | MidnightClub Rice Edition | +81.96 | 7 | 8 | Yes |
+| 3 | oneyjb | Bower's Inside Story | +159.36 | 7 | 7 | Yes |
+| 4 | therealbulker | MidnightClub Rice Edition | +75.36 | 7 | 8 | Yes |
 | 5 | DiscipleJack | JEFFERSON'S CREED | +46.30 | 1 | 1 | No |
 | 6 | AfootCoronet56 | Suicide Squad (the game) | +42.34 | 6 | 6 | Yes |
 | 7 | SethLL | Red Dead Zachdemption | +3.80 | 7 | 7 | Yes |
-| 8 | lfain20 | Mortal Kombat: DARTside | -7.90 | 5 | 5 | Yes |
+| 8 | lfain20 | Mortal Kombat: DARTside | -1.30 | 5 | 5 | Yes |
 | 9 | krunky | Grand Theft Aubrey | -11.80 | 10 | 10 | Yes |
 | 10 | Potatomain | The Lost Cause Fallacy | -195.60 | 6 | 6 | Yes |
 | 11 | JabneyTheKing | Josh Jacobs: Most Wanted | -204.22 | 11 | 12 | Yes |
@@ -54,8 +54,8 @@ First scoring week: **1**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| TheRealNoodleMan / Gibbs of War | Michael Pittman Jr. (18.70) | Justin Herbert (170.88) | 18.70 | 170.88 | -152.18 | scored |
-| oneyjb / Bower's Inside Story | Justin Herbert (170.88) | Michael Pittman Jr. (18.70) | 170.88 | 18.70 | +152.18 | scored |
+| TheRealNoodleMan / Gibbs of War | Michael Pittman Jr. (18.70) | Justin Herbert (193.32) | 18.70 | 193.32 | -174.62 | scored |
+| oneyjb / Bower's Inside Story | Justin Herbert (193.32) | Michael Pittman Jr. (18.70) | 193.32 | 18.70 | +174.62 | scored |
 
 ### Trade 1402742518440792064
 
@@ -316,8 +316,8 @@ First scoring week: **7**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| lfain20 / Mortal Kombat: DARTside | Cam Little (81.00), Omarion Hampton (72.70) | Evan McPherson (68.00), Chase Brown (90.10) | 153.70 | 158.10 | -4.40 | scored |
-| therealbulker / MidnightClub Rice Edition | Evan McPherson (68.00), Chase Brown (90.10) | Cam Little (81.00), Omarion Hampton (72.70) | 158.10 | 153.70 | +4.40 | scored |
+| lfain20 / Mortal Kombat: DARTside | Cam Little (81.00), Omarion Hampton (79.30) | Evan McPherson (68.00), Chase Brown (90.10) | 160.30 | 158.10 | +2.20 | scored |
+| therealbulker / MidnightClub Rice Edition | Evan McPherson (68.00), Chase Brown (90.10) | Cam Little (81.00), Omarion Hampton (79.30) | 158.10 | 160.30 | -2.20 | scored |
 
 lfain20 picks received: 2027 round 3 (original roster 7). Value not included in points.
 
@@ -590,3 +590,7 @@ krunky picks sent: 2027 round 10 (original roster 9). Value not included in poin
 SethLL picks received: 2027 round 10 (original roster 9). Value not included in points.
 
 SethLL picks sent: 2027 round 9 (original roster 10). Value not included in points.
+
+
+Week 15 is PARTIAL: available points only; totals are recalculated on every refresh, never appended.
+

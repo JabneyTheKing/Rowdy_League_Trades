@@ -1,6 +1,6 @@
 # Krunky — Positional Value
 
-Updated 2026-12-17T22:17:26.672559+00:00. Through Week 14 (complete).
+Updated 2026-12-18T05:39:17.883396+00:00. Through Week 15 (PARTIAL; available scores and baselines will change).
 
 Weekly value = league fantasy points minus the average of that week’s top participating players at the same position. Pools: QB 12, RB 30, WR 42, TE 12, K 12, DEF 12. RB/WR depths allow for the two flex spots. Actual league scoring includes TE premium. Byes and missed games contribute zero, not a negative baseline. An active player scoring zero does receive the baseline deduction. Partial weeks are provisional. Negative values mean below this benchmark, not a negative real-life contribution. Picks/FAAB are unvalued.
 
@@ -44,3 +44,4 @@ Only eligible transactions since August 23 count. Trade and acquisition scoring 
 | 12 | 21.58 (n=12) | 19.48 (n=30) | 13.74 (n=42) | 14.07 (n=12) | 12.67 (n=12) | 14.25 (n=12) |
 | 13 | 22.97 (n=12) | 13.55 (n=30) | 14.03 (n=42) | 13.40 (n=12) | 12.67 (n=12) | 10.42 (n=12) |
 | 14 | 27.80 (n=12) | 14.68 (n=30) | 14.82 (n=42) | 16.05 (n=12) | 13.08 (n=12) | 12.58 (n=12) |
+| 15 | 15.27 (n=3) | 8.76 (n=5) | 5.12 (n=10) | 7.08 (n=6) | 2.50 (n=2) | 12.00 (n=2) |

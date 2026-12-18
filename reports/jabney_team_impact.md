@@ -1,6 +1,6 @@
 # Jabney — Team Impact
 
-Updated 2026-12-17T22:17:26.672559+00:00. Through Week 14 (complete).
+Updated 2026-12-18T05:39:17.883396+00:00. Through Week 15 (PARTIAL).
 ## Temporary waiver coverage
 
 Use rostered players with recorded game participation first. Fill remaining legal slots with a temporary waiver estimate: the mean of the five highest-scoring available players at that position that week (fewer if fewer exist). Availability is reconstructed from the draft and completed league transactions: unowned at the first NFL game's calendar-day start, clear of the league's drop-to-waiver delay, and not acquired by any team during that NFL week. Exclude players already in the hypothetical roster. Multiple replacement slots use distinct candidates from that sample, each valued at the sample mean; a sample player cannot cover two slots. Use actual league scoring, not top-12/24 starter averages. Replacements do not persist to future weeks or count as real transactions. This is a hindsight, optimistic pickup assumption, not guaranteed claim success or a forecast. Nonparticipation can reflect injury, bye or another absence; no injury diagnosis is inferred. No auto-upgrade for a participating starter who scored poorly. Partial weeks get no replacement estimates until complete. All roster scenarios use this same rule. No cap/FAAB constraints or changes to other managers' choices are simulated.
@@ -16,14 +16,14 @@ Each week optimizes the legal starting lineup for four roster scenarios, using t
 |---|---:|
 | Original draft | 1672.50 |
 | Draft + trades only | 1685.96 |
-| Draft + waiver / FA moves only | 1801.92 |
-| All moves (weekly team) | 1754.28 |
+| Draft + waiver / FA moves only | 1804.22 |
+| All moves (weekly team) | 1756.58 |
 
 | Attribution | Improvement |
 |---|---:|
-| Waiver / FA baseline impact | +129.42 |
+| Waiver / FA baseline impact | +131.72 |
 | Trade impact with wire moves held fixed | -47.64 |
-| **Total improvement** | **+81.78** |
+| **Total improvement** | **+84.08** |
 | Trades-only effect (reference, not additive) | +13.46 |
 | Trade / wire interaction (included in trade impact) | -61.10 |
 
@@ -43,6 +43,7 @@ Each week optimizes the legal starting lineup for four roster scenarios, using t
 | 12 | 68.64 | 92.29 | 85.64 | 89.04 | 17.00 | 3.40 | 20.40 |
 | 13 | 128.86 | 98.81 | 140.58 | 110.58 | 11.72 | -30.00 | -18.28 |
 | 14 | 142.14 | 116.32 | 141.54 | 97.44 | -0.60 | -44.10 | -44.70 |
+| 15 | 0.00 | 0.00 | 2.30 | 2.30 | 2.30 | 0.00 | 2.30 |
 
 ## Current roster inventory
 
@@ -248,3 +249,17 @@ Replaying completed eligible moves from the draft matches this live roster.
 | FLEX | Zach Charbonnet | 15.90 | Breece Hall | 7.10 |
 | K | Spencer Shrader | 7.00 | Spencer Shrader | 7.00 |
 | DEF | Houston Texans | 5.00 | Houston Texans | 5.00 |
+## Week 15 — lineup with and without trades
+
+| Slot | Wire-only player | Points | All-moves player | Points |
+|---|---|---:|---|---:|
+| QB | Kirk Cousins | 0.00 | Kirk Cousins | 0.00 |
+| RB | Braelon Allen | 0.00 | Braelon Allen | 0.00 |
+| RB | Quinshon Judkins | 0.00 | Joe Mixon | 0.00 |
+| WR | Luther Burden III | 0.00 | Luther Burden III | 0.00 |
+| WR | Antonio Williams | 0.00 | Germie Bernard | 0.00 |
+| TE | Kenyon Sadiq | 0.00 | Harold Fannin Jr. | 0.00 |
+| FLEX | Jadarian Price | 0.00 | Antonio Williams | 0.00 |
+| FLEX | Keenan Allen | 2.30 | Keenan Allen | 2.30 |
+| K | Spencer Shrader | 0.00 | Spencer Shrader | 0.00 |
+| DEF | Houston Texans | 0.00 | Houston Texans | 0.00 |
