@@ -2875,7 +2875,7 @@
     },
     "2026-12": {
       "complete": false,
-      "fetched_at": "2026-12-18T13:04:21.045540+00:00",
+      "fetched_at": "2026-12-18T22:13:42.427541+00:00",
       "rows": [
         {
           "date": "2026-12-01",
@@ -3268,6 +3268,13 @@
           "name": "Bryan Hudson",
           "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAJAAAAAAAOsCY=",
           "team": "NYG"
+        },
+        {
+          "date": "2026-12-18",
+          "description": "Reserve/Injured",
+          "name": "Trey Hendrickson",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAJAAAAAAAOsCY=",
+          "team": "BAL"
         }
       ],
       "sources": [
@@ -3278,13 +3285,14 @@
         "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAFAAAAAAAOrWw=",
         "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAFAAAAAAAOrZc=",
         "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAIAAAAAAAOruM=",
+        "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAJAAAAAAAOr8A=",
         "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAJAAAAAAAOr8o=",
         "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAJAAAAAAAOsCY="
       ]
     }
   },
   "season": "2026",
-  "updated_at": "2026-12-18T13:04:21.045985+00:00",
+  "updated_at": "2026-12-18T22:13:42.427991+00:00",
   "weekly": {
     "1": {
       "complete": true,
@@ -16434,7 +16442,7 @@
     },
     "15": {
       "complete": false,
-      "fetched_at": "2026-12-18T13:04:20.409435+00:00",
+      "fetched_at": "2026-12-18T22:13:41.642658+00:00",
       "rows": [
         {
           "injury": "Achilles",
