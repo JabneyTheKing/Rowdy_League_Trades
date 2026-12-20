@@ -1,6 +1,6 @@
 # Rowdy League Trades
 
-Updated 2026-12-19T21:30:22.544343+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 15.
+Updated 2026-12-20T05:22:21.692281+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 15.
 
 Player production includes bench points and continues after subsequent trades or drops. Each trade is a separate counterfactual: received minus sent over the same weeks. Repeated players can appear in multiple trades. This is a production leaderboard, not a complete dynasty-value ranking. Picks and FAAB remain listed but unvalued.
 
@@ -14,7 +14,7 @@ First scoring week: **1**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| JabneyTheKing / Josh Jacobs: Most Wanted | Sam LaPorta (130.40), Terry McLaurin (38.50), De'Von Achane (21.10), Jaxon Smith-Njigba (289.76) | Kenyon Sadiq (69.40), Davante Adams (87.00), Ja'Marr Chase (204.10), Jake Ferguson (54.60), Chris Olave (174.50) | 479.76 | 589.60 | -109.84 | scored |
+| JabneyTheKing / Josh Jacobs: Most Wanted | Sam LaPorta (130.40), Terry McLaurin (38.50), De'Von Achane (21.10), Jaxon Smith-Njigba (304.76) | Kenyon Sadiq (69.40), Davante Adams (87.00), Ja'Marr Chase (204.10), Jake Ferguson (54.60), Chris Olave (174.50) | 494.76 | 589.60 | -94.84 | scored |
 
 JabneyTheKing picks received: 2027 round 4 (original roster 5). Value not included in points.
 
@@ -26,7 +26,7 @@ First scoring week: **5**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| JabneyTheKing / Josh Jacobs: Most Wanted | James Cook III (174.30), Chris Olave (101.90) | Quinshon Judkins (71.90), Jaxon Smith-Njigba (189.10) | 276.20 | 261.00 | +15.20 | scored |
+| JabneyTheKing / Josh Jacobs: Most Wanted | James Cook III (185.80), Chris Olave (101.90) | Quinshon Judkins (71.90), Jaxon Smith-Njigba (204.10) | 287.70 | 276.00 | +11.70 | scored |
 
 ### Trade 1413594244643360768
 
@@ -34,7 +34,7 @@ First scoring week: **5**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| JabneyTheKing / Josh Jacobs: Most Wanted | Ashton Jeanty (110.50), Justin Jefferson (121.00), Jake Ferguson (13.40) | James Cook III (174.30), Chris Olave (101.90) | 244.90 | 276.20 | -31.30 | scored |
+| JabneyTheKing / Josh Jacobs: Most Wanted | Ashton Jeanty (110.50), Justin Jefferson (121.00), Jake Ferguson (13.40) | James Cook III (185.80), Chris Olave (101.90) | 244.90 | 287.70 | -42.80 | scored |
 
 ### Trade 1413998894823612416
 
@@ -42,7 +42,7 @@ First scoring week: **5**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| JabneyTheKing / Josh Jacobs: Most Wanted | Ja'Marr Chase (154.40) | Josh Allen (193.08), Terry McLaurin (13.40) | 154.40 | 206.48 | -52.08 | scored |
+| JabneyTheKing / Josh Jacobs: Most Wanted | Ja'Marr Chase (154.40) | Josh Allen (226.62), Terry McLaurin (13.40) | 154.40 | 240.02 | -85.62 | scored |
 
 ### Trade 1414473604535480320
 
@@ -58,7 +58,7 @@ First scoring week: **6**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| JabneyTheKing / Josh Jacobs: Most Wanted | Breece Hall (49.90) | Zach Charbonnet (72.80) | 49.90 | 72.80 | -22.90 | scored |
+| JabneyTheKing / Josh Jacobs: Most Wanted | Breece Hall (49.90) | Zach Charbonnet (80.00) | 49.90 | 80.00 | -30.10 | scored |
 
 JabneyTheKing picks received: 2027 round 6 (original roster 4). Value not included in points.
 

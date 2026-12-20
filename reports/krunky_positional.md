@@ -1,6 +1,6 @@
 # Krunky — Positional Value
 
-Updated 2026-12-19T21:30:22.544343+00:00. Through Week 15 (PARTIAL; available scores and baselines will change).
+Updated 2026-12-20T05:22:21.692281+00:00. Through Week 15 (PARTIAL; available scores and baselines will change).
 
 Weekly value = league fantasy points minus the average of that week’s top participating players at the same position. Pools: QB 12, RB 30, WR 42, TE 12, K 12, DEF 12. RB/WR depths allow for the two flex spots. Actual league scoring includes TE premium. Byes and missed games contribute zero, not a negative baseline. An active player scoring zero does receive the baseline deduction. Partial weeks are provisional. Negative values mean below this benchmark, not a negative real-life contribution. Picks/FAAB are unvalued.
 
@@ -8,8 +8,8 @@ Only eligible transactions since August 23 count. Trade and acquisition scoring 
 
 | Component | Raw net points | Positional net value |
 |---|---:|---:|
-| Trades | -11.80 | +363.73 |
-| **Total** | **-11.80** | **+363.73** |
+| Trades | -8.60 | +360.33 |
+| **Total** | **-8.60** | **+360.33** |
 
 ## Transactions
 
@@ -19,11 +19,11 @@ Only eligible transactions since August 23 count. Trade and acquisition scoring 
 | Trade 2 | Marvin Harrison Jr. | Brian Thomas Jr. | +22.50 | +63.95 | scored |
 | Trade 3 | Colston Loveland, Amon-Ra St. Brown | Denzel Boston, Chase Brown | +67.90 | +83.69 | scored |
 | Trade 4 | Kyler Murray | Bryce Young | -100.50 | +38.46 | scored |
-| Trade 5 | Stefon Diggs, D'Andre Swift | Ollie Gordon II, DJ Moore, Kendre Miller | +18.60 | +52.51 | scored |
+| Trade 5 | Stefon Diggs, D'Andre Swift | Ollie Gordon II, DJ Moore, Kendre Miller | +6.80 | +41.04 | scored |
 | Trade 6 | Kenyon Sadiq | Rachaad White | -1.40 | +1.56 | scored |
 | Trade 7 | Michael Mayer | DK Metcalf | -1.80 | -12.01 | scored |
 | Trade 8 | Wan'Dale Robinson | Omar Cooper Jr., Michael Mayer | -30.10 | +41.86 | scored |
-| Trade 9 | Jaxon Smith-Njigba | Stefon Diggs, Parker Washington | +23.90 | +49.58 | scored |
+| Trade 9 | Jaxon Smith-Njigba | Stefon Diggs, Parker Washington | +38.90 | +57.65 | scored |
 | Trade 10 | — | Kenyon Sadiq | -7.30 | +22.82 | scored |
 
 ## Weekly positional baselines
@@ -44,4 +44,4 @@ Only eligible transactions since August 23 count. Trade and acquisition scoring 
 | 12 | 21.58 (n=12) | 19.48 (n=30) | 13.74 (n=42) | 14.07 (n=12) | 12.67 (n=12) | 14.25 (n=12) |
 | 13 | 22.97 (n=12) | 13.55 (n=30) | 14.03 (n=42) | 13.40 (n=12) | 12.67 (n=12) | 10.42 (n=12) |
 | 14 | 27.80 (n=12) | 14.68 (n=30) | 14.82 (n=42) | 16.05 (n=12) | 13.08 (n=12) | 12.58 (n=12) |
-| 15 | 15.27 (n=3) | 8.76 (n=5) | 5.12 (n=10) | 7.08 (n=6) | 2.50 (n=2) | 12.00 (n=2) |
+| 15 | 19.09 (n=8) | 6.60 (n=17) | 6.93 (n=31) | 6.15 (n=12) | 6.00 (n=6) | 7.00 (n=6) |

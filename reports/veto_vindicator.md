@@ -1,6 +1,6 @@
 # Rowdy League Trades
 
-Updated 2026-12-19T21:30:22.544343+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 15.
+Updated 2026-12-20T05:22:21.692281+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 15.
 
 Player production includes bench points and continues after subsequent trades or drops. Each trade is a separate counterfactual: received minus sent over the same weeks. Repeated players can appear in multiple trades. This is a production leaderboard, not a complete dynasty-value ranking. Picks and FAAB remain listed but unvalued.
 
@@ -14,8 +14,8 @@ First scoring week: **1**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| SethLL / Red Dead Zachdemption | Jaxon Smith-Njigba (289.76) | Xavier Worthy (68.10), Marvin Harrison Jr. (59.40) | 289.76 | 127.50 | +162.26 | scored |
-| AfootCoronet56 / Risk of Rome | Xavier Worthy (68.10), Marvin Harrison Jr. (59.40) | Jaxon Smith-Njigba (289.76) | 127.50 | 289.76 | -162.26 | scored |
+| SethLL / Red Dead Zachdemption | Jaxon Smith-Njigba (304.76) | Xavier Worthy (68.10), Marvin Harrison Jr. (59.40) | 304.76 | 127.50 | +177.26 | scored |
+| AfootCoronet56 / Risk of Rome | Xavier Worthy (68.10), Marvin Harrison Jr. (59.40) | Jaxon Smith-Njigba (304.76) | 127.50 | 304.76 | -177.26 | scored |
 
 SethLL picks sent: 2027 round 2. Value not included in points.
 

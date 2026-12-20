@@ -1,6 +1,6 @@
 # Gibbs of War — Team Impact
 
-Updated 2026-12-19T21:30:22.544343+00:00. Through Week 15 (PARTIAL).
+Updated 2026-12-20T05:22:21.692281+00:00. Through Week 15 (PARTIAL).
 ## Temporary waiver coverage
 
 Use rostered players with recorded game participation first. Fill remaining legal slots with a temporary waiver estimate: the mean of the five highest-scoring available players at that position that week (fewer if fewer exist). Availability is reconstructed from the draft and completed league transactions: unowned at the first NFL game's calendar-day start, clear of the league's drop-to-waiver delay, and not acquired by any team during that NFL week. Exclude players already in the hypothetical roster. Multiple replacement slots use distinct candidates from that sample, each valued at the sample mean; a sample player cannot cover two slots. Use actual league scoring, not top-12/24 starter averages. Replacements do not persist to future weeks or count as real transactions. This is a hindsight, optimistic pickup assumption, not guaranteed claim success or a forecast. Nonparticipation can reflect injury, bye or another absence; no injury diagnosis is inferred. No auto-upgrade for a participating starter who scored poorly. Partial weeks get no replacement estimates until complete. All roster scenarios use this same rule. No cap/FAAB constraints or changes to other managers' choices are simulated.
@@ -14,18 +14,18 @@ Each week optimizes the legal starting lineup for four roster scenarios, using t
 
 | Scenario | Cumulative optimal points |
 |---|---:|
-| Original draft | 1726.09 |
-| Draft + trades only | 2103.78 |
-| Draft + waiver / FA moves only | 1759.18 |
-| All moves (weekly team) | 2061.98 |
+| Original draft | 1746.89 |
+| Draft + trades only | 2127.68 |
+| Draft + waiver / FA moves only | 1771.58 |
+| All moves (weekly team) | 2085.88 |
 
 | Attribution | Improvement |
 |---|---:|
-| Waiver / FA baseline impact | +33.09 |
-| Trade impact with wire moves held fixed | +302.80 |
-| **Total improvement** | **+335.89** |
-| Trades-only effect (reference, not additive) | +377.69 |
-| Trade / wire interaction (included in trade impact) | -74.89 |
+| Waiver / FA baseline impact | +24.69 |
+| Trade impact with wire moves held fixed | +314.30 |
+| **Total improvement** | **+338.99** |
+| Trades-only effect (reference, not additive) | +380.79 |
+| Trade / wire interaction (included in trade impact) | -66.49 |
 
 | Week | Draft | Trades only | Wire only | All moves | Wire impact | Trade impact | Total gain |
 |---:|---:|---:|---:|---:|---:|---:|---:|
@@ -43,7 +43,7 @@ Each week optimizes the legal starting lineup for four roster scenarios, using t
 | 12 | 166.79 | 208.54 | 165.02 | 197.14 | -1.77 | 32.12 | 30.35 |
 | 13 | 97.16 | 130.22 | 107.90 | 122.24 | 10.74 | 14.34 | 25.08 |
 | 14 | 135.18 | 150.74 | 120.18 | 106.04 | -15.00 | -14.14 | -29.14 |
-| 15 | 22.44 | 0.00 | 22.44 | 0.00 | 0.00 | -22.44 | -22.44 |
+| 15 | 43.24 | 23.90 | 34.84 | 23.90 | -8.40 | -10.94 | -19.34 |
 
 ## Current roster inventory
 
@@ -255,11 +255,11 @@ Replaying completed eligible moves from the draft matches this live roster.
 |---|---|---:|---|---:|
 | QB | Justin Herbert | 22.44 | Dak Prescott | 0.00 |
 | RB | Woody Marks | 0.00 | Bucky Irving | 0.00 |
-| RB | Kyle Monangai | 0.00 | Woody Marks | 0.00 |
+| RB | Kyle Monangai | 12.40 | Woody Marks | 0.00 |
 | WR | Jordyn Tyson | 0.00 | Jordyn Tyson | 0.00 |
 | WR | KC Concepcion Jr. | 0.00 | KC Concepcion Jr. | 0.00 |
 | TE | Sam LaPorta | 0.00 | Trey McBride | 0.00 |
-| FLEX | Terry McLaurin | 0.00 | Kyle Monangai | 0.00 |
-| FLEX | Nico Collins | 0.00 | Nico Collins | 0.00 |
+| FLEX | Terry McLaurin | 0.00 | Kyle Monangai | 12.40 |
+| FLEX | Nico Collins | 0.00 | James Cook III | 11.50 |
 | K | Chase McLaughlin | 0.00 | Chase McLaughlin | 0.00 |
 | DEF | Kansas City Chiefs | 0.00 | Kansas City Chiefs | 0.00 |
