@@ -1,6 +1,6 @@
 # Jabney — Positional Value
 
-Updated 2026-12-20T12:40:31.789989+00:00. Through Week 15 (PARTIAL; available scores and baselines will change).
+Updated 2026-12-20T21:47:18.654808+00:00. Through Week 15 (PARTIAL; available scores and baselines will change).
 
 Weekly value = league fantasy points minus the average of that week’s top participating players at the same position. Pools: QB 12, RB 30, WR 42, TE 12, K 12, DEF 12. RB/WR depths allow for the two flex spots. Actual league scoring includes TE premium. Byes and missed games contribute zero, not a negative baseline. An active player scoring zero does receive the baseline deduction. Partial weeks are provisional. Negative values mean below this benchmark, not a negative real-life contribution. Picks/FAAB are unvalued.
 
@@ -8,43 +8,43 @@ Only eligible transactions since August 23 count. Trade and acquisition scoring 
 
 | Component | Raw net points | Positional net value |
 |---|---:|---:|
-| Trades | -244.96 | +194.45 |
-| Waivers | +221.90 | -52.15 |
-| Free agents | +113.32 | -140.74 |
-| **Total** | **+90.26** | **+1.56** |
+| Trades | -241.26 | +184.40 |
+| Waivers | +224.50 | -61.95 |
+| Free agents | +109.92 | -135.96 |
+| **Total** | **+93.16** | **-13.51** |
 
 ## Transactions
 
 | Move | Received / added | Sent / dropped | Raw net | Adjusted net | Status |
 |---|---|---|---:|---:|---|
-| Trade 1 | Sam LaPorta, Terry McLaurin, De'Von Achane, Jaxon Smith-Njigba | Kenyon Sadiq, Davante Adams, Ja'Marr Chase, Jake Ferguson, Chris Olave | -94.84 | +208.36 | scored |
-| Trade 2 | James Cook III, Chris Olave | Quinshon Judkins, Jaxon Smith-Njigba | +11.70 | -14.04 | scored |
-| Trade 3 | Ashton Jeanty, Justin Jefferson, Jake Ferguson | James Cook III, Chris Olave | -42.80 | -104.30 | scored |
-| Trade 4 | Ja'Marr Chase | Josh Allen, Terry McLaurin | -85.62 | +55.48 | scored |
-| Trade 5 | Harold Fannin Jr., Travis Etienne Jr. | Sam LaPorta, Jadarian Price | +51.90 | +35.78 | scored |
-| Trade 6 | Breece Hall | Zach Charbonnet | -30.10 | -7.72 | scored |
+| Trade 1 | Sam LaPorta, Terry McLaurin, De'Von Achane, Jaxon Smith-Njigba | Kenyon Sadiq, Davante Adams, Ja'Marr Chase, Jake Ferguson, Chris Olave | -135.34 | +200.97 | scored |
+| Trade 2 | James Cook III, Chris Olave | Quinshon Judkins, Jaxon Smith-Njigba | +29.60 | -8.79 | scored |
+| Trade 3 | Ashton Jeanty, Justin Jefferson, Jake Ferguson | James Cook III, Chris Olave | -59.70 | -115.09 | scored |
+| Trade 4 | Ja'Marr Chase | Josh Allen, Terry McLaurin | -63.02 | +70.16 | scored |
+| Trade 5 | Harold Fannin Jr., Travis Etienne Jr. | Sam LaPorta, Jadarian Price | +83.20 | +41.29 | scored |
+| Trade 6 | Breece Hall | Zach Charbonnet | -26.20 | -10.42 | scored |
 | Trade 7 | Puka Nacua | Jake Ferguson | +55.20 | +63.89 | scored |
-| Trade 8 | Lamar Jackson, A.J. Brown, CeeDee Lamb | Ashton Jeanty, Justin Jefferson | -46.30 | +28.20 | scored |
+| Trade 8 | Lamar Jackson, A.J. Brown, CeeDee Lamb | Ashton Jeanty, Justin Jefferson | -47.30 | +26.83 | scored |
 | Trade 9 | — | — | +0.00 | +0.00 | scored |
-| Trade 10 | — | Ja'Marr Chase | -42.30 | +13.13 | scored |
-| Trade 11 | Kyren Williams | — | +20.00 | -27.71 | scored |
-| Trade 12 | Germie Bernard | CeeDee Lamb | -41.80 | -56.62 | scored |
+| Trade 10 | — | Ja'Marr Chase | -64.90 | +3.25 | scored |
+| Trade 11 | Kyren Williams | — | +21.40 | -38.66 | scored |
+| Trade 12 | Germie Bernard | CeeDee Lamb | -34.20 | -49.03 | scored |
 | Waivers: W5–7 | Keon Coleman | Chris Bell | +14.50 | +14.24 | scored |
 | Waivers: W6–7 | C.J. Stroud | Jaylen Wright | +39.70 | +11.01 | scored |
 | Waivers: W14–15 | Joe Mixon | Jordan Addison | -8.00 | +6.82 | scored |
 | Waivers: W4–5 | Jaylen Wright | Zach Ertz | -1.50 | +0.18 | scored |
 | Waivers: W4–4 | Kalif Raymond | Kayshon Boutte | -3.50 | -3.50 | scored |
 | Waivers: W13–13 | Jordan Addison | — | +4.10 | -9.93 | scored |
-| Waivers: W4–15 | Braelon Allen | Tank Bigsby | +102.70 | -16.01 | scored |
-| Waivers: W6–15 | Keenan Allen | — | +73.90 | -54.96 | scored |
-| Free agents: W5–15 | Antonio Williams | Kalif Raymond | +13.10 | +47.25 | scored |
+| Waivers: W4–15 | Braelon Allen | Tank Bigsby | +105.30 | -20.02 | scored |
+| Waivers: W6–15 | Keenan Allen | — | +73.90 | -60.75 | scored |
+| Free agents: W5–15 | Antonio Williams | Kalif Raymond | +25.70 | +52.93 | scored |
 | Free agents: W8–8 | Chicago Bears | Keon Coleman | +7.10 | +7.42 | scored |
 | Free agents: W3–3 | Tyler Allgeier | Daniel Jones | -6.00 | +4.32 | scored |
-| Free agents: W1–15 | Spencer Shrader | Tyler Loop | +68.00 | +2.33 | scored |
 | Free agents: pending | Samaje Perine | — | +0.00 | +0.00 | scored |
 | Free agents: W1–2 | Travis Hunter | — | +1.60 | +0.00 | scored |
 | Free agents: pending | Tyreek Hill | — | +0.00 | +0.00 | scored |
 | Free agents: pending | Joe Mixon | Tyler Allgeier | +0.00 | +0.00 | scored |
+| Free agents: W1–15 | Spencer Shrader | Tyler Loop | +61.00 | -4.66 | scored |
 | Free agents: W1–3 | Kaleb Johnson | Samaje Perine | -5.80 | -5.80 | scored |
 | Free agents: W5–6 | Tre' Harris | Joe Mixon | +2.60 | -11.32 | scored |
 | Free agents: W1–2 | Jauan Jennings | — | +0.00 | -13.79 | scored |
@@ -52,9 +52,9 @@ Only eligible transactions since August 23 count. Trade and acquisition scoring 
 | Free agents: W4–4 | Chris Bell | — | +0.00 | -15.19 | scored |
 | Free agents: W3–3 | Tank Bigsby | Tyreek Hill | -1.00 | -15.61 | scored |
 | Free agents: W3–3 | Zach Ertz | — | +1.90 | -17.84 | scored |
-| Free agents: W9–15 | Chig Okonkwo | Chicago Bears | -13.10 | -29.64 | scored |
 | Free agents: W1–3 | Kayshon Boutte | — | +10.90 | -31.41 | scored |
-| Free agents: W8–15 | Kirk Cousins | C.J. Stroud | -22.82 | -47.30 | scored |
+| Free agents: W8–15 | Kirk Cousins | C.J. Stroud | -33.72 | -34.32 | scored |
+| Free agents: W9–15 | Chig Okonkwo | Chicago Bears | -11.20 | -36.53 | scored |
 
 ## Weekly positional baselines
 
@@ -74,4 +74,4 @@ Only eligible transactions since August 23 count. Trade and acquisition scoring 
 | 12 | 21.58 (n=12) | 19.48 (n=30) | 13.74 (n=42) | 14.07 (n=12) | 12.67 (n=12) | 14.25 (n=12) |
 | 13 | 22.97 (n=12) | 13.55 (n=30) | 14.03 (n=42) | 13.40 (n=12) | 12.67 (n=12) | 10.42 (n=12) |
 | 14 | 27.80 (n=12) | 14.68 (n=30) | 14.82 (n=42) | 16.05 (n=12) | 13.08 (n=12) | 12.58 (n=12) |
-| 15 | 19.09 (n=8) | 6.60 (n=17) | 6.93 (n=31) | 6.15 (n=12) | 6.00 (n=6) | 7.00 (n=6) |
+| 15 | 23.88 (n=12) | 12.35 (n=30) | 12.72 (n=42) | 13.46 (n=12) | 9.08 (n=12) | 11.67 (n=12) |
