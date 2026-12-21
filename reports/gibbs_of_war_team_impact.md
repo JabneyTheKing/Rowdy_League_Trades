@@ -1,6 +1,6 @@
 # Gibbs of War — Team Impact
 
-Updated 2026-12-20T21:47:18.654808+00:00. Through Week 15 (PARTIAL).
+Updated 2026-12-21T05:56:31.674216+00:00. Through Week 15 (PARTIAL).
 ## Temporary waiver coverage
 
 Use rostered players with recorded game participation first. Fill remaining legal slots with a temporary waiver estimate: the mean of the five highest-scoring available players at that position that week (fewer if fewer exist). Availability is reconstructed from the draft and completed league transactions: unowned at the first NFL game's calendar-day start, clear of the league's drop-to-waiver delay, and not acquired by any team during that NFL week. Exclude players already in the hypothetical roster. Multiple replacement slots use distinct candidates from that sample, each valued at the sample mean; a sample player cannot cover two slots. Use actual league scoring, not top-12/24 starter averages. Replacements do not persist to future weeks or count as real transactions. This is a hindsight, optimistic pickup assumption, not guaranteed claim success or a forecast. Nonparticipation can reflect injury, bye or another absence; no injury diagnosis is inferred. No auto-upgrade for a participating starter who scored poorly. Partial weeks get no replacement estimates until complete. All roster scenarios use this same rule. No cap/FAAB constraints or changes to other managers' choices are simulated.
@@ -14,18 +14,18 @@ Each week optimizes the legal starting lineup for four roster scenarios, using t
 
 | Scenario | Cumulative optimal points |
 |---|---:|
-| Original draft | 1779.39 |
-| Draft + trades only | 2161.78 |
-| Draft + waiver / FA moves only | 1826.88 |
-| All moves (weekly team) | 2138.26 |
+| Original draft | 1811.29 |
+| Draft + trades only | 2232.62 |
+| Draft + waiver / FA moves only | 1857.28 |
+| All moves (weekly team) | 2205.92 |
 
 | Attribution | Improvement |
 |---|---:|
-| Waiver / FA baseline impact | +47.49 |
-| Trade impact with wire moves held fixed | +311.38 |
-| **Total improvement** | **+358.87** |
-| Trades-only effect (reference, not additive) | +382.39 |
-| Trade / wire interaction (included in trade impact) | -71.01 |
+| Waiver / FA baseline impact | +45.99 |
+| Trade impact with wire moves held fixed | +348.64 |
+| **Total improvement** | **+394.63** |
+| Trades-only effect (reference, not additive) | +421.33 |
+| Trade / wire interaction (included in trade impact) | -72.69 |
 
 | Week | Draft | Trades only | Wire only | All moves | Wire impact | Trade impact | Total gain |
 |---:|---:|---:|---:|---:|---:|---:|---:|
@@ -43,7 +43,7 @@ Each week optimizes the legal starting lineup for four roster scenarios, using t
 | 12 | 166.79 | 208.54 | 165.02 | 197.14 | -1.77 | 32.12 | 30.35 |
 | 13 | 97.16 | 130.22 | 107.90 | 122.24 | 10.74 | 14.34 | 25.08 |
 | 14 | 135.18 | 150.74 | 120.18 | 106.04 | -15.00 | -14.14 | -29.14 |
-| 15 | 75.74 | 58.00 | 90.14 | 76.28 | 14.40 | -13.86 | 0.54 |
+| 15 | 107.64 | 128.84 | 120.54 | 143.94 | 12.90 | 23.40 | 36.30 |
 
 ## Current roster inventory
 
@@ -253,13 +253,13 @@ Replaying completed eligible moves from the draft matches this live roster.
 
 | Slot | Wire-only player | Points | All-moves player | Points |
 |---|---|---:|---|---:|
-| QB | Justin Herbert | 22.44 | Matthew Stafford | 1.68 |
+| QB | Justin Herbert | 22.44 | Dak Prescott | 28.04 |
 | RB | Kyle Monangai | 12.40 | Kyle Monangai | 12.40 |
-| RB | Sean Tucker | 21.30 | James Cook III | 11.50 |
-| WR | KC Concepcion Jr. | 4.60 | Jordyn Tyson | 5.80 |
-| WR | Nico Collins | 6.20 | Nico Collins | 6.20 |
-| TE | Sam LaPorta | 0.00 | Trey McBride | 0.00 |
-| FLEX | Jordyn Tyson | 5.80 | Sean Tucker | 21.30 |
-| FLEX | Zay Flowers | 7.40 | Zay Flowers | 7.40 |
+| RB | Jahmyr Gibbs | 28.70 | James Cook III | 11.50 |
+| WR | Jordyn Tyson | 5.80 | George Pickens | 11.50 |
+| WR | Nico Collins | 6.20 | Zay Flowers | 7.40 |
+| TE | Sam LaPorta | 6.30 | Trey McBride | 13.10 |
+| FLEX | Sean Tucker | 21.30 | Jahmyr Gibbs | 28.70 |
+| FLEX | Zay Flowers | 7.40 | Sean Tucker | 21.30 |
 | K | Chase McLaughlin | 10.00 | Chase McLaughlin | 10.00 |
 | DEF | Kansas City Chiefs | 0.00 | Kansas City Chiefs | 0.00 |

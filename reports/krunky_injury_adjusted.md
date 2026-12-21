@@ -1,6 +1,6 @@
 # Krunky — Injury-Adjusted Team Impact
 
-Updated 2026-12-20T21:47:18.654808+00:00; through Week 15.
+Updated 2026-12-21T05:56:31.674216+00:00; through Week 15.
 ## Temporary waiver coverage
 
 Use rostered players with recorded game participation first. Fill remaining legal slots with a temporary waiver estimate: the mean of the five highest-scoring available players at that position that week (fewer if fewer exist). Availability is reconstructed from the draft and completed league transactions: unowned at the first NFL game's calendar-day start, clear of the league's drop-to-waiver delay, and not acquired by any team during that NFL week. Exclude players already in the hypothetical roster. Multiple replacement slots use distinct candidates from that sample, each valued at the sample mean; a sample player cannot cover two slots. Use actual league scoring, not top-12/24 starter averages. Replacements do not persist to future weeks or count as real transactions. This is a hindsight, optimistic pickup assumption, not guaranteed claim success or a forecast. Nonparticipation can reflect injury, bye or another absence; no injury diagnosis is inferred. No auto-upgrade for a participating starter who scored poorly. Partial weeks get no replacement estimates until complete. All roster scenarios use this same rule. No cap/FAAB constraints or changes to other managers' choices are simulated.
@@ -16,9 +16,9 @@ Wire impact = wire-only minus draft. Trade impact = all-moves minus wire-only, i
 
 | Metric | Actual | Injury-adjusted estimate | Adjustment |
 |---|---:|---:|---:|
-| Trade Impact | +65.90 | +65.90 | +0.00 |
-| Wire Impact | -10.95 | -10.95 | +0.00 |
-| Total Impact | +54.95 | +54.95 | +0.00 |
+| Trade Impact | +72.30 | +72.30 | +0.00 |
+| Wire Impact | -4.95 | -4.95 | +0.00 |
+| Total Impact | +67.35 | +67.35 | +0.00 |
 
 ## Estimated absences
 
@@ -55,9 +55,9 @@ These are not classified as injuries; they may be healthy scratches or other abs
 - Week 10: Kendre Miller.
 - Week 10: Jayden Higgins.
 - Week 10: James Conner.
+- Week 11: Kendre Miller.
 - Week 11: Jayden Higgins.
 - Week 11: James Conner.
-- Week 11: Kendre Miller.
 - Week 12: Kyler Murray.
 - Week 12: Kendre Miller.
 - Week 12: Jayden Higgins.
@@ -70,11 +70,12 @@ These are not classified as injuries; they may be healthy scratches or other abs
 - Week 14: Kyler Murray.
 - Week 14: Jayden Higgins.
 - Week 14: Brandon Aiyuk.
-- Week 15: Wan'Dale Robinson.
+- Week 15: Kyler Murray.
 - Week 15: Kendre Miller.
 - Week 15: Jayden Higgins.
 - Week 15: James Conner.
 - Week 15: Brandon Aiyuk.
+- Week 15: Wan'Dale Robinson.
 
 ## Weekly impact
 
@@ -94,7 +95,7 @@ These are not classified as injuries; they may be healthy scratches or other abs
 | 12 | -4.60 | -4.60 | -25.30 | -25.30 |
 | 13 | -6.70 | -6.70 | -22.80 | -22.80 |
 | 14 | +20.02 | +20.02 | +32.72 | +32.72 |
-| 15 | -18.10 | -18.10 | -10.10 | -10.10 |
+| 15 | -11.70 | -11.70 | +2.30 | +2.30 |
 
 ## Week 1 adjusted optimal lineups
 
@@ -313,12 +314,12 @@ These are not classified as injuries; they may be healthy scratches or other abs
 | QB | Caleb Williams | 32.04 | Caleb Williams | 32.04 |
 | RB | Jonathan Taylor | 7.10 | D'Andre Swift | 14.50 |
 | RB | Chase Brown | 10.10 | Jonathan Taylor | 7.10 |
-| WR | Malik Nabers | 18.40 | Adonai Mitchell | 1.00 |
-| WR | DJ Moore | 26.30 | Malik Nabers | 18.40 |
+| WR | Adonai Mitchell | 5.90 | Adonai Mitchell | 5.90 |
+| WR | Malik Nabers | 18.40 | Malik Nabers | 18.40 |
 | TE | Travis Kelce | 0.00 | Colston Loveland | 0.00 |
-| FLEX | DK Metcalf | 9.70 | Jalen Coker | 3.30 |
-| FLEX | Parker Washington | 5.80 | Jaxon Smith-Njigba | 15.00 |
-| K | Matt Gay | 3.00 | Matt Gay | 3.00 |
+| FLEX | DJ Moore | 26.30 | Amon-Ra St. Brown | 4.90 |
+| FLEX | DK Metcalf | 9.70 | Jaxon Smith-Njigba | 15.00 |
+| K | Matt Gay | 14.00 | Matt Gay | 14.00 |
 | DEF | Tampa Bay Buccaneers | 5.00 | Tampa Bay Buccaneers | 5.00 |
 
 ## Source health

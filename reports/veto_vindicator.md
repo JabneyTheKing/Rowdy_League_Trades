@@ -1,6 +1,6 @@
 # Rowdy League Trades
 
-Updated 2026-12-20T21:47:18.654808+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 15.
+Updated 2026-12-21T05:56:31.674216+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 15.
 
 Player production includes bench points and continues after subsequent trades or drops. Each trade is a separate counterfactual: received minus sent over the same weeks. Repeated players can appear in multiple trades. This is a production leaderboard, not a complete dynasty-value ranking. Picks and FAAB remain listed but unvalued.
 
@@ -27,8 +27,8 @@ First scoring week: **5**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| Krunky | Aaron Jones Sr. (87.20) | Rachaad White (50.30) | 87.20 | 50.30 | +36.90 | scored |
-| Ryan | Rachaad White (50.30) | Aaron Jones Sr. (87.20) | 50.30 | 87.20 | -36.90 | scored |
+| Krunky | Aaron Jones Sr. (94.50) | Rachaad White (50.30) | 94.50 | 50.30 | +44.20 | scored |
+| Ryan | Rachaad White (50.30) | Aaron Jones Sr. (94.50) | 50.30 | 94.50 | -44.20 | scored |
 
 ### Before Week 5: Jabney sends Jadarian Price; Krunky sends James Conner
 

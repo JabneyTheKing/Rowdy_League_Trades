@@ -1,6 +1,6 @@
 # Rowdy League Trades
 
-Updated 2026-12-20T21:47:18.654808+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 15.
+Updated 2026-12-21T05:56:31.674216+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 15.
 
 Player production includes bench points and continues after subsequent trades or drops. Each trade is a separate counterfactual: received minus sent over the same weeks. Repeated players can appear in multiple trades. This is a production leaderboard, not a complete dynasty-value ranking. Picks and FAAB remain listed but unvalued.
 
@@ -28,7 +28,7 @@ First scoring week: **4**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| krunky / Grand Theft Aubrey | Colston Loveland (86.30), Amon-Ra St. Brown (146.20) | Denzel Boston (57.50), Chase Brown (119.30) | 232.50 | 176.80 | +55.70 | scored |
+| krunky / Grand Theft Aubrey | Colston Loveland (86.30), Amon-Ra St. Brown (151.10) | Denzel Boston (57.50), Chase Brown (119.30) | 237.40 | 176.80 | +60.60 | scored |
 
 ### Trade 1413043102498734080
 
@@ -60,7 +60,7 @@ First scoring week: **7**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| krunky / Grand Theft Aubrey | Kenyon Sadiq (28.30) | Rachaad White (34.10) | 28.30 | 34.10 | -5.80 | scored |
+| krunky / Grand Theft Aubrey | Kenyon Sadiq (43.10) | Rachaad White (34.10) | 43.10 | 34.10 | +9.00 | scored |
 
 krunky picks received: 2027 round 16 (original roster 5). Value not included in points.
 
@@ -72,7 +72,7 @@ First scoring week: **7**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| krunky / Grand Theft Aubrey | Michael Mayer (50.40) | DK Metcalf (61.90) | 50.40 | 61.90 | -11.50 | scored |
+| krunky / Grand Theft Aubrey | Michael Mayer (54.20) | DK Metcalf (61.90) | 54.20 | 61.90 | -7.70 | scored |
 
 ### Trade 1425597894391521280
 
@@ -80,7 +80,7 @@ First scoring week: **10**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| krunky / Grand Theft Aubrey | Wan'Dale Robinson (2.50) | Omar Cooper Jr. (5.30), Michael Mayer (29.20) | 2.50 | 34.50 | -32.00 | scored |
+| krunky / Grand Theft Aubrey | Wan'Dale Robinson (2.50) | Omar Cooper Jr. (5.30), Michael Mayer (33.00) | 2.50 | 38.30 | -35.80 | scored |
 
 krunky picks received: 2027 round 10 (original roster 9). Value not included in points.
 
@@ -106,7 +106,7 @@ First scoring week: **12**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| krunky / Grand Theft Aubrey | — | Kenyon Sadiq (7.30) | 0.00 | 7.30 | -7.30 | scored |
+| krunky / Grand Theft Aubrey | — | Kenyon Sadiq (22.10) | 0.00 | 22.10 | -22.10 | scored |
 
 krunky picks received: 2027 round 9 (original roster 10). Value not included in points.
 
