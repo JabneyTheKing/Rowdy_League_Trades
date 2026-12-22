@@ -2875,7 +2875,7 @@
     },
     "2026-12": {
       "complete": false,
-      "fetched_at": "2026-12-22T14:24:21.609759+00:00",
+      "fetched_at": "2026-12-22T23:22:00.454011+00:00",
       "rows": [
         {
           "date": "2026-12-01",
@@ -3189,14 +3189,14 @@
           "date": "2026-12-15",
           "description": "Reserve/Injured",
           "name": "Dee Alford",
-          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAOAAAAAAAOscM=",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAPAAAAAAAOshc=",
           "team": "BUF"
         },
         {
           "date": "2026-12-15",
           "description": "Reserve/Injured",
           "name": "Devin Bush",
-          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAOAAAAAAAOscM=",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAPAAAAAAAOshc=",
           "team": "CHI"
         },
         {
@@ -3210,134 +3210,162 @@
           "date": "2026-12-15",
           "description": "Reserve/Injured",
           "name": "Jalyx Hunt",
-          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAOAAAAAAAOscM=",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAPAAAAAAAOshc=",
           "team": "PHI"
         },
         {
           "date": "2026-12-15",
           "description": "Reserve/Injured",
           "name": "Jonathan Greenard",
-          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAOAAAAAAAOscM=",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAPAAAAAAAOshc=",
           "team": "PHI"
         },
         {
           "date": "2026-12-15",
           "description": "Reserve/Injured",
           "name": "Stephen Carlson",
-          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAOAAAAAAAOscM=",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAPAAAAAAAOshc=",
           "team": "CHI"
         },
         {
           "date": "2026-12-16",
           "description": "Reserve/Injured",
           "name": "Melvin Smith Jr.",
-          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAOAAAAAAAOscM=",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAPAAAAAAAOshc=",
           "team": "KC"
         },
         {
           "date": "2026-12-16",
           "description": "Reserve/Injured",
           "name": "Sauce Gardner",
-          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAOAAAAAAAOscM=",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAPAAAAAAAOshc=",
           "team": "IND"
         },
         {
           "date": "2026-12-16",
           "description": "Reserve/Injured",
           "name": "Travis Homer",
-          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAOAAAAAAAOscM=",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAPAAAAAAAOshc=",
           "team": "PIT"
         },
         {
           "date": "2026-12-16",
           "description": "Reserve/Injured",
           "name": "Tucker Kraft",
-          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAOAAAAAAAOscM=",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAPAAAAAAAOshc=",
           "team": "GB"
         },
         {
           "date": "2026-12-16",
           "description": "Reserve/Injured",
           "name": "Warren McClendon Jr.",
-          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAOAAAAAAAOscM=",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAPAAAAAAAOshc=",
           "team": "LAR"
         },
         {
           "date": "2026-12-17",
           "description": "Reserve/Injured",
           "name": "Bryan Hudson",
-          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAOAAAAAAAOscM=",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAPAAAAAAAOshc=",
           "team": "NYG"
         },
         {
           "date": "2026-12-18",
           "description": "Reserve/Injured",
           "name": "Trey Hendrickson",
-          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAOAAAAAAAOscM=",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAPAAAAAAAOshc=",
           "team": "BAL"
         },
         {
           "date": "2026-12-19",
           "description": "Reserve/Injured",
           "name": "Devontez Walker",
-          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAOAAAAAAAOscM=",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAPAAAAAAAOshc=",
           "team": "BAL"
         },
         {
           "date": "2026-12-19",
           "description": "Reserve/Injured",
           "name": "Dyami Brown",
-          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAOAAAAAAAOscM=",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAPAAAAAAAOshc=",
           "team": "WAS"
         },
         {
           "date": "2026-12-19",
           "description": "Reserve/Injured",
           "name": "Feleipe Franks",
-          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAOAAAAAAAOscM=",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAPAAAAAAAOshc=",
           "team": "CAR"
         },
         {
           "date": "2026-12-19",
           "description": "Reserve/Injured",
           "name": "Karl Brooks",
-          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAOAAAAAAAOscM=",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAPAAAAAAAOshc=",
           "team": "GB"
         },
         {
           "date": "2026-12-19",
           "description": "Reserve/Injured",
           "name": "Ozzy Trapilo",
-          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAOAAAAAAAOscM=",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAPAAAAAAAOshc=",
           "team": "CHI"
         },
         {
           "date": "2026-12-19",
           "description": "Reserve/Injured",
           "name": "Will Mallory",
-          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAOAAAAAAAOscM=",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAPAAAAAAAOshc=",
           "team": "IND"
         },
         {
           "date": "2026-12-21",
           "description": "Reserve/Injured",
           "name": "Caleb Lomu",
-          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAOAAAAAAAOscM=",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAPAAAAAAAOshc=",
           "team": "NE"
         },
         {
           "date": "2026-12-21",
           "description": "Reserve/Injured",
           "name": "Dominique Robinson",
-          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAOAAAAAAAOscM=",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAPAAAAAAAOshc=",
           "team": "HOU"
         },
         {
           "date": "2026-12-21",
           "description": "Reserve/Injured",
           "name": "Drew Stevens",
-          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAOAAAAAAAOscM=",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAPAAAAAAAOshc=",
           "team": "WAS"
+        },
+        {
+          "date": "2026-12-22",
+          "description": "Reserve/Injured",
+          "name": "CJ Allen",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAPAAAAAAAOshc=",
+          "team": "IND"
+        },
+        {
+          "date": "2026-12-22",
+          "description": "Reserve/Injured",
+          "name": "Cole Van Lanen",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAPAAAAAAAOshc=",
+          "team": "JAX"
+        },
+        {
+          "date": "2026-12-22",
+          "description": "Reserve/Injured",
+          "name": "Grover Stewart",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAPAAAAAAAOshc=",
+          "team": "IND"
+        },
+        {
+          "date": "2026-12-22",
+          "description": "Reserve/Injured",
+          "name": "Teagan Quitoriano",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAPAAAAAAAOshc=",
+          "team": "ARI"
         }
       ],
       "sources": [
@@ -3352,12 +3380,13 @@
         "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAJAAAAAAAOr8o=",
         "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAJAAAAAAAOsCY=",
         "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAMAAAAAAAOsM4=",
-        "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAOAAAAAAAOscM="
+        "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAOAAAAAAAOscM=",
+        "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAPAAAAAAAOshc="
       ]
     }
   },
   "season": "2026",
-  "updated_at": "2026-12-22T14:24:21.610020+00:00",
+  "updated_at": "2026-12-22T23:22:00.454652+00:00",
   "weekly": {
     "1": {
       "complete": true,
@@ -16507,7 +16536,7 @@
     },
     "15": {
       "complete": true,
-      "fetched_at": "2026-12-22T14:24:20.846683+00:00",
+      "fetched_at": "2026-12-22T23:21:59.863955+00:00",
       "rows": [
         {
           "injury": "Achilles",
