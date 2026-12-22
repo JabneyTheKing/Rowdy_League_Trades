@@ -1,6 +1,6 @@
 # Krunky — Draft vs. Trades
 
-Updated 2026-12-22T00:50:51.671290+00:00. Through Week 15 (PARTIAL; available scores and baselines will change).
+Updated 2026-12-22T14:24:03.182599+00:00. Through Week 15 (complete).
 ## Temporary waiver coverage
 
 Use rostered players with recorded game participation first. Fill remaining legal slots with a temporary waiver estimate: the mean of the five highest-scoring available players at that position that week (fewer if fewer exist). Availability is reconstructed from the draft and completed league transactions: unowned at the first NFL game's calendar-day start, clear of the league's drop-to-waiver delay, and not acquired by any team during that NFL week. Exclude players already in the hypothetical roster. Multiple replacement slots use distinct candidates from that sample, each valued at the sample mean; a sample player cannot cover two slots. Use actual league scoring, not top-12/24 starter averages. Replacements do not persist to future weeks or count as real transactions. This is a hindsight, optimistic pickup assumption, not guaranteed claim success or a forecast. Nonparticipation can reflect injury, bye or another absence; no injury diagnosis is inferred. No auto-upgrade for a participating starter who scored poorly. Partial weeks get no replacement estimates until complete. All roster scenarios use this same rule. No cap/FAAB constraints or changes to other managers' choices are simulated.
@@ -26,8 +26,8 @@ Each week compares two hindsight-optimal legal starting lineups using raw league
 | 12 | 208.40 | 202.50 | -5.90 |
 | 13 | 105.76 | 103.56 | -2.20 |
 | 14 | 156.18 | 177.88 | +21.70 |
-| 15 | 114.54 | 111.74 | -2.80 |
-| **Total** | **2084.23** | **2212.27** | **+128.04** |
+| 15 | 145.44 | 152.54 | +7.10 |
+| **Total** | **2115.13** | **2253.07** | **+137.94** |
 
 ## Original drafted roster
 
@@ -235,11 +235,11 @@ Chris Rodriguez Jr., Brandon Aubrey, Caleb Williams, Malik Nabers, Jalen Coker, 
 |---|---|---:|---|---:|
 | QB | Caleb Williams | 32.04 | Caleb Williams | 32.04 |
 | RB | Jonathan Taylor | 7.10 | D'Andre Swift | 14.50 |
-| RB | Chase Brown | 10.10 | Tyler Allgeier | 5.90 |
+| RB | Chase Brown | 10.10 | Kenneth Walker III | 24.30 |
 | WR | DJ Moore | 26.30 | Marvin Harrison Jr. | 13.80 |
 | WR | DK Metcalf | 9.70 | Malik Nabers | 18.40 |
-| TE | Travis Kelce | 0.00 | Colston Loveland | 0.00 |
+| TE | Travis Kelce | 11.20 | Travis Kelce | 11.20 |
 | FLEX | Malik Nabers | 18.40 | Jonathan Taylor | 7.10 |
-| FLEX | Tyler Allgeier | 5.90 | Jaxon Smith-Njigba | 15.00 |
+| FLEX | Rhamondre Stevenson | 14.40 | Jaxon Smith-Njigba | 15.00 |
 | K | Brandon Aubrey | 5.00 | Brandon Aubrey | 5.00 |
-| DEF | Empty slot | 0.00 | Empty slot | 0.00 |
+| DEF | Waiver cover (DEF) | 11.20 | Waiver cover (DEF) | 11.20 |

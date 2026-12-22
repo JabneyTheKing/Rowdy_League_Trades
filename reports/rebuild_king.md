@@ -1,22 +1,22 @@
 # Rebuild King
 
-Updated 2026-12-22T00:50:51.671290+00:00. Season 2026; scored through Week 15. Only moves whose first eligible scoring week is Week 2 or later are included.
+Updated 2026-12-22T14:24:03.182599+00:00. Season 2026; scored through Week 15. Only moves whose first eligible scoring week is Week 2 or later are included.
 
 Rebuild King Score = post-Week-1 trade +/- + net waiver improvement + net free-agent improvement. Add/drop transactions subtract the dropped player's production over the added player's ownership window; standalone drops are ignored.
 
 | Rank | Manager | Team | Trade +/- | Waivers | Free agents | Rebuild King Score |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | TheRealNoodleMan | Gibbs of War | +222.68 | 38.02 | 102.98 | +363.68 |
-| 2 | lfain20 | Mortal Kombat: DARTside | +12.30 | 114.12 | 235.00 | +361.42 |
-| 3 | AfootCoronet56 | Suicide Squad (the game) | +123.86 | 44.40 | 183.56 | +351.82 |
+| 1 | lfain20 | Mortal Kombat: DARTside | +12.30 | 114.12 | 235.00 | +361.42 |
+| 2 | TheRealNoodleMan | Gibbs of War | +222.68 | 27.52 | 102.98 | +353.18 |
+| 3 | AfootCoronet56 | Suicide Squad (the game) | +123.86 | 44.40 | 179.36 | +347.62 |
 | 4 | RollnWithJesus | Breach & Touchdown | +198.48 | -11.20 | 141.98 | +329.26 |
-| 5 | DiscipleJack | JEFFERSON'S CREED | +79.10 | 37.22 | 132.02 | +248.34 |
+| 5 | DiscipleJack | JEFFERSON'S CREED | +79.10 | 31.52 | 132.02 | +242.64 |
 | 6 | JabneyTheKing | Josh Jacobs: Most Wanted | -99.72 | 220.90 | 63.00 | +184.18 |
 | 7 | therealbulker | MidnightClub Rice Edition | +130.66 | 19.30 | 13.02 | +162.98 |
 | 8 | krunky | Grand Theft Aubrey | -50.80 | 126.62 | 37.38 | +113.20 |
-| 9 | Dawg2003 | The Windhelm Nords  | -281.76 | 112.90 | 228.60 | +59.74 |
-| 10 | oneyjb | Bower's Inside Story | +95.84 | -85.24 | 25.40 | +36.00 |
-| 11 | Potatomain | The Lost Cause Fallacy | -232.10 | 110.50 | 34.10 | -87.50 |
+| 9 | Dawg2003 | The Windhelm Nords  | -281.76 | 114.80 | 228.60 | +61.64 |
+| 10 | oneyjb | Bower's Inside Story | +95.84 | -87.14 | 25.40 | +34.10 |
+| 11 | Potatomain | The Lost Cause Fallacy | -232.10 | 110.50 | 30.60 | -91.00 |
 | 12 | SethLL | Red Dead Zachdemption | -198.54 | 31.40 | 50.76 | -116.38 |
 
 ## Post-Week-1 free-agent transactions
@@ -53,7 +53,6 @@ Rebuild King Score = post-Week-1 trade +/- + net waiver improvement + net free-a
 | Dawg2003 | Devin Singletary | — | 9–15 | 21.10 | 0.00 | +21.10 | scored |
 | Dawg2003 | Drew Stevens | Kenny Gainwell | 13–15 | 21.00 | 0.00 | +21.00 | scored |
 | TheRealNoodleMan | Chase McLaughlin | Nick Folk | 7–9 | 34.00 | 13.00 | +21.00 | scored |
-| AfootCoronet56 | Jordan Addison | Romeo Doubs | 15–15 | 20.10 | 0.00 | +20.10 | scored |
 | AfootCoronet56 | AJ Barner | Rachaad White | 13–15 | 26.60 | 7.40 | +19.20 | scored |
 | oneyjb | Kansas City Chiefs | Adonai Mitchell | 6–7 | 19.00 | 0.00 | +19.00 | scored |
 | Potatomain | Audric Estime | Alvin Kamara | 14–15 | 21.10 | 2.40 | +18.70 | scored |
@@ -61,6 +60,7 @@ Rebuild King Score = post-Week-1 trade +/- + net waiver improvement + net free-a
 | RollnWithJesus | MarShawn Lloyd | — | 5–6 | 17.20 | 0.00 | +17.20 | scored |
 | SethLL | Tyler Bass | Brian Thomas Jr. | 6–6 | 17.00 | 0.00 | +17.00 | scored |
 | RollnWithJesus | Indianapolis Colts | — | 10–11 | 16.00 | 0.00 | +16.00 | scored |
+| AfootCoronet56 | Jordan Addison | Romeo Doubs | 15–15 | 20.10 | 4.20 | +15.90 | scored |
 | lfain20 | Tyler Higbee | Isaiah Williams | 4–7 | 32.60 | 17.10 | +15.50 | scored |
 | TheRealNoodleMan | Chig Okonkwo | — | 6–7 | 13.90 | 0.00 | +13.90 | scored |
 | Dawg2003 | Raheim Sanders | — | 2–5 | 13.10 | 0.00 | +13.10 | scored |
@@ -81,7 +81,6 @@ Rebuild King Score = post-Week-1 trade +/- + net waiver improvement + net free-a
 | AfootCoronet56 | Chimere Dike | Courtland Sutton | 11–15 | 16.20 | 8.50 | +7.70 | scored |
 | JabneyTheKing | Chicago Bears | Keon Coleman | 8–8 | 8.00 | 0.90 | +7.10 | scored |
 | RollnWithJesus | New York Jets | Chicago Bears | 15–15 | 11.00 | 4.00 | +7.00 | scored |
-| Potatomain | Juwan Johnson | DeMario Douglas | 12–15 | 25.80 | 19.70 | +6.10 | scored |
 | TheRealNoodleMan | Washington Commanders | Tennessee Titans | 8–8 | 14.00 | 8.00 | +6.00 | scored |
 | therealbulker | Jacoby Brissett | Brian Robinson Jr. | 6–6 | 7.92 | 2.00 | +5.92 | scored |
 | lfain20 | DeMario Douglas | — | 2–3 | 5.70 | 0.00 | +5.70 | scored |
@@ -103,6 +102,7 @@ Rebuild King Score = post-Week-1 trade +/- + net waiver improvement + net free-a
 | JabneyTheKing | Tre' Harris | Joe Mixon | 5–6 | 2.60 | 0.00 | +2.60 | scored |
 | lfain20 | Isaiah Williams | — | 3–3 | 2.60 | 0.00 | +2.60 | scored |
 | lfain20 | Jahan Dotson | — | 9–9 | 2.60 | 0.00 | +2.60 | scored |
+| Potatomain | Juwan Johnson | DeMario Douglas | 12–15 | 25.80 | 23.20 | +2.60 | scored |
 | oneyjb | Josh Cameron | — | 13–13 | 2.50 | 0.00 | +2.50 | scored |
 | Potatomain | Ted Hurst III | — | 15–15 | 2.40 | 0.00 | +2.40 | scored |
 | DiscipleJack | Chicago Bears | Philadelphia Eagles | 4–4 | 7.00 | 5.00 | +2.00 | scored |
@@ -182,7 +182,3 @@ Rebuild King Score = post-Week-1 trade +/- + net waiver improvement + net free-a
 | SethLL | Las Vegas Raiders | Sam Darnold | 14–14 | 1.00 | 29.36 | -28.36 | scored |
 | DiscipleJack | Mack Hollins | Alvin Kamara | 2–12 | 50.40 | 84.60 | -34.20 | scored |
 | SethLL | Seth McGowan | Fernando Mendoza | 7–15 | 45.40 | 89.06 | -43.66 | scored |
-
-
-Week 15 is PARTIAL: available points only; totals are recalculated on every refresh, never appended.
-

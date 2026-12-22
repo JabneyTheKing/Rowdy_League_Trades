@@ -1,6 +1,6 @@
 # Rowdy League Trades
 
-Updated 2026-12-22T00:50:51.671290+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 15.
+Updated 2026-12-22T14:24:03.182599+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 15.
 
 Player production includes bench points and continues after subsequent trades or drops. Each trade is a separate counterfactual: received minus sent over the same weeks. Repeated players can appear in multiple trades. This is a production leaderboard, not a complete dynasty-value ranking. Picks and FAAB remain listed but unvalued.
 
@@ -12,7 +12,7 @@ First scoring week: **1**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| krunky / Grand Theft Aubrey | Brian Thomas Jr. (44.10), Kenneth Walker III (209.90) | Emeka Egbuka (99.90), Rhamondre Stevenson (160.80) | 254.00 | 260.70 | -6.70 | scored |
+| krunky / Grand Theft Aubrey | Brian Thomas Jr. (44.10), Kenneth Walker III (234.20) | Emeka Egbuka (99.90), Rhamondre Stevenson (175.20) | 278.30 | 275.10 | +3.20 | scored |
 
 ### Trade 1408228309090742272
 
@@ -111,7 +111,3 @@ First scoring week: **12**
 krunky picks received: 2027 round 9 (original roster 10). Value not included in points.
 
 krunky picks sent: 2027 round 10 (original roster 9). Value not included in points.
-
-
-Week 15 is PARTIAL: available points only; totals are recalculated on every refresh, never appended.
-

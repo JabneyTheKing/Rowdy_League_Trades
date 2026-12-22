@@ -1,6 +1,6 @@
 # Rowdy League Trades
 
-Updated 2026-12-22T00:50:51.671290+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 15.
+Updated 2026-12-22T14:24:03.182599+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 15.
 
 Player production includes bench points and continues after subsequent trades or drops. Each trade is a separate counterfactual: received minus sent over the same weeks. Repeated players can appear in multiple trades. This is a production leaderboard, not a complete dynasty-value ranking. Picks and FAAB remain listed but unvalued.
 
@@ -15,9 +15,9 @@ Player production includes bench points and continues after subsequent trades or
 | 5 | DiscipleJack | JEFFERSON'S CREED | +79.10 | 1 | 1 | No |
 | 6 | AfootCoronet56 | Suicide Squad (the game) | +63.90 | 6 | 6 | Yes |
 | 7 | lfain20 | Mortal Kombat: DARTside | +12.30 | 5 | 5 | Yes |
-| 8 | krunky | Grand Theft Aubrey | -57.50 | 10 | 10 | Yes |
+| 8 | krunky | Grand Theft Aubrey | -47.60 | 10 | 10 | Yes |
 | 9 | SethLL | Red Dead Zachdemption | -67.54 | 7 | 7 | Yes |
-| 10 | Potatomain | The Lost Cause Fallacy | -225.40 | 6 | 6 | Yes |
+| 10 | Potatomain | The Lost Cause Fallacy | -235.30 | 6 | 6 | Yes |
 | 11 | JabneyTheKing | Josh Jacobs: Most Wanted | -243.56 | 11 | 12 | Yes |
 | 12 | Dawg2003 | The Windhelm Nords  | -281.76 | 7 | 7 | Yes |
 
@@ -63,8 +63,8 @@ First scoring week: **1**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| krunky / Grand Theft Aubrey | Brian Thomas Jr. (44.10), Kenneth Walker III (209.90) | Emeka Egbuka (99.90), Rhamondre Stevenson (160.80) | 254.00 | 260.70 | -6.70 | scored |
-| Potatomain / The Lost Cause Fallacy | Emeka Egbuka (99.90), Rhamondre Stevenson (160.80) | Brian Thomas Jr. (44.10), Kenneth Walker III (209.90) | 260.70 | 254.00 | +6.70 | scored |
+| krunky / Grand Theft Aubrey | Brian Thomas Jr. (44.10), Kenneth Walker III (234.20) | Emeka Egbuka (99.90), Rhamondre Stevenson (175.20) | 278.30 | 275.10 | +3.20 | scored |
+| Potatomain / The Lost Cause Fallacy | Emeka Egbuka (99.90), Rhamondre Stevenson (175.20) | Brian Thomas Jr. (44.10), Kenneth Walker III (234.20) | 275.10 | 278.30 | -3.20 | scored |
 
 ### Trade 1408228309090742272
 
@@ -590,7 +590,3 @@ krunky picks sent: 2027 round 10 (original roster 9). Value not included in poin
 SethLL picks received: 2027 round 10 (original roster 9). Value not included in points.
 
 SethLL picks sent: 2027 round 9 (original roster 10). Value not included in points.
-
-
-Week 15 is PARTIAL: available points only; totals are recalculated on every refresh, never appended.
-
