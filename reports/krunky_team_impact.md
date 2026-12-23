@@ -1,6 +1,6 @@
 # Krunky — Team Impact
 
-Updated 2026-12-23T06:17:57.370780+00:00. Through Week 15 (complete).
+Updated 2026-12-23T14:05:47.340594+00:00. Through Week 15 (complete).
 ## Temporary waiver coverage
 
 Use rostered players with recorded game participation first. Fill remaining legal slots with a temporary waiver estimate: the mean of the five highest-scoring available players at that position that week (fewer if fewer exist). Availability is reconstructed from the draft and completed league transactions: unowned at the first NFL game's calendar-day start, clear of the league's drop-to-waiver delay, and not acquired by any team during that NFL week. Exclude players already in the hypothetical roster. Multiple replacement slots use distinct candidates from that sample, each valued at the sample mean; a sample player cannot cover two slots. Use actual league scoring, not top-12/24 starter averages. Replacements do not persist to future weeks or count as real transactions. This is a hindsight, optimistic pickup assumption, not guaranteed claim success or a forecast. Nonparticipation can reflect injury, bye or another absence; no injury diagnosis is inferred. No auto-upgrade for a participating starter who scored poorly. Partial weeks get no replacement estimates until complete. All roster scenarios use this same rule. No cap/FAAB constraints or changes to other managers' choices are simulated.
@@ -14,16 +14,16 @@ Each week optimizes the legal starting lineup for four roster scenarios, using t
 
 | Scenario | Cumulative optimal points |
 |---|---:|
-| Original draft | 2115.13 |
-| Draft + trades only | 2253.07 |
+| Original draft | 2110.73 |
+| Draft + trades only | 2248.67 |
 | Draft + waiver / FA moves only | 2098.98 |
 | All moves (weekly team) | 2182.18 |
 
 | Attribution | Improvement |
 |---|---:|
-| Waiver / FA baseline impact | -16.15 |
+| Waiver / FA baseline impact | -11.75 |
 | Trade impact with wire moves held fixed | +83.20 |
-| **Total improvement** | **+67.05** |
+| **Total improvement** | **+71.45** |
 | Trades-only effect (reference, not additive) | +137.94 |
 | Trade / wire interaction (included in trade impact) | -54.74 |
 
@@ -43,7 +43,7 @@ Each week optimizes the legal starting lineup for four roster scenarios, using t
 | 12 | 208.40 | 202.50 | 187.70 | 183.10 | -20.70 | -4.60 | -25.30 |
 | 13 | 105.76 | 103.56 | 89.66 | 82.96 | -16.10 | -6.70 | -22.80 |
 | 14 | 156.18 | 177.88 | 168.88 | 188.90 | 12.70 | 20.02 | 32.72 |
-| 15 | 145.44 | 152.54 | 148.24 | 147.44 | 2.80 | -0.80 | 2.00 |
+| 15 | 141.04 | 148.14 | 148.24 | 147.44 | 7.20 | -0.80 | 6.40 |
 
 ## Current roster inventory
 

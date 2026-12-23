@@ -1,6 +1,6 @@
 # Gibbs of War — Injury-Adjusted Team Impact
 
-Updated 2026-12-23T06:17:57.370780+00:00; through Week 15.
+Updated 2026-12-23T14:05:47.340594+00:00; through Week 15.
 ## Temporary waiver coverage
 
 Use rostered players with recorded game participation first. Fill remaining legal slots with a temporary waiver estimate: the mean of the five highest-scoring available players at that position that week (fewer if fewer exist). Availability is reconstructed from the draft and completed league transactions: unowned at the first NFL game's calendar-day start, clear of the league's drop-to-waiver delay, and not acquired by any team during that NFL week. Exclude players already in the hypothetical roster. Multiple replacement slots use distinct candidates from that sample, each valued at the sample mean; a sample player cannot cover two slots. Use actual league scoring, not top-12/24 starter averages. Replacements do not persist to future weeks or count as real transactions. This is a hindsight, optimistic pickup assumption, not guaranteed claim success or a forecast. Nonparticipation can reflect injury, bye or another absence; no injury diagnosis is inferred. No auto-upgrade for a participating starter who scored poorly. Partial weeks get no replacement estimates until complete. All roster scenarios use this same rule. No cap/FAAB constraints or changes to other managers' choices are simulated.
@@ -17,8 +17,8 @@ Wire impact = wire-only minus draft. Trade impact = all-moves minus wire-only, i
 | Metric | Actual | Injury-adjusted estimate | Adjustment |
 |---|---:|---:|---:|
 | Trade Impact | +348.64 | +330.57 | -18.07 |
-| Wire Impact | +40.59 | +33.61 | -6.98 |
-| Total Impact | +389.23 | +364.18 | -25.05 |
+| Wire Impact | +41.99 | +35.01 | -6.98 |
+| Total Impact | +390.63 | +365.58 | -25.05 |
 
 ## Estimated absences
 
@@ -55,28 +55,28 @@ These are not classified as injuries; they may be healthy scratches or other abs
 - Week 6: Jordyn Tyson.
 - Week 7: Jordyn Tyson.
 - Week 9: De'Von Achane.
-- Week 10: Harrison Mevis.
 - Week 10: De'Von Achane.
+- Week 10: Harrison Mevis.
 - Week 10: Michael Pittman Jr..
-- Week 11: Jalen Hurts.
 - Week 11: De'Von Achane.
 - Week 11: Michael Pittman Jr..
-- Week 12: Jalen Hurts.
-- Week 12: Terry McLaurin.
-- Week 12: Kyler Murray.
+- Week 11: Jalen Hurts.
 - Week 12: De'Von Achane.
-- Week 13: Jalen Hurts.
-- Week 13: Terry McLaurin.
-- Week 13: Kyler Murray.
+- Week 12: Terry McLaurin.
+- Week 12: Jalen Hurts.
+- Week 12: Kyler Murray.
 - Week 13: De'Von Achane.
-- Week 14: Jalen Hurts.
-- Week 14: Terry McLaurin.
-- Week 14: Kyler Murray.
+- Week 13: Terry McLaurin.
+- Week 13: Jalen Hurts.
+- Week 13: Kyler Murray.
 - Week 14: De'Von Achane.
-- Week 15: Jalen Hurts.
-- Week 15: Terry McLaurin.
-- Week 15: Kyler Murray.
+- Week 14: Terry McLaurin.
+- Week 14: Jalen Hurts.
+- Week 14: Kyler Murray.
 - Week 15: De'Von Achane.
+- Week 15: Terry McLaurin.
+- Week 15: Jalen Hurts.
+- Week 15: Kyler Murray.
 
 ## Weekly impact
 
@@ -96,7 +96,7 @@ These are not classified as injuries; they may be healthy scratches or other abs
 | 12 | +32.12 | +32.12 | +30.35 | +30.35 |
 | 13 | +14.34 | +14.34 | +25.08 | +25.08 |
 | 14 | -14.14 | -14.14 | -29.14 | -29.14 |
-| 15 | +23.40 | +23.40 | +30.90 | +30.90 |
+| 15 | +23.40 | +23.40 | +32.30 | +32.30 |
 
 ## Week 1 adjusted optimal lineups
 

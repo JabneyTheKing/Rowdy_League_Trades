@@ -5090,7 +5090,7 @@
       "last_report": 14,
       "last_scored_leg": 15,
       "league_average_match": 0,
-      "leg": 15,
+      "leg": 16,
       "max_keepers": 4,
       "max_subs": 3,
       "num_teams": 12,
@@ -51366,6 +51366,94 @@
     },
     {
       "adds": {
+        "NO": 5
+      },
+      "consenter_ids": [
+        5
+      ],
+      "created": 1797966005977,
+      "creator": "884892325632270336",
+      "draft_picks": [],
+      "drops": {
+        "GB": 5
+      },
+      "leg": 15,
+      "metadata": {
+        "notes": "Your waiver claim was processed successfully!"
+      },
+      "roster_ids": [
+        5
+      ],
+      "settings": {
+        "seq": 0,
+        "waiver_bid": 5
+      },
+      "status": "complete",
+      "status_updated": 1798013363900,
+      "transaction_id": "1441177520517976064",
+      "type": "waiver",
+      "waiver_budget": []
+    },
+    {
+      "adds": {
+        "LAC": 2
+      },
+      "consenter_ids": [
+        2
+      ],
+      "created": 1797826794435,
+      "creator": "975128832627834880",
+      "draft_picks": [],
+      "drops": {
+        "KC": 2
+      },
+      "leg": 15,
+      "metadata": {
+        "notes": "Your waiver claim was processed successfully!"
+      },
+      "roster_ids": [
+        2
+      ],
+      "settings": {
+        "seq": 2,
+        "waiver_bid": 0
+      },
+      "status": "complete",
+      "status_updated": 1798013363900,
+      "transaction_id": "1440593624990511104",
+      "type": "waiver",
+      "waiver_budget": []
+    },
+    {
+      "adds": {
+        "NO": 2
+      },
+      "consenter_ids": [
+        2
+      ],
+      "created": 1797826773905,
+      "creator": "975128832627834880",
+      "draft_picks": [],
+      "drops": null,
+      "leg": 15,
+      "metadata": {
+        "notes": "This player was claimed by another owner."
+      },
+      "roster_ids": [
+        2
+      ],
+      "settings": {
+        "seq": 1,
+        "waiver_bid": 0
+      },
+      "status": "failed",
+      "status_updated": 1798013363900,
+      "transaction_id": "1440593538881458176",
+      "type": "waiver",
+      "waiver_budget": []
+    },
+    {
+      "adds": {
         "1433": 11
       },
       "consenter_ids": [
@@ -51657,6 +51745,81 @@
       "status": "complete",
       "status_updated": 1797433244824,
       "transaction_id": "1438942958287060992",
+      "type": "free_agent",
+      "waiver_budget": []
+    },
+    {
+      "adds": {
+        "13670": 8
+      },
+      "consenter_ids": [
+        8
+      ],
+      "created": 1798028424841,
+      "creator": "978865746279276544",
+      "draft_picks": [],
+      "drops": {
+        "4037": 8
+      },
+      "leg": 16,
+      "metadata": null,
+      "roster_ids": [
+        8
+      ],
+      "settings": null,
+      "status": "complete",
+      "status_updated": 1798028424841,
+      "transaction_id": "1441439324208926720",
+      "type": "free_agent",
+      "waiver_budget": []
+    },
+    {
+      "adds": {
+        "2747": 8
+      },
+      "consenter_ids": [
+        8
+      ],
+      "created": 1798028051270,
+      "creator": "978865746279276544",
+      "draft_picks": [],
+      "drops": {
+        "2020": 8
+      },
+      "leg": 16,
+      "metadata": null,
+      "roster_ids": [
+        8
+      ],
+      "settings": null,
+      "status": "complete",
+      "status_updated": 1798028051270,
+      "transaction_id": "1441437757342773248",
+      "type": "free_agent",
+      "waiver_budget": []
+    },
+    {
+      "adds": {
+        "BAL": 8
+      },
+      "consenter_ids": [
+        8
+      ],
+      "created": 1798027961775,
+      "creator": "978865746279276544",
+      "draft_picks": [],
+      "drops": {
+        "NYG": 8
+      },
+      "leg": 16,
+      "metadata": null,
+      "roster_ids": [
+        8
+      ],
+      "settings": null,
+      "status": "complete",
+      "status_updated": 1798027961775,
+      "transaction_id": "1441437381973508096",
       "type": "free_agent",
       "waiver_budget": []
     }
@@ -64020,6 +64183,7 @@
       "13662": 0.0,
       "13663": 0.0,
       "13665": 0.0,
+      "13670": 0.0,
       "13675": 0.0,
       "13678": 0.0,
       "13680": 0.0,

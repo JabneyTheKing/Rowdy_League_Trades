@@ -1,6 +1,6 @@
 # Waiver Champion
 
-Updated 2026-12-23T06:17:57.370780+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 15.
+Updated 2026-12-23T14:05:47.340594+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 15.
 
 Ranked by net roster improvement from successful waiver claims. When a claim also drops a player, net improvement is pickup production minus dropped-player production over the pickup's ownership window. Standalone drops are ignored. Bench points count; free-agent adds are excluded.
 
@@ -12,9 +12,9 @@ Ranked by net roster improvement from successful waiver claims. When a claim als
 | 4 | Dawg2003 | The Windhelm Nords  | 114.80 | 4 | $45 | Emmett Johnson (64.30) |
 | 5 | lfain20 | Mortal Kombat: DARTside | 114.12 | 4 | $85 | Emanuel Wilson (62.30) |
 | 6 | Potatomain | The Lost Cause Fallacy | 110.50 | 7 | $95 | Alvin Kamara (80.90) |
-| 7 | AfootCoronet56 | Suicide Squad (the game) | 44.40 | 12 | $43 | Ryan Flournoy (35.60) |
+| 7 | AfootCoronet56 | Suicide Squad (the game) | 44.40 | 13 | $48 | Ryan Flournoy (35.60) |
 | 8 | SethLL | Red Dead Zachdemption | 31.40 | 9 | $80 | Fernando Mendoza (67.56) |
-| 9 | TheRealNoodleMan | Gibbs of War | 27.52 | 13 | $100 | Matthew Stafford (51.52) |
+| 9 | TheRealNoodleMan | Gibbs of War | 27.52 | 14 | $100 | Matthew Stafford (51.52) |
 | 10 | therealbulker | MidnightClub Rice Edition | 19.30 | 10 | $106 | Brian Robinson Jr. (22.30) |
 | 11 | RollnWithJesus | Breach & Touchdown | -11.20 | 5 | $99 | Tampa Bay Buccaneers (19.00) |
 | 12 | oneyjb | Bower's Inside Story | -87.14 | 13 | $112 | Pat Bryant (22.00) |
@@ -80,6 +80,7 @@ Ranked by net roster improvement from successful waiver claims. When a claim als
 | therealbulker | Samaje Perine | Mark Andrews | $10 | 6–7 | 7.60 | 6.70 | +0.90 | scored |
 | Dawg2003 | Joshua Palmer | Tyrone Tracy Jr. | $5 | 3–4 | 0.80 | 0.20 | +0.60 | scored |
 | DiscipleJack | Devaughn Vele | Mack Hollins | $0 | 13–15 | 15.10 | 14.80 | +0.30 | scored |
+| AfootCoronet56 | New Orleans Saints | Green Bay Packers | $5 | No completed week | 0.00 | 0.00 | +0.00 | pending |
 | krunky | Los Angeles Chargers | — | $0 | No completed week | 0.00 | 0.00 | +0.00 | scored |
 | krunky | Xavier Hutchinson | Zonovan Knight | $13 | No completed week | 0.00 | 0.00 | +0.00 | scored |
 | krunky | Brandon Aiyuk | — | $0 | 12–15 | 0.00 | 0.00 | +0.00 | scored |
@@ -92,6 +93,7 @@ Ranked by net roster improvement from successful waiver claims. When a claim als
 | therealbulker | Terrance Ferguson | — | $5 | 7–11 | 0.00 | 0.00 | +0.00 | scored |
 | TheRealNoodleMan | Ryan Fitzgerald | Harrison Butker | $1 | No completed week | 0.00 | 0.00 | +0.00 | scored |
 | TheRealNoodleMan | Cam Ward | Brenton Strange | $4 | No completed week | 0.00 | 0.00 | +0.00 | scored |
+| TheRealNoodleMan | Los Angeles Chargers | Kansas City Chiefs | $0 | No completed week | 0.00 | 0.00 | +0.00 | pending |
 | SethLL | Mike Washington Jr. | — | $35 | 9–9 | -0.30 | 0.00 | -0.30 | scored |
 | AfootCoronet56 | Will Shipley | Wan'Dale Robinson | $20 | 5–5 | 7.80 | 8.30 | -0.50 | scored |
 | oneyjb | Jacksonville Jaguars | Kansas City Chiefs | $5 | 8–12 | 42.00 | 43.00 | -1.00 | scored |
