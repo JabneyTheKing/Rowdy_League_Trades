@@ -1,6 +1,6 @@
 # Most Improved
 
-Updated 2026-12-23T14:05:47.340594+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 15.
+Updated 2026-12-23T23:17:04.939148+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 15.
 
 Most Improved Score = trade +/- + net waiver improvement + net free-agent improvement. For an add/drop transaction, acquisition improvement is added-player production minus dropped-player production over the added player's ownership window. Standalone drops are ignored. Bench points count. All components use the same August 23 transaction cutoff.
 
@@ -163,6 +163,7 @@ Most Improved Score = trade +/- + net waiver improvement + net free-agent improv
 | Potatomain | New York Jets | — | No completed week | 0.00 | 0.00 | +0.00 | scored |
 | Potatomain | Brian Robinson Jr. | — | 7–14 | 0.00 | 0.00 | +0.00 | scored |
 | Potatomain | AJ Barner | — | No completed week | 0.00 | 0.00 | +0.00 | scored |
+| Potatomain | Gunnar Helm | — | No completed week | 0.00 | 0.00 | +0.00 | pending |
 | RollnWithJesus | Chris Boswell | Jason Myers | 11–15 | 41.00 | 41.00 | +0.00 | scored |
 | RollnWithJesus | Brandon McManus | Chris Boswell | No completed week | 0.00 | 0.00 | +0.00 | pending |
 | SethLL | Jacksonville Jaguars | Zach Wilson | No completed week | 0.00 | 0.00 | +0.00 | scored |

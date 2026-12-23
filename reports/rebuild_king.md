@@ -1,6 +1,6 @@
 # Rebuild King
 
-Updated 2026-12-23T14:05:47.340594+00:00. Season 2026; scored through Week 15. Only moves whose first eligible scoring week is Week 2 or later are included.
+Updated 2026-12-23T23:17:04.939148+00:00. Season 2026; scored through Week 15. Only moves whose first eligible scoring week is Week 2 or later are included.
 
 Rebuild King Score = post-Week-1 trade +/- + net waiver improvement + net free-agent improvement. Add/drop transactions subtract the dropped player's production over the added player's ownership window; standalone drops are ignored.
 
@@ -142,6 +142,7 @@ Rebuild King Score = post-Week-1 trade +/- + net waiver improvement + net free-a
 | Potatomain | New York Jets | — | No completed week | 0.00 | 0.00 | +0.00 | scored |
 | Potatomain | Brian Robinson Jr. | — | 7–14 | 0.00 | 0.00 | +0.00 | scored |
 | Potatomain | AJ Barner | — | No completed week | 0.00 | 0.00 | +0.00 | scored |
+| Potatomain | Gunnar Helm | — | No completed week | 0.00 | 0.00 | +0.00 | pending |
 | RollnWithJesus | Chris Boswell | Jason Myers | 11–15 | 41.00 | 41.00 | +0.00 | scored |
 | RollnWithJesus | Brandon McManus | Chris Boswell | No completed week | 0.00 | 0.00 | +0.00 | pending |
 | therealbulker | Tyreek Hill | Joe Flacco | 4–8 | 0.00 | 0.00 | +0.00 | scored |

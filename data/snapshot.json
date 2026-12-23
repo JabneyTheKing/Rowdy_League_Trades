@@ -51750,6 +51750,29 @@
     },
     {
       "adds": {
+        "12502": 6
+      },
+      "consenter_ids": [
+        6
+      ],
+      "created": 1798048920760,
+      "creator": "1042263426653339648",
+      "draft_picks": [],
+      "drops": null,
+      "leg": 16,
+      "metadata": null,
+      "roster_ids": [
+        6
+      ],
+      "settings": null,
+      "status": "complete",
+      "status_updated": 1798048920760,
+      "transaction_id": "1441525290328145920",
+      "type": "free_agent",
+      "waiver_budget": []
+    },
+    {
+      "adds": {
         "13670": 8
       },
       "consenter_ids": [
@@ -84296,6 +84319,7 @@
       "125": 0.0,
       "12500": 0.0,
       "12501": 27.4,
+      "12502": 0.0,
       "12503": 0.0,
       "12504": 12.8,
       "12505": 2.8,
