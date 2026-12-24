@@ -1,6 +1,6 @@
 # How Krunky’s trades have impacted the season
 
-Updated 2026-12-24T06:26:16.417129+00:00. Through Week 15 (complete).
+Updated 2026-12-24T18:59:13.108233+00:00. Through Week 15 (complete).
 
 Under the stated lineup and waiver assumptions, Krunky’s trades have **added 83.20 potential starting-lineup points** compared with making the recorded waiver/free-agent moves without making the trades. This is a comparison of weekly optimal lineups, not simply all points received minus all points sent. A bench upgrade earns nothing unless it changes a legal starting lineup.
 
