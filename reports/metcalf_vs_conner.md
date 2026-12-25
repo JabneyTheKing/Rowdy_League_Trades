@@ -8,4 +8,4 @@ Both players count from the same NFL week, including Conner's return game. Earli
 |---:|---:|---:|
 | 0.00 | 0.00 | +0.00 |
 
-Updated 2026-12-24T18:59:13.108233+00:00; through Week 15.
+Updated 2026-12-25T06:32:56.326471+00:00; through Week 16 (partial).

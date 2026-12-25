@@ -1,6 +1,6 @@
 # Rowdy League Trades
 
-Updated 2026-12-24T18:59:13.108233+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 15.
+Updated 2026-12-25T06:32:56.326471+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 16.
 
 Player production includes bench points and continues after subsequent trades or drops. Each trade is a separate counterfactual: received minus sent over the same weeks. Repeated players can appear in multiple trades. This is a production leaderboard, not a complete dynasty-value ranking. Picks and FAAB remain listed but unvalued.
 
@@ -20,7 +20,7 @@ First scoring week: **3**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| krunky / Grand Theft Aubrey | Marvin Harrison Jr. (69.40) | Brian Thomas Jr. (33.10) | 69.40 | 33.10 | +36.30 | scored |
+| krunky / Grand Theft Aubrey | Marvin Harrison Jr. (85.00) | Brian Thomas Jr. (33.10) | 85.00 | 33.10 | +51.90 | scored |
 
 ### Trade 1410837390251110400
 
@@ -111,3 +111,7 @@ First scoring week: **12**
 krunky picks received: 2027 round 9 (original roster 10). Value not included in points.
 
 krunky picks sent: 2027 round 10 (original roster 9). Value not included in points.
+
+
+Week 16 is PARTIAL: available points only; totals are recalculated on every refresh, never appended.
+

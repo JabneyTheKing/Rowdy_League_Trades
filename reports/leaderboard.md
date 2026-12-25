@@ -1,6 +1,6 @@
 # Rowdy League Trades
 
-Updated 2026-12-24T18:59:13.108233+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 15.
+Updated 2026-12-25T06:32:56.326471+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 16.
 
 Player production includes bench points and continues after subsequent trades or drops. Each trade is a separate counterfactual: received minus sent over the same weeks. Repeated players can appear in multiple trades. This is a production leaderboard, not a complete dynasty-value ranking. Picks and FAAB remain listed but unvalued.
 
@@ -8,15 +8,15 @@ Player production includes bench points and continues after subsequent trades or
 
 | Rank | Manager | Team | Trade +/- | Scored | Total trades | Unvalued assets |
 |---:|---|---|---:|---:|---:|---|
-| 1 | TheRealNoodleMan | Gibbs of War | +252.26 | 8 | 8 | Yes |
+| 1 | TheRealNoodleMan | Gibbs of War | +246.86 | 8 | 8 | Yes |
 | 2 | RollnWithJesus | Breach & Touchdown | +198.48 | 6 | 6 | Yes |
-| 3 | oneyjb | Bower's Inside Story | +139.06 | 7 | 7 | Yes |
+| 3 | oneyjb | Bower's Inside Story | +144.96 | 7 | 7 | Yes |
 | 4 | therealbulker | MidnightClub Rice Edition | +130.66 | 7 | 8 | Yes |
 | 5 | DiscipleJack | JEFFERSON'S CREED | +79.10 | 1 | 1 | No |
-| 6 | AfootCoronet56 | Suicide Squad (the game) | +63.90 | 6 | 6 | Yes |
-| 7 | lfain20 | Mortal Kombat: DARTside | +12.30 | 5 | 5 | Yes |
-| 8 | krunky | Grand Theft Aubrey | -47.60 | 10 | 10 | Yes |
-| 9 | SethLL | Red Dead Zachdemption | -67.54 | 7 | 7 | Yes |
+| 6 | AfootCoronet56 | Suicide Squad (the game) | +69.30 | 6 | 6 | Yes |
+| 7 | lfain20 | Mortal Kombat: DARTside | +6.40 | 5 | 5 | Yes |
+| 8 | krunky | Grand Theft Aubrey | -32.00 | 10 | 10 | Yes |
+| 9 | SethLL | Red Dead Zachdemption | -83.14 | 7 | 7 | Yes |
 | 10 | Potatomain | The Lost Cause Fallacy | -235.30 | 6 | 6 | Yes |
 | 11 | JabneyTheKing | Josh Jacobs: Most Wanted | -243.56 | 11 | 12 | Yes |
 | 12 | Dawg2003 | The Windhelm Nords  | -281.76 | 7 | 7 | Yes |
@@ -36,9 +36,9 @@ First scoring week: **1**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| TheRealNoodleMan / Gibbs of War | Rome Odunze (151.40), Ashton Jeanty (195.40), Davante Adams (87.00), Jake Ferguson (54.60) | Sam LaPorta (136.70), Makai Lemon (88.30), Terry McLaurin (38.50), De'Von Achane (21.10) | 488.40 | 284.60 | +203.80 | scored |
+| TheRealNoodleMan / Gibbs of War | Rome Odunze (151.40), Ashton Jeanty (195.40), Davante Adams (87.00), Jake Ferguson (54.60) | Sam LaPorta (136.70), Makai Lemon (93.70), Terry McLaurin (38.50), De'Von Achane (21.10) | 488.40 | 290.00 | +198.40 | scored |
 | JabneyTheKing / Josh Jacobs: Most Wanted | Sam LaPorta (136.70), Terry McLaurin (38.50), De'Von Achane (21.10), Jaxon Smith-Njigba (304.76) | Kenyon Sadiq (84.20), Davante Adams (87.00), Ja'Marr Chase (226.70), Jake Ferguson (54.60), Chris Olave (192.40) | 501.06 | 644.90 | -143.84 | scored |
-| AfootCoronet56 / Suicide Squad (the game) | Makai Lemon (88.30), Kenyon Sadiq (84.20), Ja'Marr Chase (226.70), Chris Olave (192.40) | Rome Odunze (151.40), Ashton Jeanty (195.40), Jaxon Smith-Njigba (304.76) | 591.60 | 651.56 | -59.96 | scored |
+| AfootCoronet56 / Suicide Squad (the game) | Makai Lemon (93.70), Kenyon Sadiq (84.20), Ja'Marr Chase (226.70), Chris Olave (192.40) | Rome Odunze (151.40), Ashton Jeanty (195.40), Jaxon Smith-Njigba (304.76) | 597.00 | 651.56 | -54.56 | scored |
 
 JabneyTheKing picks received: 2027 round 4 (original roster 5). Value not included in points.
 
@@ -72,8 +72,8 @@ First scoring week: **3**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| krunky / Grand Theft Aubrey | Marvin Harrison Jr. (69.40) | Brian Thomas Jr. (33.10) | 69.40 | 33.10 | +36.30 | scored |
-| SethLL / Red Dead Zachdemption | Brian Thomas Jr. (33.10) | Marvin Harrison Jr. (69.40) | 33.10 | 69.40 | -36.30 | scored |
+| krunky / Grand Theft Aubrey | Marvin Harrison Jr. (85.00) | Brian Thomas Jr. (33.10) | 85.00 | 33.10 | +51.90 | scored |
+| SethLL / Red Dead Zachdemption | Brian Thomas Jr. (33.10) | Marvin Harrison Jr. (85.00) | 33.10 | 85.00 | -51.90 | scored |
 
 ### Trade 1410301096538144768
 
@@ -188,8 +188,8 @@ First scoring week: **6**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| lfain20 / Mortal Kombat: DARTside | Roman Wilson (16.10) | DeVonta Smith (93.00) | 16.10 | 93.00 | -76.90 | scored |
-| oneyjb / Bower's Inside Story | DeVonta Smith (93.00) | Roman Wilson (16.10) | 93.00 | 16.10 | +76.90 | scored |
+| lfain20 / Mortal Kombat: DARTside | Roman Wilson (16.10) | DeVonta Smith (98.90) | 16.10 | 98.90 | -82.80 | scored |
+| oneyjb / Bower's Inside Story | DeVonta Smith (98.90) | Roman Wilson (16.10) | 98.90 | 16.10 | +82.80 | scored |
 
 lfain20 picks received: 2027 round 6 (original roster 12). Value not included in points.
 
@@ -590,3 +590,7 @@ krunky picks sent: 2027 round 10 (original roster 9). Value not included in poin
 SethLL picks received: 2027 round 10 (original roster 9). Value not included in points.
 
 SethLL picks sent: 2027 round 9 (original roster 10). Value not included in points.
+
+
+Week 16 is PARTIAL: available points only; totals are recalculated on every refresh, never appended.
+

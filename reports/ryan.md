@@ -1,6 +1,6 @@
 # Rowdy League Trades
 
-Updated 2026-12-24T18:59:13.108233+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 15.
+Updated 2026-12-25T06:32:56.326471+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 16.
 
 Player production includes bench points and continues after subsequent trades or drops. Each trade is a separate counterfactual: received minus sent over the same weeks. Repeated players can appear in multiple trades. This is a production leaderboard, not a complete dynasty-value ranking. Picks and FAAB remain listed but unvalued.
 
@@ -63,3 +63,7 @@ First scoring week: **7**
 Potatomain picks received: 2027 round 12 (original roster 7), 2027 round 5 (original roster 7). Value not included in points.
 
 Potatomain picks sent: 2027 round 13 (original roster 6). Value not included in points.
+
+
+Week 16 is PARTIAL: available points only; totals are recalculated on every refresh, never appended.
+

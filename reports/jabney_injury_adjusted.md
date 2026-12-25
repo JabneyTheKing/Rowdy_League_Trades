@@ -1,6 +1,6 @@
 # Jabney — Injury-Adjusted Team Impact
 
-Updated 2026-12-24T18:59:13.108233+00:00; through Week 15.
+Updated 2026-12-25T06:32:56.326471+00:00; through Week 16.
 ## Temporary waiver coverage
 
 Use rostered players with recorded game participation first. Fill remaining legal slots with a temporary waiver estimate: the mean of the five highest-scoring available players at that position that week (fewer if fewer exist). Availability is reconstructed from the draft and completed league transactions: unowned at the first NFL game's calendar-day start, clear of the league's drop-to-waiver delay, and not acquired by any team during that NFL week. Exclude players already in the hypothetical roster. Multiple replacement slots use distinct candidates from that sample, each valued at the sample mean; a sample player cannot cover two slots. Use actual league scoring, not top-12/24 starter averages. Replacements do not persist to future weeks or count as real transactions. This is a hindsight, optimistic pickup assumption, not guaranteed claim success or a forecast. Nonparticipation can reflect injury, bye or another absence; no injury diagnosis is inferred. No auto-upgrade for a participating starter who scored poorly. Partial weeks get no replacement estimates until complete. All roster scenarios use this same rule. No cap/FAAB constraints or changes to other managers' choices are simulated.
@@ -73,16 +73,16 @@ These are not classified as injuries; they may be healthy scratches or other abs
 - Week 1: Josh Jacobs.
 - Week 2: Zach Charbonnet.
 - Week 2: Josh Jacobs.
-- Week 3: Omar Cooper Jr..
 - Week 3: Zach Charbonnet.
+- Week 3: Omar Cooper Jr..
 - Week 3: Josh Jacobs.
 - Week 4: Omar Cooper Jr..
 - Week 4: Josh Jacobs.
 - Week 5: Omar Cooper Jr..
 - Week 5: Josh Jacobs.
 - Week 6: Josh Jacobs.
-- Week 9: De'Von Achane.
 - Week 9: Travis Etienne Jr..
+- Week 9: De'Von Achane.
 - Week 10: De'Von Achane.
 - Week 11: De'Von Achane.
 - Week 12: Davante Adams.
@@ -90,16 +90,16 @@ These are not classified as injuries; they may be healthy scratches or other abs
 - Week 13: Daniel Jones.
 - Week 13: Davante Adams.
 - Week 13: De'Von Achane.
-- Week 14: Joe Mixon.
-- Week 14: Daniel Jones.
 - Week 14: Tyler Loop.
+- Week 14: Daniel Jones.
 - Week 14: Davante Adams.
+- Week 14: Joe Mixon.
 - Week 14: De'Von Achane.
-- Week 15: Joe Mixon.
-- Week 15: Lamar Jackson.
-- Week 15: Daniel Jones.
 - Week 15: Puka Nacua.
+- Week 15: Daniel Jones.
 - Week 15: Davante Adams.
+- Week 15: Lamar Jackson.
+- Week 15: Joe Mixon.
 - Week 15: De'Von Achane.
 
 ## Weekly impact
@@ -121,6 +121,7 @@ These are not classified as injuries; they may be healthy scratches or other abs
 | 13 | -30.00 | -11.97 | -18.28 | -0.25 |
 | 14 | -44.10 | -18.89 | -44.70 | -21.99 |
 | 15 | -24.36 | -24.36 | -8.76 | -12.76 |
+| 16 | +0.00 | +0.00 | +0.00 | +0.00 |
 
 ## Week 1 adjusted optimal lineups
 
@@ -346,6 +347,21 @@ These are not classified as injuries; they may be healthy scratches or other abs
 | FLEX | Chris Olave | 17.90 | Travis Etienne Jr. | 12.90 |
 | K | Spencer Shrader | 2.00 | Spencer Shrader | 2.00 |
 | DEF | Houston Texans | 5.00 | Houston Texans | 5.00 |
+
+## Week 16 adjusted optimal lineups
+
+| Slot | Wire-only player | Points | All-moves player | Points |
+|---|---|---:|---|---:|
+| QB | Kirk Cousins | 0.00 | Kirk Cousins | 0.00 |
+| RB | Braelon Allen | 0.00 | Braelon Allen | 0.00 |
+| RB | Quinshon Judkins | 0.00 | Joe Mixon | 0.00 |
+| WR | Luther Burden III | 0.00 | Luther Burden III | 0.00 |
+| WR | Antonio Williams | 0.00 | Germie Bernard | 0.00 |
+| TE | Kenyon Sadiq | 0.00 | Harold Fannin Jr. | 0.00 |
+| FLEX | Jadarian Price | 0.00 | Antonio Williams | 0.00 |
+| FLEX | Keenan Allen | 0.00 | Keenan Allen | 0.00 |
+| K | Spencer Shrader | 0.00 | Spencer Shrader | 0.00 |
+| DEF | Houston Texans | 9.00 | Houston Texans | 9.00 |
 
 ## Source health
 
