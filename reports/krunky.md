@@ -1,6 +1,6 @@
 # Rowdy League Trades
 
-Updated 2026-12-25T06:32:56.326471+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 16.
+Updated 2026-12-25T18:52:13.896270+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 16.
 
 Player production includes bench points and continues after subsequent trades or drops. Each trade is a separate counterfactual: received minus sent over the same weeks. Repeated players can appear in multiple trades. This is a production leaderboard, not a complete dynasty-value ranking. Picks and FAAB remain listed but unvalued.
 
@@ -28,7 +28,7 @@ First scoring week: **4**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| krunky / Grand Theft Aubrey | Colston Loveland (86.30), Amon-Ra St. Brown (151.10) | Denzel Boston (57.50), Chase Brown (119.30) | 237.40 | 176.80 | +60.60 | scored |
+| krunky / Grand Theft Aubrey | Colston Loveland (90.40), Amon-Ra St. Brown (151.10) | Denzel Boston (57.50), Chase Brown (119.30) | 241.50 | 176.80 | +64.70 | scored |
 
 ### Trade 1413043102498734080
 
@@ -48,7 +48,7 @@ First scoring week: **6**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| krunky / Grand Theft Aubrey | Stefon Diggs (86.40), D'Andre Swift (122.60) | Ollie Gordon II (71.20), DJ Moore (107.00), Kendre Miller (14.10) | 209.00 | 192.30 | +16.70 | scored |
+| krunky / Grand Theft Aubrey | Stefon Diggs (86.40), D'Andre Swift (125.40) | Ollie Gordon II (71.20), DJ Moore (107.00), Kendre Miller (14.10) | 211.80 | 192.30 | +19.50 | scored |
 
 krunky picks received: 2028 round 16 (original roster 11). Value not included in points.
 

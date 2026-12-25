@@ -1,8 +1,8 @@
 # How Krunky’s trades have impacted the season
 
-Updated 2026-12-25T06:32:56.326471+00:00. Through Week 16 (partial).
+Updated 2026-12-25T18:52:13.896270+00:00. Through Week 16 (partial).
 
-Under the stated lineup and waiver assumptions, Krunky’s trades have **added 83.20 potential starting-lineup points** compared with making the recorded waiver/free-agent moves without making the trades. This is a comparison of weekly optimal lineups, not simply all points received minus all points sent. A bench upgrade earns nothing unless it changes a legal starting lineup.
+Under the stated lineup and waiver assumptions, Krunky’s trades have **added 90.10 potential starting-lineup points** compared with making the recorded waiver/free-agent moves without making the trades. This is a comparison of weekly optimal lineups, not simply all points received minus all points sent. A bench upgrade earns nothing unless it changes a legal starting lineup.
 
 ## We do not assume he leaves bye or injury holes at zero
 
@@ -14,16 +14,16 @@ The drafted roster is a starting inventory, not a requirement to field unavailab
 
 | Roster scenario | Season-to-date optimal points, including temporary cover |
 |---|---:|
-| Original drafted team | 2110.73 |
-| Draft plus eligible trades only | 2264.27 |
-| Draft plus recorded waiver/free-agent moves only | 2098.98 |
-| Team after all eligible moves | 2182.18 |
+| Original drafted team | 2116.91 |
+| Draft plus eligible trades only | 2277.35 |
+| Draft plus recorded waiver/free-agent moves only | 2105.16 |
+| Team after all eligible moves | 2195.26 |
 
-**Trade impact with wire moves held fixed: +83.20.** All moves minus wire-only is the main measure of how trading changed the team’s available starting production.
+**Trade impact with wire moves held fixed: +90.10.** All moves minus wire-only is the main measure of how trading changed the team’s available starting production.
 
-**Trades considered without wire moves: +153.54.** This answers a different question: how did trades change the original draft, with temporary waiver coverage allowed on both sides?
+**Trades considered without wire moves: +160.44.** This answers a different question: how did trades change the original draft, with temporary waiver coverage allowed on both sides?
 
-**Wire baseline impact: -11.75.** This is wire-only minus the covered draft baseline. Together with the main trade impact, it equals **+71.45 total improvement**.
+**Wire baseline impact: -11.75.** This is wire-only minus the covered draft baseline. Together with the main trade impact, it equals **+78.35 total improvement**.
 
 The trade/wire interaction is **-70.34**, already included in the main trade impact. It measures how the value of trading changes when the recorded wire moves are also available; it must not be added again.
 
@@ -46,13 +46,13 @@ The trade/wire interaction is **-70.34**, already included in the main trade imp
 | 13 | 105.76 | 89.66 | 82.96 | -6.70 |
 | 14 | 156.18 | 168.88 | 188.90 | +20.02 |
 | 15 | 141.04 | 148.24 | 147.44 | -0.80 |
-| 16 | 0.00 | 0.00 | 0.00 | +0.00 |
+| 16 | 6.18 | 6.18 | 13.08 | +6.90 |
 
 The highest weekly trading impact was Week 6 (+26.76); the lowest was Week 5 (-25.08).
 
 ## Injury-adjusted sensitivity
 
-With the separately documented injury estimates, the trade-impact figure is **+83.20**, a change of **+0.00**. The same waiver cover applies, but a player restored by a supported injury estimate can fill the slot instead. Injury credit and waiver cover are never both assigned to the same slot. This remains a limited estimate: unverified injuries and insufficient earlier baselines are not invented.
+With the separately documented injury estimates, the trade-impact figure is **+90.10**, a change of **+0.00**. The same waiver cover applies, but a player restored by a supported injury estimate can fill the slot instead. Injury credit and waiver cover are never both assigned to the same slot. This remains a limited estimate: unverified injuries and insufficient earlier baselines are not invented.
 
 ## What this does and does not establish
 

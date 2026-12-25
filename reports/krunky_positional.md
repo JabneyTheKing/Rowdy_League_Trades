@@ -1,6 +1,6 @@
 # Krunky — Positional Value
 
-Updated 2026-12-25T06:32:56.326471+00:00. Through Week 16 (PARTIAL; available scores and baselines will change).
+Updated 2026-12-25T18:52:13.896270+00:00. Through Week 16 (PARTIAL; available scores and baselines will change).
 
 Weekly value = league fantasy points minus the average of that week’s top participating players at the same position. Pools: QB 12, RB 30, WR 42, TE 12, K 12, DEF 12. RB/WR depths allow for the two flex spots. Actual league scoring includes TE premium. Byes and missed games contribute zero, not a negative baseline. An active player scoring zero does receive the baseline deduction. Partial weeks are provisional. Negative values mean below this benchmark, not a negative real-life contribution. Picks/FAAB are unvalued.
 
@@ -8,18 +8,18 @@ Only eligible transactions since August 23 count. Trade and acquisition scoring 
 
 | Component | Raw net points | Positional net value |
 |---|---:|---:|
-| Trades | -32.00 | +427.51 |
-| **Total** | **-32.00** | **+427.51** |
+| Trades | -25.10 | +429.35 |
+| **Total** | **-25.10** | **+429.35** |
 
 ## Transactions
 
 | Move | Received / added | Sent / dropped | Raw net | Adjusted net | Status |
 |---|---|---|---:|---:|---|
 | Trade 1 | Brian Thomas Jr., Kenneth Walker III | Emeka Egbuka, Rhamondre Stevenson | +3.20 | +28.11 | scored |
-| Trade 2 | Marvin Harrison Jr. | Brian Thomas Jr. | +51.90 | +90.40 | scored |
-| Trade 3 | Colston Loveland, Amon-Ra St. Brown | Denzel Boston, Chase Brown | +60.60 | +92.25 | scored |
+| Trade 2 | Marvin Harrison Jr. | Brian Thomas Jr. | +51.90 | +91.29 | scored |
+| Trade 3 | Colston Loveland, Amon-Ra St. Brown | Denzel Boston, Chase Brown | +64.70 | +94.24 | scored |
 | Trade 4 | Kyler Murray | Bryce Young | -131.00 | +34.48 | scored |
-| Trade 5 | Stefon Diggs, D'Andre Swift | Ollie Gordon II, DJ Moore, Kendre Miller | +16.70 | +34.75 | scored |
+| Trade 5 | Stefon Diggs, D'Andre Swift | Ollie Gordon II, DJ Moore, Kendre Miller | +19.50 | +33.71 | scored |
 | Trade 6 | Kenyon Sadiq | Rachaad White | +9.00 | +11.52 | scored |
 | Trade 7 | Michael Mayer | DK Metcalf | -7.70 | -19.33 | scored |
 | Trade 8 | Wan'Dale Robinson | Omar Cooper Jr., Michael Mayer | -35.80 | +67.30 | scored |
@@ -45,4 +45,4 @@ Only eligible transactions since August 23 count. Trade and acquisition scoring 
 | 13 | 22.97 (n=12) | 13.55 (n=30) | 14.03 (n=42) | 13.40 (n=12) | 12.67 (n=12) | 10.42 (n=12) |
 | 14 | 27.80 (n=12) | 14.68 (n=30) | 14.82 (n=42) | 16.05 (n=12) | 13.08 (n=12) | 12.58 (n=12) |
 | 15 | 26.52 (n=12) | 15.85 (n=30) | 14.86 (n=42) | 16.28 (n=12) | 10.92 (n=12) | 11.92 (n=12) |
-| 16 | 9.66 (n=2) | 7.02 (n=5) | 2.95 (n=10) | 2.06 (n=8) | 6.50 (n=2) | 5.50 (n=2) |
+| 16 | 4.48 (n=6) | 3.84 (n=11) | 2.07 (n=21) | 2.11 (n=12) | 3.50 (n=4) | 6.75 (n=4) |
