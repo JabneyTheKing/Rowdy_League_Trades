@@ -1,6 +1,6 @@
 # Rowdy League Trades
 
-Updated 2026-12-25T18:52:13.896270+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 16.
+Updated 2026-12-26T06:18:35.314352+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 16.
 
 Player production includes bench points and continues after subsequent trades or drops. Each trade is a separate counterfactual: received minus sent over the same weeks. Repeated players can appear in multiple trades. This is a production leaderboard, not a complete dynasty-value ranking. Picks and FAAB remain listed but unvalued.
 
@@ -28,7 +28,7 @@ First scoring week: **4**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| krunky / Grand Theft Aubrey | Colston Loveland (90.40), Amon-Ra St. Brown (151.10) | Denzel Boston (57.50), Chase Brown (119.30) | 241.50 | 176.80 | +64.70 | scored |
+| krunky / Grand Theft Aubrey | Colston Loveland (91.50), Amon-Ra St. Brown (151.10) | Denzel Boston (57.50), Chase Brown (119.30) | 242.60 | 176.80 | +65.80 | scored |
 
 ### Trade 1413043102498734080
 
@@ -48,7 +48,7 @@ First scoring week: **6**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| krunky / Grand Theft Aubrey | Stefon Diggs (86.40), D'Andre Swift (125.40) | Ollie Gordon II (71.20), DJ Moore (107.00), Kendre Miller (14.10) | 211.80 | 192.30 | +19.50 | scored |
+| krunky / Grand Theft Aubrey | Stefon Diggs (86.40), D'Andre Swift (143.60) | Ollie Gordon II (71.20), DJ Moore (119.50), Kendre Miller (14.10) | 230.00 | 204.80 | +25.20 | scored |
 
 krunky picks received: 2028 round 16 (original roster 11). Value not included in points.
 
@@ -94,7 +94,7 @@ First scoring week: **11**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| krunky / Grand Theft Aubrey | Jaxon Smith-Njigba (81.10) | Stefon Diggs (37.80), Parker Washington (20.10) | 81.10 | 57.90 | +23.20 | scored |
+| krunky / Grand Theft Aubrey | Jaxon Smith-Njigba (103.80) | Stefon Diggs (37.80), Parker Washington (20.10) | 103.80 | 57.90 | +45.90 | scored |
 
 krunky picks received: 2027 round 16 (original roster 11). Value not included in points.
 

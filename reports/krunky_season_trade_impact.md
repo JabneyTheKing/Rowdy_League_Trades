@@ -1,8 +1,8 @@
 # How Krunky’s trades have impacted the season
 
-Updated 2026-12-25T18:52:13.896270+00:00. Through Week 16 (partial).
+Updated 2026-12-26T06:18:35.314352+00:00. Through Week 16 (partial).
 
-Under the stated lineup and waiver assumptions, Krunky’s trades have **added 90.10 potential starting-lineup points** compared with making the recorded waiver/free-agent moves without making the trades. This is a comparison of weekly optimal lineups, not simply all points received minus all points sent. A bench upgrade earns nothing unless it changes a legal starting lineup.
+Under the stated lineup and waiver assumptions, Krunky’s trades have **added 119.60 potential starting-lineup points** compared with making the recorded waiver/free-agent moves without making the trades. This is a comparison of weekly optimal lineups, not simply all points received minus all points sent. A bench upgrade earns nothing unless it changes a legal starting lineup.
 
 ## We do not assume he leaves bye or injury holes at zero
 
@@ -14,16 +14,16 @@ The drafted roster is a starting inventory, not a requirement to field unavailab
 
 | Roster scenario | Season-to-date optimal points, including temporary cover |
 |---|---:|
-| Original drafted team | 2116.91 |
-| Draft plus eligible trades only | 2277.35 |
-| Draft plus recorded waiver/free-agent moves only | 2105.16 |
-| Team after all eligible moves | 2195.26 |
+| Original drafted team | 2130.63 |
+| Draft plus eligible trades only | 2320.57 |
+| Draft plus recorded waiver/free-agent moves only | 2118.88 |
+| Team after all eligible moves | 2238.48 |
 
-**Trade impact with wire moves held fixed: +90.10.** All moves minus wire-only is the main measure of how trading changed the team’s available starting production.
+**Trade impact with wire moves held fixed: +119.60.** All moves minus wire-only is the main measure of how trading changed the team’s available starting production.
 
-**Trades considered without wire moves: +160.44.** This answers a different question: how did trades change the original draft, with temporary waiver coverage allowed on both sides?
+**Trades considered without wire moves: +189.94.** This answers a different question: how did trades change the original draft, with temporary waiver coverage allowed on both sides?
 
-**Wire baseline impact: -11.75.** This is wire-only minus the covered draft baseline. Together with the main trade impact, it equals **+78.35 total improvement**.
+**Wire baseline impact: -11.75.** This is wire-only minus the covered draft baseline. Together with the main trade impact, it equals **+107.85 total improvement**.
 
 The trade/wire interaction is **-70.34**, already included in the main trade impact. It measures how the value of trading changes when the recorded wire moves are also available; it must not be added again.
 
@@ -46,13 +46,13 @@ The trade/wire interaction is **-70.34**, already included in the main trade imp
 | 13 | 105.76 | 89.66 | 82.96 | -6.70 |
 | 14 | 156.18 | 168.88 | 188.90 | +20.02 |
 | 15 | 141.04 | 148.24 | 147.44 | -0.80 |
-| 16 | 6.18 | 6.18 | 13.08 | +6.90 |
+| 16 | 19.90 | 19.90 | 56.30 | +36.40 |
 
-The highest weekly trading impact was Week 6 (+26.76); the lowest was Week 5 (-25.08).
+The highest weekly trading impact was Week 16 (+36.40); the lowest was Week 5 (-25.08).
 
 ## Injury-adjusted sensitivity
 
-With the separately documented injury estimates, the trade-impact figure is **+90.10**, a change of **+0.00**. The same waiver cover applies, but a player restored by a supported injury estimate can fill the slot instead. Injury credit and waiver cover are never both assigned to the same slot. This remains a limited estimate: unverified injuries and insufficient earlier baselines are not invented.
+With the separately documented injury estimates, the trade-impact figure is **+119.60**, a change of **+0.00**. The same waiver cover applies, but a player restored by a supported injury estimate can fill the slot instead. Injury credit and waiver cover are never both assigned to the same slot. This remains a limited estimate: unverified injuries and insufficient earlier baselines are not invented.
 
 ## What this does and does not establish
 
