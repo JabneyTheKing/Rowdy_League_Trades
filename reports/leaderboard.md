@@ -1,6 +1,6 @@
 # Rowdy League Trades
 
-Updated 2026-12-26T13:29:14.733959+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 16.
+Updated 2026-12-26T22:07:33.459857+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 16.
 
 Player production includes bench points and continues after subsequent trades or drops. Each trade is a separate counterfactual: received minus sent over the same weeks. Repeated players can appear in multiple trades. This is a production leaderboard, not a complete dynasty-value ranking. Picks and FAAB remain listed but unvalued.
 
@@ -11,15 +11,15 @@ Player production includes bench points and continues after subsequent trades or
 | 1 | TheRealNoodleMan | Gibbs of War | +258.46 | 8 | 8 | Yes |
 | 2 | RollnWithJesus | Breach & Touchdown | +187.88 | 6 | 6 | Yes |
 | 3 | oneyjb | Bower's Inside Story | +144.96 | 7 | 7 | Yes |
-| 4 | therealbulker | MidnightClub Rice Edition | +115.60 | 7 | 8 | Yes |
+| 4 | therealbulker | MidnightClub Rice Edition | +116.60 | 7 | 8 | Yes |
 | 5 | DiscipleJack | JEFFERSON'S CREED | +79.10 | 1 | 1 | No |
-| 6 | AfootCoronet56 | Suicide Squad (the game) | +64.14 | 6 | 6 | Yes |
+| 6 | AfootCoronet56 | Suicide Squad (the game) | +65.14 | 6 | 6 | Yes |
 | 7 | krunky | Grand Theft Aubrey | +4.40 | 10 | 10 | Yes |
-| 8 | lfain20 | Mortal Kombat: DARTside | +1.20 | 5 | 5 | Yes |
+| 8 | lfain20 | Mortal Kombat: DARTside | +0.20 | 5 | 5 | Yes |
 | 9 | SethLL | Red Dead Zachdemption | -109.18 | 7 | 7 | Yes |
 | 10 | Potatomain | The Lost Cause Fallacy | -238.84 | 6 | 6 | Yes |
 | 11 | Dawg2003 | The Windhelm Nords  | -245.62 | 7 | 7 | Yes |
-| 12 | JabneyTheKing | Josh Jacobs: Most Wanted | -262.10 | 11 | 12 | Yes |
+| 12 | JabneyTheKing | Josh Jacobs: Most Wanted | -263.10 | 11 | 12 | Yes |
 
 ### Trade 1397438171741986816
 
@@ -37,8 +37,8 @@ First scoring week: **1**
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
 | TheRealNoodleMan / Gibbs of War | Rome Odunze (160.00), Ashton Jeanty (195.40), Davante Adams (87.00), Jake Ferguson (54.60) | Sam LaPorta (136.70), Makai Lemon (93.70), Terry McLaurin (38.50), De'Von Achane (21.10) | 497.00 | 290.00 | +207.00 | scored |
-| JabneyTheKing / Josh Jacobs: Most Wanted | Sam LaPorta (136.70), Terry McLaurin (38.50), De'Von Achane (21.10), Jaxon Smith-Njigba (327.46) | Kenyon Sadiq (84.20), Davante Adams (87.00), Ja'Marr Chase (226.70), Jake Ferguson (54.60), Chris Olave (192.40) | 523.76 | 644.90 | -121.14 | scored |
-| AfootCoronet56 / Suicide Squad (the game) | Makai Lemon (93.70), Kenyon Sadiq (84.20), Ja'Marr Chase (226.70), Chris Olave (192.40) | Rome Odunze (160.00), Ashton Jeanty (195.40), Jaxon Smith-Njigba (327.46) | 597.00 | 682.86 | -85.86 | scored |
+| JabneyTheKing / Josh Jacobs: Most Wanted | Sam LaPorta (136.70), Terry McLaurin (38.50), De'Von Achane (21.10), Jaxon Smith-Njigba (327.46) | Kenyon Sadiq (84.20), Davante Adams (87.00), Ja'Marr Chase (227.70), Jake Ferguson (54.60), Chris Olave (192.40) | 523.76 | 645.90 | -122.14 | scored |
+| AfootCoronet56 / Suicide Squad (the game) | Makai Lemon (93.70), Kenyon Sadiq (84.20), Ja'Marr Chase (227.70), Chris Olave (192.40) | Rome Odunze (160.00), Ashton Jeanty (195.40), Jaxon Smith-Njigba (327.46) | 598.00 | 682.86 | -84.86 | scored |
 
 JabneyTheKing picks received: 2027 round 4 (original roster 5). Value not included in points.
 
@@ -170,8 +170,8 @@ First scoring week: **5**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| JabneyTheKing / Josh Jacobs: Most Wanted | Ja'Marr Chase (177.00) | Josh Allen (252.76), Terry McLaurin (13.40) | 177.00 | 266.16 | -89.16 | scored |
-| AfootCoronet56 / Suicide Squad (the game) | Josh Allen (252.76), Terry McLaurin (13.40) | Ja'Marr Chase (177.00) | 266.16 | 177.00 | +89.16 | scored |
+| JabneyTheKing / Josh Jacobs: Most Wanted | Ja'Marr Chase (178.00) | Josh Allen (252.76), Terry McLaurin (13.40) | 178.00 | 266.16 | -88.16 | scored |
+| AfootCoronet56 / Suicide Squad (the game) | Josh Allen (252.76), Terry McLaurin (13.40) | Ja'Marr Chase (178.00) | 266.16 | 178.00 | +88.16 | scored |
 
 ### Trade 1414473604535480320
 
@@ -316,8 +316,8 @@ First scoring week: **7**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| lfain20 / Mortal Kombat: DARTside | Cam Little (93.00), Omarion Hampton (79.30) | Evan McPherson (78.00), Chase Brown (100.20) | 172.30 | 178.20 | -5.90 | scored |
-| therealbulker / MidnightClub Rice Edition | Evan McPherson (78.00), Chase Brown (100.20) | Cam Little (93.00), Omarion Hampton (79.30) | 178.20 | 172.30 | +5.90 | scored |
+| lfain20 / Mortal Kombat: DARTside | Cam Little (93.00), Omarion Hampton (79.30) | Evan McPherson (79.00), Chase Brown (100.20) | 172.30 | 179.20 | -6.90 | scored |
+| therealbulker / MidnightClub Rice Edition | Evan McPherson (79.00), Chase Brown (100.20) | Cam Little (93.00), Omarion Hampton (79.30) | 179.20 | 172.30 | +6.90 | scored |
 
 lfain20 picks received: 2027 round 3 (original roster 7). Value not included in points.
 
@@ -482,8 +482,8 @@ First scoring week: **11**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| JabneyTheKing / Josh Jacobs: Most Wanted | — | Ja'Marr Chase (64.90) | 0.00 | 64.90 | -64.90 | scored |
-| AfootCoronet56 / Suicide Squad (the game) | Ja'Marr Chase (64.90) | — | 64.90 | 0.00 | +64.90 | scored |
+| JabneyTheKing / Josh Jacobs: Most Wanted | — | Ja'Marr Chase (65.90) | 0.00 | 65.90 | -65.90 | scored |
+| AfootCoronet56 / Suicide Squad (the game) | Ja'Marr Chase (65.90) | — | 65.90 | 0.00 | +65.90 | scored |
 
 JabneyTheKing picks received: 2027 round 1 (original roster 5). Value not included in points.
 

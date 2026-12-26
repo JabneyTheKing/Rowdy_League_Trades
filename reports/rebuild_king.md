@@ -1,6 +1,6 @@
 # Rebuild King
 
-Updated 2026-12-26T13:29:14.733959+00:00. Season 2026; scored through Week 16. Only moves whose first eligible scoring week is Week 2 or later are included.
+Updated 2026-12-26T22:07:33.459857+00:00. Season 2026; scored through Week 16. Only moves whose first eligible scoring week is Week 2 or later are included.
 
 Rebuild King Score = post-Week-1 trade +/- + net waiver improvement + net free-agent improvement. Add/drop transactions subtract the dropped player's production over the added player's ownership window; standalone drops are ignored.
 
@@ -8,23 +8,23 @@ Rebuild King Score = post-Week-1 trade +/- + net waiver improvement + net free-a
 |---:|---|---|---:|---:|---:|---:|
 | 1 | AfootCoronet56 | Suicide Squad (the game) | +150.00 | 38.40 | 188.36 | +376.76 |
 | 2 | TheRealNoodleMan | Gibbs of War | +225.68 | 33.16 | 102.98 | +361.82 |
-| 3 | lfain20 | Mortal Kombat: DARTside | +1.20 | 114.12 | 243.50 | +358.82 |
+| 3 | lfain20 | Mortal Kombat: DARTside | +0.20 | 114.12 | 243.50 | +357.82 |
 | 4 | RollnWithJesus | Breach & Touchdown | +187.88 | -11.20 | 143.98 | +320.66 |
 | 5 | DiscipleJack | JEFFERSON'S CREED | +79.10 | 45.58 | 128.72 | +253.40 |
-| 6 | krunky | Grand Theft Aubrey | +1.20 | 124.62 | 35.38 | +161.20 |
-| 7 | therealbulker | MidnightClub Rice Edition | +115.60 | 19.30 | 11.32 | +146.22 |
-| 8 | JabneyTheKing | Josh Jacobs: Most Wanted | -140.96 | 210.40 | 40.24 | +109.68 |
-| 9 | Dawg2003 | The Windhelm Nords  | -245.62 | 114.80 | 225.60 | +94.78 |
+| 6 | krunky | Grand Theft Aubrey | +1.20 | 128.28 | 35.38 | +164.86 |
+| 7 | therealbulker | MidnightClub Rice Edition | +116.60 | 19.30 | 11.32 | +147.22 |
+| 8 | Dawg2003 | The Windhelm Nords  | -245.62 | 114.80 | 245.20 | +114.38 |
+| 9 | JabneyTheKing | Josh Jacobs: Most Wanted | -140.96 | 210.40 | 40.24 | +109.68 |
 | 10 | oneyjb | Bower's Inside Story | +101.74 | -65.04 | 19.40 | +56.10 |
 | 11 | Potatomain | The Lost Cause Fallacy | -235.64 | 120.10 | 30.60 | -84.94 |
-| 12 | SethLL | Red Dead Zachdemption | -240.18 | 29.40 | 40.46 | -170.32 |
+| 12 | SethLL | Red Dead Zachdemption | -240.18 | 37.40 | 40.76 | -162.02 |
 
 ## Post-Week-1 free-agent transactions
 
 | Manager | Added | Dropped in transaction | Weeks compared | Added points | Dropped points | Net improvement | Status |
 |---|---|---|---|---:|---:|---:|---|
 | SethLL | Pat Freiermuth | Carson Wentz | 2–16 | 116.40 | 6.72 | +109.68 | scored |
-| Dawg2003 | Mike Gesicki | Colbie Young | 2–16 | 86.20 | 21.50 | +64.70 | scored |
+| Dawg2003 | Mike Gesicki | Colbie Young | 2–16 | 94.30 | 21.50 | +72.80 | scored |
 | JabneyTheKing | Kirk Cousins | — | 4–6 | 56.84 | 0.00 | +56.84 | scored |
 | lfain20 | Justice Hill | — | 10–16 | 56.80 | 0.00 | +56.80 | scored |
 | AfootCoronet56 | Malik Washington | Tyjae Spears | 3–16 | 67.56 | 11.50 | +56.06 | scored |
@@ -33,12 +33,12 @@ Rebuild King Score = post-Week-1 trade +/- + net waiver improvement + net free-a
 | DiscipleJack | Matt Gay | Eddy Pineiro | 2–10 | 86.00 | 43.00 | +43.00 | scored |
 | krunky | Los Angeles Rams | Atlanta Falcons | 8–10 | 44.00 | 2.00 | +42.00 | scored |
 | lfain20 | Detroit Lions | — | 11–16 | 42.00 | 0.00 | +42.00 | scored |
+| Dawg2003 | Samaje Perine | — | 11–16 | 40.50 | 0.00 | +40.50 | scored |
 | RollnWithJesus | Raheim Sanders | Ollie Gordon II | 14–16 | 33.90 | 0.00 | +33.90 | scored |
 | DiscipleJack | J.J. McCarthy | Dontayvion Wicks | 10–11 | 32.34 | 0.00 | +32.34 | scored |
 | TheRealNoodleMan | Brenton Strange | Rashod Bateman | 4–10 | 60.30 | 28.10 | +32.20 | scored |
 | DiscipleJack | Dontayvion Wicks | — | 2–9 | 29.60 | 0.00 | +29.60 | scored |
 | AfootCoronet56 | AJ Barner | Rachaad White | 13–16 | 36.90 | 7.40 | +29.50 | scored |
-| Dawg2003 | Samaje Perine | — | 11–16 | 29.00 | 0.00 | +29.00 | scored |
 | lfain20 | Jacoby Brissett | Malik Willis | 10–11 | 27.54 | 0.00 | +27.54 | scored |
 | Dawg2003 | Wan'Dale Robinson | — | 5–9 | 27.40 | 0.00 | +27.40 | scored |
 | oneyjb | Dylan Sampson | Jack Bech | 12–16 | 34.50 | 7.20 | +27.30 | scored |
@@ -186,7 +186,7 @@ Rebuild King Score = post-Week-1 trade +/- + net waiver improvement + net free-a
 | JabneyTheKing | Kirk Cousins | C.J. Stroud | 8–16 | 128.84 | 155.84 | -27.00 | scored |
 | SethLL | Las Vegas Raiders | Sam Darnold | 14–14 | 1.00 | 29.36 | -28.36 | scored |
 | DiscipleJack | Mack Hollins | Alvin Kamara | 2–12 | 50.40 | 84.60 | -34.20 | scored |
-| SethLL | Seth McGowan | Fernando Mendoza | 7–16 | 45.40 | 89.06 | -43.66 | scored |
+| SethLL | Seth McGowan | Fernando Mendoza | 7–16 | 45.70 | 89.06 | -43.36 | scored |
 
 
 Week 16 is PARTIAL: available points only; totals are recalculated on every refresh, never appended.

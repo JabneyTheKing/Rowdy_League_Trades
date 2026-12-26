@@ -1,6 +1,6 @@
 # How Krunky’s trades have impacted the season
 
-Updated 2026-12-26T13:29:14.733959+00:00. Through Week 16 (partial).
+Updated 2026-12-26T22:07:33.459857+00:00. Through Week 16 (partial).
 
 Under the stated lineup and waiver assumptions, Krunky’s trades have **added 119.60 potential starting-lineup points** compared with making the recorded waiver/free-agent moves without making the trades. This is a comparison of weekly optimal lineups, not simply all points received minus all points sent. A bench upgrade earns nothing unless it changes a legal starting lineup.
 
@@ -14,10 +14,10 @@ The drafted roster is a starting inventory, not a requirement to field unavailab
 
 | Roster scenario | Season-to-date optimal points, including temporary cover |
 |---|---:|
-| Original drafted team | 2130.63 |
-| Draft plus eligible trades only | 2320.57 |
-| Draft plus recorded waiver/free-agent moves only | 2118.88 |
-| Team after all eligible moves | 2238.48 |
+| Original drafted team | 2138.73 |
+| Draft plus eligible trades only | 2328.67 |
+| Draft plus recorded waiver/free-agent moves only | 2126.98 |
+| Team after all eligible moves | 2246.58 |
 
 **Trade impact with wire moves held fixed: +119.60.** All moves minus wire-only is the main measure of how trading changed the team’s available starting production.
 
@@ -46,7 +46,7 @@ The trade/wire interaction is **-70.34**, already included in the main trade imp
 | 13 | 105.76 | 89.66 | 82.96 | -6.70 |
 | 14 | 156.18 | 168.88 | 188.90 | +20.02 |
 | 15 | 141.04 | 148.24 | 147.44 | -0.80 |
-| 16 | 19.90 | 19.90 | 56.30 | +36.40 |
+| 16 | 28.00 | 28.00 | 64.40 | +36.40 |
 
 The highest weekly trading impact was Week 16 (+36.40); the lowest was Week 5 (-25.08).
 
