@@ -1,6 +1,6 @@
 # Gibbs of War — Team Impact
 
-Updated 2026-12-27T13:41:38.458301+00:00. Through Week 16 (PARTIAL).
+Updated 2026-12-27T22:30:45.584359+00:00. Through Week 16 (PARTIAL).
 ## Temporary waiver coverage
 
 Use rostered players with recorded game participation first. Fill remaining legal slots with a temporary waiver estimate: the mean of the five highest-scoring available players at that position that week (fewer if fewer exist). Availability is reconstructed from the draft and completed league transactions: unowned at the first NFL game's calendar-day start, clear of the league's drop-to-waiver delay, and not acquired by any team during that NFL week. Exclude players already in the hypothetical roster. Multiple replacement slots use distinct candidates from that sample, each valued at the sample mean; a sample player cannot cover two slots. Use actual league scoring, not top-12/24 starter averages. Replacements do not persist to future weeks or count as real transactions. This is a hindsight, optimistic pickup assumption, not guaranteed claim success or a forecast. Nonparticipation can reflect injury, bye or another absence; no injury diagnosis is inferred. No auto-upgrade for a participating starter who scored poorly. Partial weeks get no replacement estimates until complete. All roster scenarios use this same rule. No cap/FAAB constraints or changes to other managers' choices are simulated.
@@ -14,18 +14,18 @@ Each week optimizes the legal starting lineup for four roster scenarios, using t
 
 | Scenario | Cumulative optimal points |
 |---|---:|
-| Original draft | 1845.69 |
-| Draft + trades only | 2273.22 |
-| Draft + waiver / FA moves only | 1887.92 |
-| All moves (weekly team) | 2248.16 |
+| Original draft | 1896.81 |
+| Draft + trades only | 2308.62 |
+| Draft + waiver / FA moves only | 1970.80 |
+| All moves (weekly team) | 2316.96 |
 
 | Attribution | Improvement |
 |---|---:|
-| Waiver / FA baseline impact | +42.23 |
-| Trade impact with wire moves held fixed | +360.24 |
-| **Total improvement** | **+402.47** |
-| Trades-only effect (reference, not additive) | +427.53 |
-| Trade / wire interaction (included in trade impact) | -67.29 |
+| Waiver / FA baseline impact | +73.99 |
+| Trade impact with wire moves held fixed | +346.16 |
+| **Total improvement** | **+420.15** |
+| Trades-only effect (reference, not additive) | +411.81 |
+| Trade / wire interaction (included in trade impact) | -65.65 |
 
 | Week | Draft | Trades only | Wire only | All moves | Wire impact | Trade impact | Total gain |
 |---:|---:|---:|---:|---:|---:|---:|---:|
@@ -44,7 +44,7 @@ Each week optimizes the legal starting lineup for four roster scenarios, using t
 | 13 | 97.16 | 130.22 | 107.90 | 122.24 | 10.74 | 14.34 | 25.08 |
 | 14 | 135.18 | 150.74 | 120.18 | 106.04 | -15.00 | -14.14 | -29.14 |
 | 15 | 117.64 | 138.84 | 126.54 | 149.94 | 8.90 | 23.40 | 32.30 |
-| 16 | 24.40 | 30.60 | 24.64 | 36.24 | 0.24 | 11.60 | 11.84 |
+| 16 | 75.52 | 66.00 | 107.52 | 105.04 | 32.00 | -2.48 | 29.52 |
 
 ## Current roster inventory
 
@@ -268,13 +268,13 @@ Replaying completed eligible moves from the draft matches this live roster.
 
 | Slot | Wire-only player | Points | All-moves player | Points |
 |---|---|---:|---|---:|
-| QB | Matthew Stafford | 5.64 | Matthew Stafford | 5.64 |
-| RB | Woody Marks | 8.90 | Bucky Irving | 0.00 |
-| RB | Kyle Monangai | 7.30 | Woody Marks | 8.90 |
-| WR | Jordyn Tyson | 0.00 | Jordyn Tyson | 0.00 |
-| WR | KC Concepcion Jr. | 0.00 | Nico Collins | 2.80 |
-| TE | Sam LaPorta | 0.00 | Trey McBride | 0.00 |
-| FLEX | Terry McLaurin | 0.00 | Kyle Monangai | 7.30 |
-| FLEX | Nico Collins | 2.80 | James Cook III | 11.60 |
-| K | Chase McLaughlin | 0.00 | Chase McLaughlin | 0.00 |
-| DEF | Los Angeles Chargers | 0.00 | Los Angeles Chargers | 0.00 |
+| QB | Justin Herbert | 19.92 | Matthew Stafford | 5.64 |
+| RB | Woody Marks | 8.90 | Woody Marks | 8.90 |
+| RB | Kyle Monangai | 7.30 | Kyle Monangai | 7.30 |
+| WR | Jordyn Tyson | 11.60 | Jordyn Tyson | 11.60 |
+| WR | KC Concepcion Jr. | 4.00 | Zay Flowers | 8.40 |
+| TE | Sam LaPorta | 0.00 | Trey McBride | 4.20 |
+| FLEX | Sean Tucker | 20.40 | James Cook III | 11.60 |
+| FLEX | Zay Flowers | 8.40 | Sean Tucker | 20.40 |
+| K | Chase McLaughlin | 16.00 | Chase McLaughlin | 16.00 |
+| DEF | Los Angeles Chargers | 11.00 | Los Angeles Chargers | 11.00 |

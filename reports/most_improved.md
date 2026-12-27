@@ -1,91 +1,96 @@
 # Most Improved
 
-Updated 2026-12-27T13:41:38.458301+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 16.
+Updated 2026-12-27T22:30:45.584359+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 16.
 
 Most Improved Score = trade +/- + net waiver improvement + net free-agent improvement. For an add/drop transaction, acquisition improvement is added-player production minus dropped-player production over the added player's ownership window. Standalone drops are ignored. Bench points count. All components use the same August 23 transaction cutoff.
 
 | Rank | Manager | Team | Trade +/- | Waivers | Free agents | Most Improved Score |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | TheRealNoodleMan | Gibbs of War | +258.46 | 33.16 | 117.58 | +409.20 |
-| 2 | lfain20 | Mortal Kombat: DARTside | -11.80 | 114.12 | 299.40 | +401.72 |
-| 3 | DiscipleJack | JEFFERSON'S CREED | +88.00 | 154.98 | 138.12 | +381.10 |
-| 4 | RollnWithJesus | Breach & Touchdown | +198.88 | -11.20 | 143.98 | +331.66 |
-| 5 | AfootCoronet56 | Suicide Squad (the game) | +67.34 | 29.00 | 190.36 | +286.70 |
-| 6 | therealbulker | MidnightClub Rice Edition | +135.40 | 19.30 | 36.42 | +191.12 |
-| 7 | oneyjb | Bower's Inside Story | +144.96 | -68.04 | 96.12 | +173.04 |
-| 8 | Potatomain | The Lost Cause Fallacy | -245.64 | 127.10 | 286.18 | +167.64 |
-| 9 | Dawg2003 | The Windhelm Nords  | -262.02 | 113.80 | 263.80 | +115.58 |
-| 10 | krunky | Grand Theft Aubrey | +1.70 | 145.04 | -60.92 | +85.82 |
-| 11 | JabneyTheKing | Josh Jacobs: Most Wanted | -273.60 | 205.70 | 149.68 | +81.78 |
-| 12 | SethLL | Red Dead Zachdemption | -101.68 | 42.40 | 68.06 | +8.78 |
+| 1 | lfain20 | Mortal Kombat: DARTside | +23.48 | 114.12 | 337.58 | +475.18 |
+| 2 | TheRealNoodleMan | Gibbs of War | +241.44 | 71.46 | 117.58 | +430.48 |
+| 3 | DiscipleJack | JEFFERSON'S CREED | +105.10 | 157.58 | 147.82 | +410.50 |
+| 4 | RollnWithJesus | Breach & Touchdown | +209.58 | 3.10 | 144.28 | +356.96 |
+| 5 | AfootCoronet56 | Suicide Squad (the game) | +52.44 | 61.20 | 192.76 | +306.40 |
+| 6 | Potatomain | The Lost Cause Fallacy | -218.04 | 122.40 | 312.38 | +216.74 |
+| 7 | oneyjb | Bower's Inside Story | +132.28 | -55.16 | 129.72 | +206.84 |
+| 8 | therealbulker | MidnightClub Rice Edition | +151.10 | 8.10 | 41.02 | +200.22 |
+| 9 | Dawg2003 | The Windhelm Nords  | -236.62 | 115.10 | 273.80 | +152.28 |
+| 10 | JabneyTheKing | Josh Jacobs: Most Wanted | -269.60 | 230.80 | 135.68 | +96.88 |
+| 11 | krunky | Grand Theft Aubrey | -86.28 | 162.04 | -71.92 | +3.84 |
+| 12 | SethLL | Red Dead Zachdemption | -104.88 | 45.38 | 48.28 | -11.22 |
 
 ## Free-agent transactions
 
 | Manager | Added | Dropped in transaction | Weeks compared | Added points | Dropped points | Net improvement | Status |
 |---|---|---|---|---:|---:|---:|---|
-| Potatomain | Jordan Love | Brian Robinson Jr. | 1–16 | 311.98 | 56.40 | +255.58 | scored |
+| Potatomain | Jordan Love | Brian Robinson Jr. | 1–16 | 311.98 | 60.60 | +251.38 | scored |
 | SethLL | Pat Freiermuth | Carson Wentz | 2–16 | 116.40 | 6.72 | +109.68 | scored |
+| lfain20 | Justice Hill | — | 10–16 | 73.60 | 0.00 | +73.60 | scored |
 | Dawg2003 | Mike Gesicki | Colbie Young | 2–16 | 94.30 | 21.50 | +72.80 | scored |
-| JabneyTheKing | Spencer Shrader | Tyler Loop | 1–16 | 139.00 | 74.00 | +65.00 | scored |
+| lfain20 | Caleb Douglas | Chris Bell | 1–16 | 115.10 | 54.40 | +60.70 | scored |
 | Dawg2003 | Samaje Perine | — | 11–16 | 59.10 | 0.00 | +59.10 | scored |
+| lfain20 | Shedeur Sanders | — | 13–16 | 58.76 | 0.00 | +58.76 | scored |
 | JabneyTheKing | Kirk Cousins | — | 4–6 | 56.84 | 0.00 | +56.84 | scored |
-| lfain20 | Justice Hill | — | 10–16 | 56.80 | 0.00 | +56.80 | scored |
 | AfootCoronet56 | Malik Washington | Tyjae Spears | 3–16 | 67.56 | 11.50 | +56.06 | scored |
+| JabneyTheKing | Spencer Shrader | Tyler Loop | 1–16 | 139.00 | 88.00 | +51.00 | scored |
+| AfootCoronet56 | Rico Dowdle | — | 7–16 | 50.60 | 0.00 | +50.60 | scored |
 | oneyjb | Juwan Johnson | — | 1–3 | 48.30 | 0.00 | +48.30 | scored |
-| lfain20 | Caleb Douglas | Chris Bell | 1–16 | 93.10 | 45.80 | +47.30 | scored |
-| AfootCoronet56 | Rico Dowdle | — | 7–16 | 47.00 | 0.00 | +47.00 | scored |
-| lfain20 | Shedeur Sanders | — | 13–16 | 44.08 | 0.00 | +44.08 | scored |
 | DiscipleJack | Matt Gay | Eddy Pineiro | 2–10 | 86.00 | 43.00 | +43.00 | scored |
 | JabneyTheKing | Antonio Williams | Kalif Raymond | 5–16 | 87.50 | 44.70 | +42.80 | scored |
 | krunky | Los Angeles Rams | Atlanta Falcons | 8–10 | 44.00 | 2.00 | +42.00 | scored |
 | lfain20 | Detroit Lions | — | 11–16 | 42.00 | 0.00 | +42.00 | scored |
 | DiscipleJack | T.J. Hockenson | AJ Barner | 7–16 | 111.60 | 75.30 | +36.30 | scored |
-| RollnWithJesus | Raheim Sanders | Ollie Gordon II | 14–16 | 33.90 | 0.00 | +33.90 | scored |
+| oneyjb | Dylan Sampson | Jack Bech | 12–16 | 41.10 | 7.20 | +33.90 | scored |
 | DiscipleJack | J.J. McCarthy | Dontayvion Wicks | 10–11 | 32.34 | 0.00 | +32.34 | scored |
 | TheRealNoodleMan | Brenton Strange | Rashod Bateman | 4–10 | 60.30 | 28.10 | +32.20 | scored |
+| RollnWithJesus | Geno Smith | — | 13–16 | 32.18 | 0.00 | +32.18 | scored |
+| therealbulker | Cade Otton | — | 14–16 | 31.30 | 0.00 | +31.30 | scored |
 | therealbulker | Tyler Shough | Malik Willis | 1–3 | 72.38 | 41.18 | +31.20 | scored |
+| Potatomain | Audric Estime | Alvin Kamara | 14–16 | 43.30 | 12.20 | +31.10 | scored |
 | oneyjb | Trey Smack | Tank Bigsby | 1–7 | 46.00 | 15.60 | +30.40 | scored |
+| Dawg2003 | Jason Sanders | Cairo Santos | 10–16 | 73.00 | 43.00 | +30.00 | scored |
 | DiscipleJack | Dontayvion Wicks | — | 2–9 | 29.60 | 0.00 | +29.60 | scored |
 | lfain20 | Jacoby Brissett | Malik Willis | 10–11 | 27.54 | 0.00 | +27.54 | scored |
 | Dawg2003 | Wan'Dale Robinson | — | 5–9 | 27.40 | 0.00 | +27.40 | scored |
-| oneyjb | Dylan Sampson | Jack Bech | 12–16 | 34.50 | 7.20 | +27.30 | scored |
 | AfootCoronet56 | AJ Barner | Rachaad White | 13–16 | 36.90 | 10.10 | +26.80 | scored |
-| RollnWithJesus | Geno Smith | — | 13–16 | 26.78 | 0.00 | +26.78 | scored |
-| therealbulker | Cade Otton | — | 14–16 | 26.70 | 0.00 | +26.70 | scored |
 | AfootCoronet56 | Courtland Sutton | — | 7–10 | 26.30 | 0.00 | +26.30 | scored |
 | RollnWithJesus | Darius Cooper | — | 5–10 | 24.10 | 0.00 | +24.10 | scored |
 | Dawg2003 | New England Patriots | — | 5–9 | 24.00 | 0.00 | +24.00 | scored |
-| SethLL | Washington Commanders | Las Vegas Raiders | 15–16 | 25.00 | 3.00 | +22.00 | scored |
 | krunky | C.J. Stroud | — | 10–10 | 21.44 | 0.00 | +21.44 | scored |
 | Dawg2003 | Devin Singletary | — | 9–16 | 21.10 | 0.00 | +21.10 | scored |
 | Dawg2003 | Drew Stevens | Kenny Gainwell | 13–16 | 21.00 | 0.00 | +21.00 | scored |
 | TheRealNoodleMan | Chase McLaughlin | Nick Folk | 7–9 | 34.00 | 13.00 | +21.00 | scored |
-| AfootCoronet56 | Jordan Addison | Romeo Doubs | 15–16 | 24.80 | 4.20 | +20.60 | scored |
-| Dawg2003 | Jason Sanders | Cairo Santos | 10–16 | 63.00 | 43.00 | +20.00 | scored |
+| RollnWithJesus | Raheim Sanders | Ollie Gordon II | 14–16 | 34.80 | 14.30 | +20.50 | scored |
+| AfootCoronet56 | Jordan Addison | Romeo Doubs | 15–16 | 24.80 | 5.40 | +19.40 | scored |
 | oneyjb | Kansas City Chiefs | Adonai Mitchell | 6–7 | 19.00 | 0.00 | +19.00 | scored |
-| Potatomain | Audric Estime | Alvin Kamara | 14–16 | 21.10 | 2.40 | +18.70 | scored |
+| oneyjb | Cleveland Browns | Josh Cameron | 14–16 | 29.00 | 10.90 | +18.10 | scored |
 | RollnWithJesus | MarShawn Lloyd | — | 5–6 | 17.20 | 0.00 | +17.20 | scored |
 | SethLL | Tyler Bass | Brian Thomas Jr. | 6–6 | 17.00 | 0.00 | +17.00 | scored |
+| lfain20 | Mason Taylor | Tyler Higbee | 8–16 | 52.10 | 35.60 | +16.50 | scored |
 | RollnWithJesus | Indianapolis Colts | — | 10–11 | 16.00 | 0.00 | +16.00 | scored |
 | lfain20 | Emanuel Wilson | Tyrone Tracy Jr. | 14–16 | 30.20 | 14.30 | +15.90 | scored |
 | lfain20 | Tyler Higbee | Isaiah Williams | 4–7 | 32.60 | 17.10 | +15.50 | scored |
+| RollnWithJesus | New York Jets | Chicago Bears | 15–16 | 26.00 | 11.00 | +15.00 | scored |
 | TheRealNoodleMan | Kaelon Black | — | 1–5 | 14.60 | 0.00 | +14.60 | scored |
 | TheRealNoodleMan | Chig Okonkwo | — | 6–7 | 13.90 | 0.00 | +13.90 | scored |
 | Dawg2003 | Raheim Sanders | — | 2–5 | 13.10 | 0.00 | +13.10 | scored |
-| lfain20 | Mason Taylor | Tyler Higbee | 8–16 | 48.60 | 35.60 | +13.00 | scored |
+| Potatomain | Juwan Johnson | DeMario Douglas | 12–16 | 37.00 | 24.00 | +13.00 | scored |
 | lfain20 | Malik Willis | Jameis Winston | 8–9 | 20.46 | 7.94 | +12.52 | scored |
 | Potatomain | Chase McLaughlin | Oronde Gadsden | 6–6 | 17.00 | 4.70 | +12.30 | scored |
 | AfootCoronet56 | Jacksonville Jaguars | New York Giants | 14–14 | 10.00 | -2.00 | +12.00 | scored |
-| RollnWithJesus | Tyler Allgeier | Audric Estime | 11–16 | 45.60 | 33.80 | +11.80 | scored |
 | TheRealNoodleMan | Rashod Bateman | Kyler Murray | 2–3 | 23.00 | 11.42 | +11.58 | scored |
 | JabneyTheKing | Kayshon Boutte | — | 1–3 | 10.90 | 0.00 | +10.90 | scored |
 | AfootCoronet56 | New Orleans Saints | Atlanta Falcons | 9–10 | 9.00 | -1.00 | +10.00 | scored |
+| DiscipleJack | Baltimore Ravens | New York Giants | 16–16 | 10.00 | 0.00 | +10.00 | scored |
+| oneyjb | San Francisco 49ers | Jacksonville Jaguars | 13–16 | 35.00 | 25.00 | +10.00 | scored |
+| Potatomain | Ted Hurst III | — | 15–16 | 10.00 | 0.00 | +10.00 | scored |
+| RollnWithJesus | Brandon McManus | Chris Boswell | 16–16 | 9.00 | -1.00 | +10.00 | scored |
 | Dawg2003 | Cairo Santos | Tyler Loop | 9–9 | 9.00 | 0.00 | +9.00 | scored |
 | DiscipleJack | New York Giants | Carolina Panthers | 15–15 | 13.00 | 4.00 | +9.00 | scored |
-| RollnWithJesus | Brandon McManus | Chris Boswell | 16–16 | 9.00 | 0.00 | +9.00 | scored |
 | TheRealNoodleMan | Ryan Flournoy | — | 7–7 | 9.00 | 0.00 | +9.00 | scored |
 | lfain20 | Chris Boswell | Mike Washington Jr. | 7–9 | 19.00 | 10.70 | +8.30 | scored |
 | DiscipleJack | Carolina Panthers | Cleveland Browns | 11–11 | 8.00 | 0.00 | +8.00 | scored |
+| SethLL | Washington Commanders | Las Vegas Raiders | 15–16 | 25.00 | 17.00 | +8.00 | scored |
 | lfain20 | Zonovan Knight | — | 7–7 | 7.80 | 0.00 | +7.80 | scored |
 | DiscipleJack | Cam Ward | — | 6–6 | 7.78 | 0.00 | +7.78 | scored |
 | JabneyTheKing | Chicago Bears | Keon Coleman | 8–8 | 8.00 | 0.90 | +7.10 | scored |
@@ -101,6 +106,7 @@ Most Improved Score = trade +/- + net waiver improvement + net free-agent improv
 | RollnWithJesus | Dawson Knox | — | 12–14 | 5.60 | 0.00 | +5.60 | scored |
 | Potatomain | J.K. Dobbins | Chris Rodriguez Jr. | 15–16 | 6.10 | 1.50 | +4.60 | scored |
 | TheRealNoodleMan | Sione Vaki | Chig Okonkwo | 8–8 | 7.50 | 3.20 | +4.30 | scored |
+| RollnWithJesus | Tyler Allgeier | Audric Estime | 11–16 | 60.10 | 56.00 | +4.10 | scored |
 | SethLL | Los Angeles Rams | Cincinnati Bengals | 6–6 | 4.00 | 0.00 | +4.00 | scored |
 | TheRealNoodleMan | Nick Folk | Ryan Fitzgerald | 5–6 | 13.00 | 9.00 | +4.00 | scored |
 | krunky | Rachaad White | Chris Rodriguez Jr. | 1–5 | 28.10 | 24.40 | +3.70 | scored |
@@ -115,12 +121,9 @@ Most Improved Score = trade +/- + net waiver improvement + net free-agent improv
 | JabneyTheKing | Tre' Harris | Joe Mixon | 5–6 | 2.60 | 0.00 | +2.60 | scored |
 | lfain20 | Isaiah Williams | — | 3–3 | 2.60 | 0.00 | +2.60 | scored |
 | lfain20 | Jahan Dotson | — | 9–9 | 2.60 | 0.00 | +2.60 | scored |
-| Potatomain | Juwan Johnson | DeMario Douglas | 12–16 | 25.80 | 23.20 | +2.60 | scored |
 | oneyjb | Josh Cameron | — | 13–13 | 2.50 | 0.00 | +2.50 | scored |
-| Potatomain | Ted Hurst III | — | 15–16 | 2.40 | 0.00 | +2.40 | scored |
 | DiscipleJack | Chicago Bears | Philadelphia Eagles | 4–4 | 7.00 | 5.00 | +2.00 | scored |
 | DiscipleJack | Baltimore Ravens | New York Jets | 6–6 | 9.00 | 7.00 | +2.00 | scored |
-| oneyjb | San Francisco 49ers | Jacksonville Jaguars | 13–16 | 27.00 | 25.00 | +2.00 | scored |
 | TheRealNoodleMan | Dominic Zvada | Chase McLaughlin | 10–10 | 2.00 | 0.00 | +2.00 | scored |
 | JabneyTheKing | Zach Ertz | — | 3–3 | 1.90 | 0.00 | +1.90 | scored |
 | lfain20 | DeMario Douglas | Efton Chism III | 7–7 | 3.80 | 2.10 | +1.70 | scored |
@@ -138,8 +141,6 @@ Most Improved Score = trade +/- + net waiver improvement + net free-agent improv
 | AfootCoronet56 | Tank Bigsby | Saquon Barkley | No completed week | 0.00 | 0.00 | +0.00 | pending |
 | DiscipleJack | New York Jets | Chicago Bears | No completed week | 0.00 | 0.00 | +0.00 | scored |
 | DiscipleJack | Carolina Panthers | Washington Commanders | 14–14 | 4.00 | 4.00 | +0.00 | scored |
-| DiscipleJack | Baltimore Ravens | New York Giants | 16–16 | 0.00 | 0.00 | +0.00 | scored |
-| DiscipleJack | Harrison Wallace III | Chris Godwin Jr. | 16–16 | 0.00 | 0.00 | +0.00 | scored |
 | JabneyTheKing | Samaje Perine | — | No completed week | 0.00 | 0.00 | +0.00 | scored |
 | JabneyTheKing | Jauan Jennings | — | 1–2 | 0.00 | 0.00 | +0.00 | scored |
 | JabneyTheKing | Tyreek Hill | — | No completed week | 0.00 | 0.00 | +0.00 | scored |
@@ -166,7 +167,6 @@ Most Improved Score = trade +/- + net waiver improvement + net free-agent improv
 | Potatomain | AJ Barner | — | No completed week | 0.00 | 0.00 | +0.00 | scored |
 | Potatomain | Gunnar Helm | — | 16–16 | 0.00 | 0.00 | +0.00 | scored |
 | RollnWithJesus | Chris Boswell | Jason Myers | 11–15 | 41.00 | 41.00 | +0.00 | scored |
-| RollnWithJesus | New York Jets | Chicago Bears | 15–16 | 11.00 | 11.00 | +0.00 | scored |
 | SethLL | Jacksonville Jaguars | Zach Wilson | No completed week | 0.00 | 0.00 | +0.00 | scored |
 | therealbulker | Malik Willis | Cam Ward | No completed week | 0.00 | 0.00 | +0.00 | scored |
 | therealbulker | Tyreek Hill | Joe Flacco | 4–8 | 0.00 | 0.00 | +0.00 | scored |
@@ -175,11 +175,11 @@ Most Improved Score = trade +/- + net waiver improvement + net free-agent improv
 | therealbulker | Colby Parkinson | — | No completed week | 0.00 | 0.00 | +0.00 | scored |
 | therealbulker | Adonai Mitchell | Tyreek Hill | 9–9 | 0.00 | 0.00 | +0.00 | scored |
 | TheRealNoodleMan | Aaron Rodgers | Michael Pittman Jr. | No completed week | 0.00 | 0.00 | +0.00 | scored |
+| DiscipleJack | Harrison Wallace III | Chris Godwin Jr. | 16–16 | 7.00 | 7.30 | -0.30 | scored |
 | krunky | Zonovan Knight | Wan'Dale Robinson | 10–10 | 1.90 | 2.50 | -0.60 | scored |
 | Dawg2003 | Darnell Washington | Courtland Sutton | 7–12 | 26.50 | 27.20 | -0.70 | scored |
 | lfain20 | Emari Demercado | Dylan Sampson | 11–12 | 3.90 | 4.60 | -0.70 | scored |
 | lfain20 | Kimani Vidal | Rico Dowdle | 6–6 | 5.50 | 6.40 | -0.90 | scored |
-| oneyjb | Cleveland Browns | Josh Cameron | 14–16 | 10.00 | 10.90 | -0.90 | scored |
 | AfootCoronet56 | San Francisco 49ers | Atlanta Falcons | 6–6 | 5.00 | 6.00 | -1.00 | scored |
 | JabneyTheKing | Tank Bigsby | Tyreek Hill | 3–3 | -1.00 | 0.00 | -1.00 | scored |
 | TheRealNoodleMan | Tennessee Titans | Indianapolis Colts | 7–7 | 6.00 | 7.00 | -1.00 | scored |
@@ -199,23 +199,23 @@ Most Improved Score = trade +/- + net waiver improvement + net free-agent improv
 | lfain20 | Ted Hurst III | Kenny Gainwell | 4–4 | 3.50 | 9.70 | -6.20 | scored |
 | lfain20 | Dylan Sampson | DeMario Douglas | 8–10 | 21.90 | 28.70 | -6.80 | scored |
 | therealbulker | Chase McLaughlin | Cameron Dicker | 3–4 | 14.00 | 21.00 | -7.00 | scored |
-| SethLL | Tommy Tremble | Konata Mumpfield | 15–16 | 17.00 | 24.20 | -7.20 | scored |
-| lfain20 | Ashton Dulin | Jahan Dotson | 10–16 | 16.00 | 25.00 | -9.00 | scored |
+| SethLL | Tommy Tremble | Konata Mumpfield | 15–16 | 16.90 | 24.20 | -7.30 | scored |
 | oneyjb | Brandon Aubrey | Tyler Bass | 15–16 | 5.00 | 14.00 | -9.00 | scored |
 | krunky | Rachaad White | Michael Penix Jr. | 6–6 | 13.70 | 23.10 | -9.40 | scored |
 | JabneyTheKing | Kirk Cousins | C.J. Stroud | 8–16 | 143.18 | 155.84 | -12.66 | scored |
 | Potatomain | Green Bay Packers | Minnesota Vikings | 2–2 | 5.00 | 18.00 | -13.00 | scored |
 | JabneyTheKing | Chig Okonkwo | Chicago Bears | 9–16 | 49.40 | 63.00 | -13.60 | scored |
 | krunky | Los Angeles Chargers | Las Vegas Raiders | 1–1 | 1.00 | 15.00 | -14.00 | scored |
+| SethLL | Josh Williams | Joe Milton | 15–16 | 6.70 | 22.80 | -16.10 | scored |
 | AfootCoronet56 | Jaleel McLaughlin | Makai Lemon | 7–7 | 0.00 | 16.20 | -16.20 | scored |
-| SethLL | Josh Williams | Joe Milton | 15–16 | 6.20 | 22.80 | -16.60 | scored |
 | therealbulker | Sione Vaki | Cooper Kupp | 14–16 | 5.40 | 22.00 | -16.60 | scored |
 | krunky | Elic Ayomanor | C.J. Stroud | 11–11 | 4.20 | 21.46 | -17.26 | scored |
+| lfain20 | Ashton Dulin | Jahan Dotson | 10–16 | 16.00 | 35.20 | -19.20 | scored |
 | oneyjb | Emmett Johnson | Malachi Fields | 2–7 | 13.80 | 35.30 | -21.50 | scored |
 | SethLL | Las Vegas Raiders | Sam Darnold | 14–14 | 1.00 | 29.36 | -28.36 | scored |
 | DiscipleJack | Mack Hollins | Alvin Kamara | 2–12 | 50.40 | 84.60 | -34.20 | scored |
-| SethLL | Seth McGowan | Fernando Mendoza | 7–16 | 49.00 | 89.06 | -40.06 | scored |
-| krunky | James Conner | Los Angeles Chargers | 1–16 | 0.00 | 86.00 | -86.00 | scored |
+| SethLL | Seth McGowan | Fernando Mendoza | 7–16 | 49.00 | 95.24 | -46.24 | scored |
+| krunky | James Conner | Los Angeles Chargers | 1–16 | 0.00 | 97.00 | -97.00 | scored |
 
 
 Week 16 is PARTIAL: available points only; totals are recalculated on every refresh, never appended.
