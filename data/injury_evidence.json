@@ -2875,7 +2875,7 @@
     },
     "2026-12": {
       "complete": false,
-      "fetched_at": "2026-12-26T22:07:59.379584+00:00",
+      "fetched_at": "2026-12-27T06:06:18.083199+00:00",
       "rows": [
         {
           "date": "2026-12-01",
@@ -3523,7 +3523,7 @@
     }
   },
   "season": "2026",
-  "updated_at": "2026-12-26T22:07:59.379865+00:00",
+  "updated_at": "2026-12-27T06:06:18.083793+00:00",
   "weekly": {
     "1": {
       "complete": true,
@@ -19158,7 +19158,7 @@
     },
     "16": {
       "complete": false,
-      "fetched_at": "2026-12-26T22:07:57.589168+00:00",
+      "fetched_at": "2026-12-27T06:06:15.778688+00:00",
       "rows": [
         {
           "injury": "",
@@ -20218,11 +20218,11 @@
           "status": ""
         },
         {
-          "injury": "Back",
+          "injury": "",
           "name": "Chris Boswell",
           "position": "K",
           "practice": "Full Participation in Practice",
-          "status": "Questionable"
+          "status": ""
         },
         {
           "injury": "",
@@ -20243,14 +20243,14 @@
           "name": "Pat Freiermuth",
           "position": "TE",
           "practice": "Did Not Participate In Practice",
-          "status": "Questionable"
+          "status": "Out"
         },
         {
-          "injury": "Ribs",
+          "injury": "",
           "name": "Nick Herbig",
           "position": "LB",
           "practice": "Full Participation in Practice",
-          "status": "Questionable"
+          "status": ""
         },
         {
           "injury": "",
@@ -20526,11 +20526,11 @@
           "status": ""
         },
         {
-          "injury": "Concussion",
+          "injury": "",
           "name": "Quincy Williams",
           "position": "LB",
           "practice": "Limited Participation in Practice",
-          "status": "Questionable"
+          "status": ""
         },
         {
           "injury": "",
@@ -20575,11 +20575,11 @@
           "status": "Questionable"
         },
         {
-          "injury": "",
+          "injury": "Back",
           "name": "Jaylinn Hawkins",
           "position": "S",
           "practice": "Full Participation in Practice",
-          "status": ""
+          "status": "Out"
         },
         {
           "injury": "Concussion",
@@ -20667,6 +20667,13 @@
         },
         {
           "injury": "Illness",
+          "name": "Christian Gonzalez",
+          "position": "CB",
+          "practice": "",
+          "status": "Questionable"
+        },
+        {
+          "injury": "Illness",
           "name": "TreVeyon Henderson",
           "position": "RB",
           "practice": "Did Not Participate In Practice",
@@ -20726,7 +20733,7 @@
           "name": "Dylan Parham",
           "position": "G",
           "practice": "Limited Participation in Practice",
-          "status": "Questionable"
+          "status": "Doubtful"
         },
         {
           "injury": "",
@@ -20825,6 +20832,13 @@
           "position": "WR",
           "practice": "Did Not Participate In Practice",
           "status": "Out"
+        },
+        {
+          "injury": "Illness",
+          "name": "Vernon Broughton",
+          "position": "DT",
+          "practice": "",
+          "status": "Questionable"
         },
         {
           "injury": "",
@@ -21422,24 +21436,24 @@
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Shoulder",
           "name": "Paulson Adebo",
           "position": "CB",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Out"
         },
         {
-          "injury": "",
+          "injury": "Concussion",
           "name": "Deonte Banks",
           "position": "CB",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Out"
         },
         {
           "injury": "",
           "name": "Chris Manhertz",
           "position": "TE",
-          "practice": "Limited Participation in Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
@@ -21450,18 +21464,18 @@
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Knee",
           "name": "Darnell Mooney",
           "position": "WR",
-          "practice": "Did Not Participate In Practice",
-          "status": ""
+          "practice": "Limited Participation in Practice",
+          "status": "Out"
         },
         {
-          "injury": "",
+          "injury": "Knee",
           "name": "Jon Runyan",
           "position": "G",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Out"
         },
         {
           "injury": "",
@@ -21474,50 +21488,57 @@
           "injury": "",
           "name": "Kayvon Thibodeaux",
           "position": "LB",
-          "practice": "Limited Participation in Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Knee",
           "name": "Devin Cochran",
           "position": "T",
           "practice": "Limited Participation in Practice",
-          "status": ""
+          "status": "Questionable"
         },
         {
-          "injury": "",
+          "injury": "Ankle",
           "name": "Thomas Harper",
           "position": "S",
-          "practice": "Full Participation in Practice",
-          "status": ""
+          "practice": "Did Not Participate In Practice",
+          "status": "Out"
         },
         {
-          "injury": "",
+          "injury": "Shoulder",
           "name": "Tyler Lacy",
           "position": "DE",
           "practice": "Limited Participation in Practice",
-          "status": ""
+          "status": "Questionable"
         },
         {
-          "injury": "",
+          "injury": "Achilles",
           "name": "Giovanni Manu",
           "position": "T",
           "practice": "Full Participation in Practice",
-          "status": ""
+          "status": "Out"
         },
         {
-          "injury": "",
+          "injury": "Knee",
           "name": "Blake Miller",
           "position": "T",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Out"
         },
         {
-          "injury": "",
+          "injury": "Illness",
+          "name": "Trevor Nowaske",
+          "position": "LB",
+          "practice": "Did Not Participate In Practice",
+          "status": "Questionable"
+        },
+        {
+          "injury": "Ankle",
           "name": "Isiah Pacheco",
           "position": "RB",
           "practice": "Limited Participation in Practice",
-          "status": ""
+          "status": "Questionable"
         },
         {
           "injury": "",
@@ -21527,11 +21548,11 @@
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Ribs",
           "name": "Amon-Ra St. Brown",
           "position": "WR",
           "practice": "Limited Participation in Practice",
-          "status": ""
+          "status": "Questionable"
         },
         {
           "injury": "",

@@ -1,6 +1,6 @@
 # Rowdy League Trades
 
-Updated 2026-12-26T22:07:33.459857+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 16.
+Updated 2026-12-27T06:05:46.939678+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 16.
 
 Player production includes bench points and continues after subsequent trades or drops. Each trade is a separate counterfactual: received minus sent over the same weeks. Repeated players can appear in multiple trades. This is a production leaderboard, not a complete dynasty-value ranking. Picks and FAAB remain listed but unvalued.
 
@@ -9,17 +9,17 @@ Player production includes bench points and continues after subsequent trades or
 | Rank | Manager | Team | Trade +/- | Scored | Total trades | Unvalued assets |
 |---:|---|---|---:|---:|---:|---|
 | 1 | TheRealNoodleMan | Gibbs of War | +258.46 | 8 | 8 | Yes |
-| 2 | RollnWithJesus | Breach & Touchdown | +187.88 | 6 | 6 | Yes |
+| 2 | RollnWithJesus | Breach & Touchdown | +198.88 | 6 | 6 | Yes |
 | 3 | oneyjb | Bower's Inside Story | +144.96 | 7 | 7 | Yes |
-| 4 | therealbulker | MidnightClub Rice Edition | +116.60 | 7 | 8 | Yes |
-| 5 | DiscipleJack | JEFFERSON'S CREED | +79.10 | 1 | 1 | No |
-| 6 | AfootCoronet56 | Suicide Squad (the game) | +65.14 | 6 | 6 | Yes |
-| 7 | krunky | Grand Theft Aubrey | +4.40 | 10 | 10 | Yes |
-| 8 | lfain20 | Mortal Kombat: DARTside | +0.20 | 5 | 5 | Yes |
-| 9 | SethLL | Red Dead Zachdemption | -109.18 | 7 | 7 | Yes |
-| 10 | Potatomain | The Lost Cause Fallacy | -238.84 | 6 | 6 | Yes |
-| 11 | Dawg2003 | The Windhelm Nords  | -245.62 | 7 | 7 | Yes |
-| 12 | JabneyTheKing | Josh Jacobs: Most Wanted | -263.10 | 11 | 12 | Yes |
+| 4 | therealbulker | MidnightClub Rice Edition | +135.40 | 7 | 8 | Yes |
+| 5 | DiscipleJack | JEFFERSON'S CREED | +88.00 | 1 | 1 | No |
+| 6 | AfootCoronet56 | Suicide Squad (the game) | +67.34 | 6 | 6 | Yes |
+| 7 | krunky | Grand Theft Aubrey | +1.70 | 10 | 10 | Yes |
+| 8 | lfain20 | Mortal Kombat: DARTside | -11.80 | 5 | 5 | Yes |
+| 9 | SethLL | Red Dead Zachdemption | -101.68 | 7 | 7 | Yes |
+| 10 | Potatomain | The Lost Cause Fallacy | -245.64 | 6 | 6 | Yes |
+| 11 | Dawg2003 | The Windhelm Nords  | -262.02 | 7 | 7 | Yes |
+| 12 | JabneyTheKing | Josh Jacobs: Most Wanted | -273.60 | 11 | 12 | Yes |
 
 ### Trade 1397438171741986816
 
@@ -37,8 +37,8 @@ First scoring week: **1**
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
 | TheRealNoodleMan / Gibbs of War | Rome Odunze (160.00), Ashton Jeanty (195.40), Davante Adams (87.00), Jake Ferguson (54.60) | Sam LaPorta (136.70), Makai Lemon (93.70), Terry McLaurin (38.50), De'Von Achane (21.10) | 497.00 | 290.00 | +207.00 | scored |
-| JabneyTheKing / Josh Jacobs: Most Wanted | Sam LaPorta (136.70), Terry McLaurin (38.50), De'Von Achane (21.10), Jaxon Smith-Njigba (327.46) | Kenyon Sadiq (84.20), Davante Adams (87.00), Ja'Marr Chase (227.70), Jake Ferguson (54.60), Chris Olave (192.40) | 523.76 | 645.90 | -122.14 | scored |
-| AfootCoronet56 / Suicide Squad (the game) | Makai Lemon (93.70), Kenyon Sadiq (84.20), Ja'Marr Chase (227.70), Chris Olave (192.40) | Rome Odunze (160.00), Ashton Jeanty (195.40), Jaxon Smith-Njigba (327.46) | 598.00 | 682.86 | -84.86 | scored |
+| JabneyTheKing / Josh Jacobs: Most Wanted | Sam LaPorta (136.70), Terry McLaurin (38.50), De'Von Achane (21.10), Jaxon Smith-Njigba (327.46) | Kenyon Sadiq (84.20), Davante Adams (87.00), Ja'Marr Chase (238.20), Jake Ferguson (54.60), Chris Olave (192.40) | 523.76 | 656.40 | -132.64 | scored |
+| AfootCoronet56 / Suicide Squad (the game) | Makai Lemon (93.70), Kenyon Sadiq (84.20), Ja'Marr Chase (238.20), Chris Olave (192.40) | Rome Odunze (160.00), Ashton Jeanty (195.40), Jaxon Smith-Njigba (327.46) | 608.50 | 682.86 | -74.36 | scored |
 
 JabneyTheKing picks received: 2027 round 4 (original roster 5). Value not included in points.
 
@@ -90,8 +90,8 @@ First scoring week: **4**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| AfootCoronet56 / Suicide Squad (the game) | Saquon Barkley (85.40), Jameson Williams (151.50) | Aaron Jones Sr. (109.30), Chris Olave (135.40) | 236.90 | 244.70 | -7.80 | scored |
-| Potatomain / The Lost Cause Fallacy | Aaron Jones Sr. (109.30), Chris Olave (135.40) | Saquon Barkley (85.40), Jameson Williams (151.50) | 244.70 | 236.90 | +7.80 | scored |
+| AfootCoronet56 / Suicide Squad (the game) | Saquon Barkley (85.40), Jameson Williams (151.50) | Aaron Jones Sr. (120.30), Chris Olave (135.40) | 236.90 | 255.70 | -18.80 | scored |
+| Potatomain / The Lost Cause Fallacy | Aaron Jones Sr. (120.30), Chris Olave (135.40) | Saquon Barkley (85.40), Jameson Williams (151.50) | 255.70 | 236.90 | +18.80 | scored |
 
 ### Trade 1410837390251110400
 
@@ -143,8 +143,8 @@ First scoring week: **5**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| Potatomain / The Lost Cause Fallacy | Jaylen Warren (116.20), Puka Nacua (105.50) | Aaron Jones Sr. (94.50), Jaxon Smith-Njigba (226.80) | 221.70 | 321.30 | -99.60 | scored |
-| RollnWithJesus / Breach & Touchdown | Aaron Jones Sr. (94.50), Jaxon Smith-Njigba (226.80) | Jaylen Warren (116.20), Puka Nacua (105.50) | 321.30 | 221.70 | +99.60 | scored |
+| Potatomain / The Lost Cause Fallacy | Jaylen Warren (116.20), Puka Nacua (105.50) | Aaron Jones Sr. (105.50), Jaxon Smith-Njigba (226.80) | 221.70 | 332.30 | -110.60 | scored |
+| RollnWithJesus / Breach & Touchdown | Aaron Jones Sr. (105.50), Jaxon Smith-Njigba (226.80) | Jaylen Warren (116.20), Puka Nacua (105.50) | 332.30 | 221.70 | +110.60 | scored |
 
 ### Trade 1413594244643360768
 
@@ -152,8 +152,8 @@ First scoring week: **5**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| JabneyTheKing / Josh Jacobs: Most Wanted | Ashton Jeanty (131.00), Justin Jefferson (136.40), Jake Ferguson (13.40) | James Cook III (197.40), Chris Olave (119.80) | 280.80 | 317.20 | -36.40 | scored |
-| Dawg2003 / The Windhelm Nords  | James Cook III (197.40), Chris Olave (119.80) | Ashton Jeanty (131.00), Justin Jefferson (136.40), Jake Ferguson (13.40) | 317.20 | 280.80 | +36.40 | scored |
+| JabneyTheKing / Josh Jacobs: Most Wanted | Ashton Jeanty (131.00), Justin Jefferson (145.30), Jake Ferguson (13.40) | James Cook III (197.40), Chris Olave (119.80) | 289.70 | 317.20 | -27.50 | scored |
+| Dawg2003 / The Windhelm Nords  | James Cook III (197.40), Chris Olave (119.80) | Ashton Jeanty (131.00), Justin Jefferson (145.30), Jake Ferguson (13.40) | 317.20 | 289.70 | +27.50 | scored |
 
 ### Trade 1413558535094050816
 
@@ -170,8 +170,8 @@ First scoring week: **5**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| JabneyTheKing / Josh Jacobs: Most Wanted | Ja'Marr Chase (178.00) | Josh Allen (252.76), Terry McLaurin (13.40) | 178.00 | 266.16 | -88.16 | scored |
-| AfootCoronet56 / Suicide Squad (the game) | Josh Allen (252.76), Terry McLaurin (13.40) | Ja'Marr Chase (178.00) | 266.16 | 178.00 | +88.16 | scored |
+| JabneyTheKing / Josh Jacobs: Most Wanted | Ja'Marr Chase (188.50) | Josh Allen (252.76), Terry McLaurin (13.40) | 188.50 | 266.16 | -77.66 | scored |
+| AfootCoronet56 / Suicide Squad (the game) | Josh Allen (252.76), Terry McLaurin (13.40) | Ja'Marr Chase (188.50) | 266.16 | 188.50 | +77.66 | scored |
 
 ### Trade 1414473604535480320
 
@@ -222,8 +222,8 @@ First scoring week: **6**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| krunky / Grand Theft Aubrey | Stefon Diggs (86.40), D'Andre Swift (143.60) | Ollie Gordon II (71.20), DJ Moore (119.50), Kendre Miller (14.10) | 230.00 | 204.80 | +25.20 | scored |
-| RollnWithJesus / Breach & Touchdown | Ollie Gordon II (71.20), DJ Moore (119.50), Kendre Miller (14.10) | Stefon Diggs (86.40), D'Andre Swift (143.60) | 204.80 | 230.00 | -25.20 | scored |
+| krunky / Grand Theft Aubrey | Stefon Diggs (87.60), D'Andre Swift (143.60) | Ollie Gordon II (71.20), DJ Moore (119.50), Kendre Miller (14.10) | 231.20 | 204.80 | +26.40 | scored |
+| RollnWithJesus / Breach & Touchdown | Ollie Gordon II (71.20), DJ Moore (119.50), Kendre Miller (14.10) | Stefon Diggs (87.60), D'Andre Swift (143.60) | 204.80 | 231.20 | -26.40 | scored |
 
 krunky picks received: 2028 round 16 (original roster 11). Value not included in points.
 
@@ -256,8 +256,8 @@ First scoring week: **7**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| JabneyTheKing / Josh Jacobs: Most Wanted | Lamar Jackson (0.00), A.J. Brown (10.00), CeeDee Lamb (139.50) | Ashton Jeanty (108.00), Justin Jefferson (120.60) | 149.50 | 228.60 | -79.10 | scored |
-| DiscipleJack / JEFFERSON'S CREED | Ashton Jeanty (108.00), Justin Jefferson (120.60) | Lamar Jackson (0.00), A.J. Brown (10.00), CeeDee Lamb (139.50) | 228.60 | 149.50 | +79.10 | scored |
+| JabneyTheKing / Josh Jacobs: Most Wanted | Lamar Jackson (0.00), A.J. Brown (10.00), CeeDee Lamb (139.50) | Ashton Jeanty (108.00), Justin Jefferson (129.50) | 149.50 | 237.50 | -88.00 | scored |
+| DiscipleJack / JEFFERSON'S CREED | Ashton Jeanty (108.00), Justin Jefferson (129.50) | Lamar Jackson (0.00), A.J. Brown (10.00), CeeDee Lamb (139.50) | 237.50 | 149.50 | +88.00 | scored |
 
 ### Trade 1418036980532432896
 
@@ -299,8 +299,8 @@ First scoring week: **7**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| krunky / Grand Theft Aubrey | Kenyon Sadiq (43.10) | Rachaad White (34.10) | 43.10 | 34.10 | +9.00 | scored |
-| AfootCoronet56 / Suicide Squad (the game) | Rachaad White (34.10) | Kenyon Sadiq (43.10) | 34.10 | 43.10 | -9.00 | scored |
+| krunky / Grand Theft Aubrey | Kenyon Sadiq (43.10) | Rachaad White (36.80) | 43.10 | 36.80 | +6.30 | scored |
+| AfootCoronet56 / Suicide Squad (the game) | Rachaad White (36.80) | Kenyon Sadiq (43.10) | 36.80 | 43.10 | -6.30 | scored |
 
 krunky picks received: 2027 round 16 (original roster 5). Value not included in points.
 
@@ -316,8 +316,8 @@ First scoring week: **7**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| lfain20 / Mortal Kombat: DARTside | Cam Little (93.00), Omarion Hampton (79.30) | Evan McPherson (79.00), Chase Brown (100.20) | 172.30 | 179.20 | -6.90 | scored |
-| therealbulker / MidnightClub Rice Edition | Evan McPherson (79.00), Chase Brown (100.20) | Cam Little (93.00), Omarion Hampton (79.30) | 179.20 | 172.30 | +6.90 | scored |
+| lfain20 / Mortal Kombat: DARTside | Cam Little (93.00), Omarion Hampton (79.30) | Evan McPherson (91.00), Chase Brown (100.20) | 172.30 | 191.20 | -18.90 | scored |
+| therealbulker / MidnightClub Rice Edition | Evan McPherson (91.00), Chase Brown (100.20) | Cam Little (93.00), Omarion Hampton (79.30) | 191.20 | 172.30 | +18.90 | scored |
 
 lfain20 picks received: 2027 round 3 (original roster 7). Value not included in points.
 
@@ -333,8 +333,8 @@ First scoring week: **7**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| Potatomain / The Lost Cause Fallacy | Christian Watson (122.56) | Tee Higgins (119.10), Jaylen Warren (73.60) | 122.56 | 192.70 | -70.14 | scored |
-| therealbulker / MidnightClub Rice Edition | Tee Higgins (119.10), Jaylen Warren (73.60) | Christian Watson (122.56) | 192.70 | 122.56 | +70.14 | scored |
+| Potatomain / The Lost Cause Fallacy | Christian Watson (122.56) | Tee Higgins (125.90), Jaylen Warren (73.60) | 122.56 | 199.50 | -76.94 | scored |
+| therealbulker / MidnightClub Rice Edition | Tee Higgins (125.90), Jaylen Warren (73.60) | Christian Watson (122.56) | 199.50 | 122.56 | +76.94 | scored |
 
 Potatomain picks received: 2027 round 12 (original roster 7), 2027 round 5 (original roster 7). Value not included in points.
 
@@ -350,8 +350,8 @@ First scoring week: **7**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| therealbulker / MidnightClub Rice Edition | Jordan Mason (62.40) | Colby Parkinson (57.40) | 62.40 | 57.40 | +5.00 | scored |
-| Dawg2003 / The Windhelm Nords  | Colby Parkinson (57.40) | Jordan Mason (62.40) | 57.40 | 62.40 | -5.00 | scored |
+| therealbulker / MidnightClub Rice Edition | Jordan Mason (69.90) | Colby Parkinson (57.40) | 69.90 | 57.40 | +12.50 | scored |
+| Dawg2003 / The Windhelm Nords  | Colby Parkinson (57.40) | Jordan Mason (69.90) | 57.40 | 69.90 | -12.50 | scored |
 
 therealbulker picks received: 2027 round 11 (original roster 9). Value not included in points.
 
@@ -465,8 +465,8 @@ First scoring week: **11**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| therealbulker / MidnightClub Rice Edition | Bijan Robinson (60.40) | Jordan Mason (42.50) | 60.40 | 42.50 | +17.90 | scored |
-| SethLL / Red Dead Zachdemption | Jordan Mason (42.50) | Bijan Robinson (60.40) | 42.50 | 60.40 | -17.90 | scored |
+| therealbulker / MidnightClub Rice Edition | Bijan Robinson (60.40) | Jordan Mason (50.00) | 60.40 | 50.00 | +10.40 | scored |
+| SethLL / Red Dead Zachdemption | Jordan Mason (50.00) | Bijan Robinson (60.40) | 50.00 | 60.40 | -10.40 | scored |
 
 therealbulker picks received: 2027 round 4 (original roster 10). Value not included in points.
 
@@ -482,8 +482,8 @@ First scoring week: **11**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| JabneyTheKing / Josh Jacobs: Most Wanted | — | Ja'Marr Chase (65.90) | 0.00 | 65.90 | -65.90 | scored |
-| AfootCoronet56 / Suicide Squad (the game) | Ja'Marr Chase (65.90) | — | 65.90 | 0.00 | +65.90 | scored |
+| JabneyTheKing / Josh Jacobs: Most Wanted | — | Ja'Marr Chase (76.40) | 0.00 | 76.40 | -76.40 | scored |
+| AfootCoronet56 / Suicide Squad (the game) | Ja'Marr Chase (76.40) | — | 76.40 | 0.00 | +76.40 | scored |
 
 JabneyTheKing picks received: 2027 round 1 (original roster 5). Value not included in points.
 
@@ -529,8 +529,8 @@ First scoring week: **11**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| krunky / Grand Theft Aubrey | Jaxon Smith-Njigba (103.80) | Stefon Diggs (37.80), Parker Washington (20.10) | 103.80 | 57.90 | +45.90 | scored |
-| RollnWithJesus / Breach & Touchdown | Stefon Diggs (37.80), Parker Washington (20.10) | Jaxon Smith-Njigba (103.80) | 57.90 | 103.80 | -45.90 | scored |
+| krunky / Grand Theft Aubrey | Jaxon Smith-Njigba (103.80) | Stefon Diggs (39.00), Parker Washington (20.10) | 103.80 | 59.10 | +44.70 | scored |
+| RollnWithJesus / Breach & Touchdown | Stefon Diggs (39.00), Parker Washington (20.10) | Jaxon Smith-Njigba (103.80) | 59.10 | 103.80 | -44.70 | scored |
 
 krunky picks received: 2027 round 16 (original roster 11). Value not included in points.
 

@@ -1,6 +1,6 @@
 # Rowdy League Trades
 
-Updated 2026-12-26T22:07:33.459857+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 16.
+Updated 2026-12-27T06:05:46.939678+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 16.
 
 Player production includes bench points and continues after subsequent trades or drops. Each trade is a separate counterfactual: received minus sent over the same weeks. Repeated players can appear in multiple trades. This is a production leaderboard, not a complete dynasty-value ranking. Picks and FAAB remain listed but unvalued.
 
@@ -48,7 +48,7 @@ First scoring week: **6**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| krunky / Grand Theft Aubrey | Stefon Diggs (86.40), D'Andre Swift (143.60) | Ollie Gordon II (71.20), DJ Moore (119.50), Kendre Miller (14.10) | 230.00 | 204.80 | +25.20 | scored |
+| krunky / Grand Theft Aubrey | Stefon Diggs (87.60), D'Andre Swift (143.60) | Ollie Gordon II (71.20), DJ Moore (119.50), Kendre Miller (14.10) | 231.20 | 204.80 | +26.40 | scored |
 
 krunky picks received: 2028 round 16 (original roster 11). Value not included in points.
 
@@ -60,7 +60,7 @@ First scoring week: **7**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| krunky / Grand Theft Aubrey | Kenyon Sadiq (43.10) | Rachaad White (34.10) | 43.10 | 34.10 | +9.00 | scored |
+| krunky / Grand Theft Aubrey | Kenyon Sadiq (43.10) | Rachaad White (36.80) | 43.10 | 36.80 | +6.30 | scored |
 
 krunky picks received: 2027 round 16 (original roster 5). Value not included in points.
 
@@ -94,7 +94,7 @@ First scoring week: **11**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| krunky / Grand Theft Aubrey | Jaxon Smith-Njigba (103.80) | Stefon Diggs (37.80), Parker Washington (20.10) | 103.80 | 57.90 | +45.90 | scored |
+| krunky / Grand Theft Aubrey | Jaxon Smith-Njigba (103.80) | Stefon Diggs (39.00), Parker Washington (20.10) | 103.80 | 59.10 | +44.70 | scored |
 
 krunky picks received: 2027 round 16 (original roster 11). Value not included in points.
 
