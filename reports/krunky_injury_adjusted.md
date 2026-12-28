@@ -1,6 +1,6 @@
 # Krunky — Injury-Adjusted Team Impact
 
-Updated 2026-12-27T22:30:45.584359+00:00; through Week 16.
+Updated 2026-12-28T07:01:21.148004+00:00; through Week 16.
 ## Temporary waiver coverage
 
 Use rostered players with recorded game participation first. Fill remaining legal slots with a temporary waiver estimate: the mean of the five highest-scoring available players at that position that week (fewer if fewer exist). Availability is reconstructed from the draft and completed league transactions: unowned at the first NFL game's calendar-day start, clear of the league's drop-to-waiver delay, and not acquired by any team during that NFL week. Exclude players already in the hypothetical roster. Multiple replacement slots use distinct candidates from that sample, each valued at the sample mean; a sample player cannot cover two slots. Use actual league scoring, not top-12/24 starter averages. Replacements do not persist to future weeks or count as real transactions. This is a hindsight, optimistic pickup assumption, not guaranteed claim success or a forecast. Nonparticipation can reflect injury, bye or another absence; no injury diagnosis is inferred. No auto-upgrade for a participating starter who scored poorly. Partial weeks get no replacement estimates until complete. All roster scenarios use this same rule. No cap/FAAB constraints or changes to other managers' choices are simulated.
@@ -16,9 +16,9 @@ Wire impact = wire-only minus draft. Trade impact = all-moves minus wire-only, i
 
 | Metric | Actual | Injury-adjusted estimate | Adjustment |
 |---|---:|---:|---:|
-| Trade Impact | +70.30 | +70.30 | +0.00 |
-| Wire Impact | +19.97 | +19.97 | +0.00 |
-| Total Impact | +90.27 | +90.27 | +0.00 |
+| Trade Impact | +83.70 | +83.70 | +0.00 |
+| Wire Impact | +14.97 | +14.97 | +0.00 |
+| Total Impact | +98.67 | +98.67 | +0.00 |
 
 ## Estimated absences
 
@@ -59,29 +59,30 @@ These are not classified as injuries; they may be healthy scratches or other abs
 - Week 11: Kendre Miller.
 - Week 11: Jayden Higgins.
 - Week 12: Kyler Murray.
+- Week 12: Brandon Aiyuk.
 - Week 12: Jayden Higgins.
 - Week 12: James Conner.
-- Week 12: Brandon Aiyuk.
 - Week 12: Kendre Miller.
 - Week 13: Kyler Murray.
+- Week 13: Brandon Aiyuk.
 - Week 13: Jayden Higgins.
 - Week 13: James Conner.
-- Week 13: Brandon Aiyuk.
 - Week 14: Kyler Murray.
-- Week 14: Jayden Higgins.
 - Week 14: Brandon Aiyuk.
+- Week 14: Jayden Higgins.
 - Week 15: Kyler Murray.
-- Week 15: Jayden Higgins.
-- Week 15: Ollie Gordon II.
-- Week 15: James Conner.
-- Week 15: Brandon Aiyuk.
 - Week 15: Wan'Dale Robinson.
+- Week 15: Brandon Aiyuk.
+- Week 15: Jayden Higgins.
+- Week 15: James Conner.
+- Week 15: Ollie Gordon II.
 - Week 15: Kendre Miller.
 - Week 16: Kyler Murray.
+- Week 16: Wan'Dale Robinson.
+- Week 16: Brandon Aiyuk.
 - Week 16: Jayden Higgins.
 - Week 16: James Conner.
-- Week 16: Brandon Aiyuk.
-- Week 16: Wan'Dale Robinson.
+- Week 16: Kendre Miller.
 
 ## Weekly impact
 
@@ -102,7 +103,7 @@ These are not classified as injuries; they may be healthy scratches or other abs
 | 13 | -6.70 | -6.70 | -22.80 | -22.80 |
 | 14 | +20.02 | +20.02 | +32.72 | +32.72 |
 | 15 | -0.80 | -0.80 | +6.40 | +6.40 |
-| 16 | -12.90 | -12.90 | +18.82 | +18.82 |
+| 16 | +0.50 | +0.50 | +27.22 | +27.22 |
 
 ## Week 1 adjusted optimal lineups
 
@@ -335,13 +336,13 @@ These are not classified as injuries; they may be healthy scratches or other abs
 |---|---|---:|---|---:|
 | QB | Anthony Richardson Sr. | 20.42 | Anthony Richardson Sr. | 20.42 |
 | RB | Ollie Gordon II | 14.30 | Jonathan Taylor | 13.00 |
-| RB | Jonathan Taylor | 13.00 | Kenneth Walker III | 2.20 |
+| RB | Jonathan Taylor | 13.00 | Kenneth Walker III | 15.60 |
 | WR | Emeka Egbuka | 18.90 | Jalen Coker | 12.30 |
 | WR | Omar Cooper Jr. | 14.20 | Jaxon Smith-Njigba | 22.70 |
-| TE | Travis Kelce | 8.80 | Travis Kelce | 8.80 |
+| TE | Travis Kelce | 12.00 | Travis Kelce | 12.00 |
 | FLEX | Denzel Boston | 16.40 | Colston Loveland | 5.20 |
 | FLEX | DJ Moore | 12.50 | D'Andre Swift | 21.00 |
-| K | Matt Gay | 7.00 | Matt Gay | 7.00 |
+| K | Matt Gay | 10.00 | Matt Gay | 10.00 |
 | DEF | Tampa Bay Buccaneers | 10.00 | Tampa Bay Buccaneers | 10.00 |
 
 ## Source health

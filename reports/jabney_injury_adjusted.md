@@ -1,6 +1,6 @@
 # Jabney — Injury-Adjusted Team Impact
 
-Updated 2026-12-27T22:30:45.584359+00:00; through Week 16.
+Updated 2026-12-28T07:01:21.148004+00:00; through Week 16.
 ## Temporary waiver coverage
 
 Use rostered players with recorded game participation first. Fill remaining legal slots with a temporary waiver estimate: the mean of the five highest-scoring available players at that position that week (fewer if fewer exist). Availability is reconstructed from the draft and completed league transactions: unowned at the first NFL game's calendar-day start, clear of the league's drop-to-waiver delay, and not acquired by any team during that NFL week. Exclude players already in the hypothetical roster. Multiple replacement slots use distinct candidates from that sample, each valued at the sample mean; a sample player cannot cover two slots. Use actual league scoring, not top-12/24 starter averages. Replacements do not persist to future weeks or count as real transactions. This is a hindsight, optimistic pickup assumption, not guaranteed claim success or a forecast. Nonparticipation can reflect injury, bye or another absence; no injury diagnosis is inferred. No auto-upgrade for a participating starter who scored poorly. Partial weeks get no replacement estimates until complete. All roster scenarios use this same rule. No cap/FAAB constraints or changes to other managers' choices are simulated.
@@ -16,9 +16,9 @@ Wire impact = wire-only minus draft. Trade impact = all-moves minus wire-only, i
 
 | Metric | Actual | Injury-adjusted estimate | Adjustment |
 |---|---:|---:|---:|
-| Trade Impact | -89.40 | -17.20 | +72.20 |
-| Wire Impact | +156.52 | +166.56 | +10.04 |
-| Total Impact | +67.12 | +149.36 | +82.24 |
+| Trade Impact | -90.00 | -17.80 | +72.20 |
+| Wire Impact | +162.32 | +172.36 | +10.04 |
+| Total Impact | +72.32 | +154.56 | +82.24 |
 
 ## Estimated absences
 
@@ -74,12 +74,12 @@ These are not classified as injuries; they may be healthy scratches or other abs
 - Week 2: Zach Charbonnet.
 - Week 2: Josh Jacobs.
 - Week 3: Zach Charbonnet.
-- Week 3: Omar Cooper Jr..
 - Week 3: Josh Jacobs.
-- Week 4: Omar Cooper Jr..
+- Week 3: Omar Cooper Jr..
 - Week 4: Josh Jacobs.
-- Week 5: Omar Cooper Jr..
+- Week 4: Omar Cooper Jr..
 - Week 5: Josh Jacobs.
+- Week 5: Omar Cooper Jr..
 - Week 6: Josh Jacobs.
 - Week 9: De'Von Achane.
 - Week 9: Travis Etienne Jr..
@@ -92,19 +92,19 @@ These are not classified as injuries; they may be healthy scratches or other abs
 - Week 13: Daniel Jones.
 - Week 14: De'Von Achane.
 - Week 14: Davante Adams.
+- Week 14: Daniel Jones.
 - Week 14: Tyler Loop.
 - Week 14: Joe Mixon.
-- Week 14: Daniel Jones.
 - Week 15: De'Von Achane.
 - Week 15: Davante Adams.
-- Week 15: Lamar Jackson.
-- Week 15: Puka Nacua.
-- Week 15: Joe Mixon.
 - Week 15: Daniel Jones.
+- Week 15: Puka Nacua.
+- Week 15: Lamar Jackson.
+- Week 15: Joe Mixon.
 - Week 16: De'Von Achane.
-- Week 16: Lamar Jackson.
 - Week 16: Puka Nacua.
 - Week 16: A.J. Brown.
+- Week 16: Lamar Jackson.
 
 ## Weekly impact
 
@@ -125,7 +125,7 @@ These are not classified as injuries; they may be healthy scratches or other abs
 | 13 | -30.00 | -11.97 | -18.28 | -0.25 |
 | 14 | -44.10 | -18.89 | -44.70 | -21.99 |
 | 15 | -24.36 | -24.36 | -8.76 | -12.76 |
-| 16 | -17.40 | -17.40 | -5.90 | -5.90 |
+| 16 | -18.00 | -18.00 | -0.70 | -0.70 |
 
 ## Week 1 adjusted optimal lineups
 
@@ -359,10 +359,10 @@ These are not classified as injuries; they may be healthy scratches or other abs
 | QB | Josh Allen | 26.14 | Kirk Cousins | 14.34 |
 | RB | Braelon Allen | 19.50 | Braelon Allen | 19.50 |
 | RB | Josh Jacobs | 4.60 | Breece Hall | 7.00 |
-| WR | Keenan Allen | 5.60 | Germie Bernard | 6.80 |
+| WR | Keenan Allen | 11.40 | Germie Bernard | 6.80 |
 | WR | Ja'Marr Chase | 11.50 | Antonio Williams | 18.80 |
 | TE | Kenyon Sadiq | 7.00 | Harold Fannin Jr. | 10.90 |
-| FLEX | Antonio Williams | 18.80 | Travis Etienne Jr. | 6.20 |
+| FLEX | Antonio Williams | 18.80 | Keenan Allen | 11.40 |
 | FLEX | Chris Olave | 15.40 | Kyren Williams | 7.60 |
 | K | Spencer Shrader | 4.00 | Spencer Shrader | 4.00 |
 | DEF | Houston Texans | 9.00 | Houston Texans | 9.00 |

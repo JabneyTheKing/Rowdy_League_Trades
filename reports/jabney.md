@@ -1,6 +1,6 @@
 # Rowdy League Trades
 
-Updated 2026-12-27T22:30:45.584359+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 16.
+Updated 2026-12-28T07:01:21.148004+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 16.
 
 Player production includes bench points and continues after subsequent trades or drops. Each trade is a separate counterfactual: received minus sent over the same weeks. Repeated players can appear in multiple trades. This is a production leaderboard, not a complete dynasty-value ranking. Picks and FAAB remain listed but unvalued.
 
@@ -34,7 +34,7 @@ First scoring week: **5**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| JabneyTheKing / Josh Jacobs: Most Wanted | Ashton Jeanty (148.10), Justin Jefferson (145.30), Jake Ferguson (13.40) | James Cook III (197.40), Chris Olave (135.20) | 306.80 | 332.60 | -25.80 | scored |
+| JabneyTheKing / Josh Jacobs: Most Wanted | Ashton Jeanty (153.70), Justin Jefferson (145.30), Jake Ferguson (13.40) | James Cook III (197.40), Chris Olave (135.20) | 312.40 | 332.60 | -20.20 | scored |
 
 ### Trade 1413998894823612416
 
@@ -82,7 +82,7 @@ First scoring week: **7**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| JabneyTheKing / Josh Jacobs: Most Wanted | Lamar Jackson (0.00), A.J. Brown (10.00), CeeDee Lamb (139.50) | Ashton Jeanty (125.10), Justin Jefferson (129.50) | 149.50 | 254.60 | -105.10 | scored |
+| JabneyTheKing / Josh Jacobs: Most Wanted | Lamar Jackson (0.00), A.J. Brown (10.00), CeeDee Lamb (148.70) | Ashton Jeanty (130.70), Justin Jefferson (129.50) | 158.70 | 260.20 | -101.50 | scored |
 
 ### Trade 1418724092504236032
 
@@ -124,7 +124,7 @@ First scoring week: **11**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| JabneyTheKing / Josh Jacobs: Most Wanted | Germie Bernard (32.60) | CeeDee Lamb (63.10) | 32.60 | 63.10 | -30.50 | scored |
+| JabneyTheKing / Josh Jacobs: Most Wanted | Germie Bernard (32.60) | CeeDee Lamb (72.30) | 32.60 | 72.30 | -39.70 | scored |
 
 JabneyTheKing picks received: 2027 round 3 (original roster 12). Value not included in points.
 

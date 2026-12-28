@@ -1,6 +1,6 @@
 # Krunky — Team Impact
 
-Updated 2026-12-27T22:30:45.584359+00:00. Through Week 16 (PARTIAL).
+Updated 2026-12-28T07:01:21.148004+00:00. Through Week 16 (PARTIAL).
 ## Temporary waiver coverage
 
 Use rostered players with recorded game participation first. Fill remaining legal slots with a temporary waiver estimate: the mean of the five highest-scoring available players at that position that week (fewer if fewer exist). Availability is reconstructed from the draft and completed league transactions: unowned at the first NFL game's calendar-day start, clear of the league's drop-to-waiver delay, and not acquired by any team during that NFL week. Exclude players already in the hypothetical roster. Multiple replacement slots use distinct candidates from that sample, each valued at the sample mean; a sample player cannot cover two slots. Use actual league scoring, not top-12/24 starter averages. Replacements do not persist to future weeks or count as real transactions. This is a hindsight, optimistic pickup assumption, not guaranteed claim success or a forecast. Nonparticipation can reflect injury, bye or another absence; no injury diagnosis is inferred. No auto-upgrade for a participating starter who scored poorly. Partial weeks get no replacement estimates until complete. All roster scenarios use this same rule. No cap/FAAB constraints or changes to other managers' choices are simulated.
@@ -14,18 +14,18 @@ Each week optimizes the legal starting lineup for four roster scenarios, using t
 
 | Scenario | Cumulative optimal points |
 |---|---:|
-| Original draft | 2214.53 |
-| Draft + trades only | 2363.97 |
-| Draft + waiver / FA moves only | 2234.50 |
-| All moves (weekly team) | 2304.80 |
+| Original draft | 2225.73 |
+| Draft + trades only | 2378.47 |
+| Draft + waiver / FA moves only | 2240.70 |
+| All moves (weekly team) | 2324.40 |
 
 | Attribution | Improvement |
 |---|---:|
-| Waiver / FA baseline impact | +19.97 |
-| Trade impact with wire moves held fixed | +70.30 |
-| **Total improvement** | **+90.27** |
-| Trades-only effect (reference, not additive) | +149.44 |
-| Trade / wire interaction (included in trade impact) | -79.14 |
+| Waiver / FA baseline impact | +14.97 |
+| Trade impact with wire moves held fixed | +83.70 |
+| **Total improvement** | **+98.67** |
+| Trades-only effect (reference, not additive) | +152.74 |
+| Trade / wire interaction (included in trade impact) | -69.04 |
 
 | Week | Draft | Trades only | Wire only | All moves | Wire impact | Trade impact | Total gain |
 |---:|---:|---:|---:|---:|---:|---:|---:|
@@ -44,7 +44,7 @@ Each week optimizes the legal starting lineup for four roster scenarios, using t
 | 13 | 105.76 | 103.56 | 89.66 | 82.96 | -16.10 | -6.70 | -22.80 |
 | 14 | 156.18 | 177.88 | 168.88 | 188.90 | 12.70 | 20.02 | 32.72 |
 | 15 | 141.04 | 148.14 | 148.24 | 147.44 | 7.20 | -0.80 | 6.40 |
-| 16 | 103.80 | 115.30 | 135.52 | 122.62 | 31.72 | -12.90 | 18.82 |
+| 16 | 115.00 | 129.80 | 141.72 | 142.22 | 26.72 | 0.50 | 27.22 |
 
 ## Current roster inventory
 
@@ -270,11 +270,11 @@ Replaying completed eligible moves from the draft matches this live roster.
 |---|---|---:|---|---:|
 | QB | Anthony Richardson Sr. | 20.42 | Anthony Richardson Sr. | 20.42 |
 | RB | Ollie Gordon II | 14.30 | Jonathan Taylor | 13.00 |
-| RB | Jonathan Taylor | 13.00 | Kenneth Walker III | 2.20 |
+| RB | Jonathan Taylor | 13.00 | Kenneth Walker III | 15.60 |
 | WR | Emeka Egbuka | 18.90 | Jalen Coker | 12.30 |
 | WR | Omar Cooper Jr. | 14.20 | Jaxon Smith-Njigba | 22.70 |
-| TE | Travis Kelce | 8.80 | Travis Kelce | 8.80 |
+| TE | Travis Kelce | 12.00 | Travis Kelce | 12.00 |
 | FLEX | Denzel Boston | 16.40 | Colston Loveland | 5.20 |
 | FLEX | DJ Moore | 12.50 | D'Andre Swift | 21.00 |
-| K | Matt Gay | 7.00 | Matt Gay | 7.00 |
+| K | Matt Gay | 10.00 | Matt Gay | 10.00 |
 | DEF | Tampa Bay Buccaneers | 10.00 | Tampa Bay Buccaneers | 10.00 |

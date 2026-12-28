@@ -1,6 +1,6 @@
 # Rowdy League Trades
 
-Updated 2026-12-27T22:30:45.584359+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 16.
+Updated 2026-12-28T07:01:21.148004+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 16.
 
 Player production includes bench points and continues after subsequent trades or drops. Each trade is a separate counterfactual: received minus sent over the same weeks. Repeated players can appear in multiple trades. This is a production leaderboard, not a complete dynasty-value ranking. Picks and FAAB remain listed but unvalued.
 
@@ -12,7 +12,7 @@ First scoring week: **1**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| krunky / Grand Theft Aubrey | Brian Thomas Jr. (44.10), Kenneth Walker III (236.40) | Emeka Egbuka (118.80), Rhamondre Stevenson (181.60) | 280.50 | 300.40 | -19.90 | scored |
+| krunky / Grand Theft Aubrey | Brian Thomas Jr. (47.10), Kenneth Walker III (249.80) | Emeka Egbuka (118.80), Rhamondre Stevenson (181.60) | 296.90 | 300.40 | -3.50 | scored |
 
 ### Trade 1408228309090742272
 
@@ -20,7 +20,7 @@ First scoring week: **3**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| krunky / Grand Theft Aubrey | Marvin Harrison Jr. (85.00) | Brian Thomas Jr. (33.10) | 85.00 | 33.10 | +51.90 | scored |
+| krunky / Grand Theft Aubrey | Marvin Harrison Jr. (85.00) | Brian Thomas Jr. (36.10) | 85.00 | 36.10 | +48.90 | scored |
 
 ### Trade 1410837390251110400
 
@@ -94,7 +94,7 @@ First scoring week: **11**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| krunky / Grand Theft Aubrey | Jaxon Smith-Njigba (103.80) | Stefon Diggs (39.00), Parker Washington (20.10) | 103.80 | 59.10 | +44.70 | scored |
+| krunky / Grand Theft Aubrey | Jaxon Smith-Njigba (103.80) | Stefon Diggs (39.00), Parker Washington (21.00) | 103.80 | 60.00 | +43.80 | scored |
 
 krunky picks received: 2027 round 16 (original roster 11). Value not included in points.
 
