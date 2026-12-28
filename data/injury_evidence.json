@@ -2875,7 +2875,7 @@
     },
     "2026-12": {
       "complete": false,
-      "fetched_at": "2026-12-28T07:01:46.135446+00:00",
+      "fetched_at": "2026-12-28T22:47:01.701217+00:00",
       "rows": [
         {
           "date": "2026-12-01",
@@ -3499,6 +3499,20 @@
           "name": "Sean Murphy-Bunting",
           "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAVAAAAAAAOtLw=",
           "team": "PIT"
+        },
+        {
+          "date": "2026-12-28",
+          "description": "Reserve/Injured",
+          "name": "John Jenkins",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAVAAAAAAAOtLw=",
+          "team": "BAL"
+        },
+        {
+          "date": "2026-12-28",
+          "description": "Reserve/Injured",
+          "name": "Jordan Meredith",
+          "source": "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAVAAAAAAAOtLw=",
+          "team": "NYJ"
         }
       ],
       "sources": [
@@ -3518,12 +3532,13 @@
         "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAARAAAAAAAOs0Q=",
         "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAATAAAAAAAOs78=",
         "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAATAAAAAAAOs8M=",
+        "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAVAAAAAAAOtKw=",
         "https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAVAAAAAAAOtLw="
       ]
     }
   },
   "season": "2026",
-  "updated_at": "2026-12-28T07:01:46.135723+00:00",
+  "updated_at": "2026-12-28T22:47:01.701528+00:00",
   "weekly": {
     "1": {
       "complete": true,
@@ -19158,7 +19173,7 @@
     },
     "16": {
       "complete": false,
-      "fetched_at": "2026-12-28T07:01:45.126669+00:00",
+      "fetched_at": "2026-12-28T22:46:59.532662+00:00",
       "rows": [
         {
           "injury": "",

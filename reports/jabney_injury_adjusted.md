@@ -1,6 +1,6 @@
 # Jabney — Injury-Adjusted Team Impact
 
-Updated 2026-12-28T07:01:21.148004+00:00; through Week 16.
+Updated 2026-12-28T22:46:35.385299+00:00; through Week 16.
 ## Temporary waiver coverage
 
 Use rostered players with recorded game participation first. Fill remaining legal slots with a temporary waiver estimate: the mean of the five highest-scoring available players at that position that week (fewer if fewer exist). Availability is reconstructed from the draft and completed league transactions: unowned at the first NFL game's calendar-day start, clear of the league's drop-to-waiver delay, and not acquired by any team during that NFL week. Exclude players already in the hypothetical roster. Multiple replacement slots use distinct candidates from that sample, each valued at the sample mean; a sample player cannot cover two slots. Use actual league scoring, not top-12/24 starter averages. Replacements do not persist to future weeks or count as real transactions. This is a hindsight, optimistic pickup assumption, not guaranteed claim success or a forecast. Nonparticipation can reflect injury, bye or another absence; no injury diagnosis is inferred. No auto-upgrade for a participating starter who scored poorly. Partial weeks get no replacement estimates until complete. All roster scenarios use this same rule. No cap/FAAB constraints or changes to other managers' choices are simulated.
@@ -87,24 +87,24 @@ These are not classified as injuries; they may be healthy scratches or other abs
 - Week 11: De'Von Achane.
 - Week 12: De'Von Achane.
 - Week 12: Davante Adams.
+- Week 13: Daniel Jones.
 - Week 13: De'Von Achane.
 - Week 13: Davante Adams.
-- Week 13: Daniel Jones.
-- Week 14: De'Von Achane.
-- Week 14: Davante Adams.
 - Week 14: Daniel Jones.
-- Week 14: Tyler Loop.
+- Week 14: De'Von Achane.
 - Week 14: Joe Mixon.
-- Week 15: De'Von Achane.
-- Week 15: Davante Adams.
+- Week 14: Davante Adams.
+- Week 14: Tyler Loop.
 - Week 15: Daniel Jones.
+- Week 15: De'Von Achane.
 - Week 15: Puka Nacua.
-- Week 15: Lamar Jackson.
 - Week 15: Joe Mixon.
+- Week 15: Davante Adams.
+- Week 15: Lamar Jackson.
 - Week 16: De'Von Achane.
 - Week 16: Puka Nacua.
-- Week 16: A.J. Brown.
 - Week 16: Lamar Jackson.
+- Week 16: A.J. Brown.
 
 ## Weekly impact
 
