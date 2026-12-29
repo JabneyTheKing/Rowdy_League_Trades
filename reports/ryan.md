@@ -1,6 +1,6 @@
 # Rowdy League Trades
 
-Updated 2026-12-28T22:46:35.385299+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 16.
+Updated 2026-12-29T07:27:04.934504+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 16.
 
 Player production includes bench points and continues after subsequent trades or drops. Each trade is a separate counterfactual: received minus sent over the same weeks. Repeated players can appear in multiple trades. This is a production leaderboard, not a complete dynasty-value ranking. Picks and FAAB remain listed but unvalued.
 
@@ -22,7 +22,7 @@ First scoring week: **4**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| Potatomain / The Lost Cause Fallacy | Aaron Jones Sr. (120.30), Chris Olave (150.80) | Saquon Barkley (85.40), Jameson Williams (151.50) | 271.10 | 236.90 | +34.20 | scored |
+| Potatomain / The Lost Cause Fallacy | Aaron Jones Sr. (120.30), Chris Olave (150.80) | Saquon Barkley (85.40), Jameson Williams (164.50) | 271.10 | 249.90 | +21.20 | scored |
 
 ### Trade 1412618520205746176
 
@@ -63,7 +63,3 @@ First scoring week: **7**
 Potatomain picks received: 2027 round 12 (original roster 7), 2027 round 5 (original roster 7). Value not included in points.
 
 Potatomain picks sent: 2027 round 13 (original roster 6). Value not included in points.
-
-
-Week 16 is PARTIAL: available points only; totals are recalculated on every refresh, never appended.
-

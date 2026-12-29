@@ -1,6 +1,6 @@
 # Rowdy League Trades
 
-Updated 2026-12-28T22:46:35.385299+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 16.
+Updated 2026-12-29T07:27:04.934504+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 16.
 
 Player production includes bench points and continues after subsequent trades or drops. Each trade is a separate counterfactual: received minus sent over the same weeks. Repeated players can appear in multiple trades. This is a production leaderboard, not a complete dynasty-value ranking. Picks and FAAB remain listed but unvalued.
 
@@ -14,7 +14,7 @@ First scoring week: **1**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| JabneyTheKing / Josh Jacobs: Most Wanted | Sam LaPorta (136.70), Terry McLaurin (38.50), De'Von Achane (21.10), Jaxon Smith-Njigba (327.46) | Kenyon Sadiq (91.20), Davante Adams (87.00), Ja'Marr Chase (238.20), Jake Ferguson (54.60), Chris Olave (207.80) | 523.76 | 678.80 | -155.04 | scored |
+| JabneyTheKing / Josh Jacobs: Most Wanted | Sam LaPorta (142.20), Terry McLaurin (38.50), De'Von Achane (21.10), Jaxon Smith-Njigba (327.46) | Kenyon Sadiq (91.20), Davante Adams (87.00), Ja'Marr Chase (238.20), Jake Ferguson (54.60), Chris Olave (207.80) | 529.26 | 678.80 | -149.54 | scored |
 
 JabneyTheKing picks received: 2027 round 4 (original roster 5). Value not included in points.
 
@@ -50,7 +50,7 @@ First scoring week: **5**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| JabneyTheKing / Josh Jacobs: Most Wanted | Harold Fannin Jr. (135.90), Travis Etienne Jr. (67.30) | Sam LaPorta (79.90), Jadarian Price (29.30) | 203.20 | 109.20 | +94.00 | scored |
+| JabneyTheKing / Josh Jacobs: Most Wanted | Harold Fannin Jr. (135.90), Travis Etienne Jr. (67.30) | Sam LaPorta (85.40), Jadarian Price (29.30) | 203.20 | 114.70 | +88.50 | scored |
 
 ### Trade 1415375515950268416
 
@@ -129,7 +129,3 @@ First scoring week: **11**
 JabneyTheKing picks received: 2027 round 3 (original roster 12). Value not included in points.
 
 JabneyTheKing picks sent: 2027 round 16 (original roster 7). Value not included in points.
-
-
-Week 16 is PARTIAL: available points only; totals are recalculated on every refresh, never appended.
-

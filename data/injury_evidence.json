@@ -2875,7 +2875,7 @@
     },
     "2026-12": {
       "complete": false,
-      "fetched_at": "2026-12-28T22:47:01.701217+00:00",
+      "fetched_at": "2026-12-29T07:27:38.903608+00:00",
       "rows": [
         {
           "date": "2026-12-01",
@@ -3538,7 +3538,7 @@
     }
   },
   "season": "2026",
-  "updated_at": "2026-12-28T22:47:01.701528+00:00",
+  "updated_at": "2026-12-29T07:27:38.904311+00:00",
   "weekly": {
     "1": {
       "complete": true,
@@ -19172,8 +19172,8 @@
       "url": "https://www.nfl.com/injuries/league/2026/reg15"
     },
     "16": {
-      "complete": false,
-      "fetched_at": "2026-12-28T22:46:59.532662+00:00",
+      "complete": true,
+      "fetched_at": "2026-12-29T07:27:35.530128+00:00",
       "rows": [
         {
           "injury": "",

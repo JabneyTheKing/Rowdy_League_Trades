@@ -1,6 +1,6 @@
 # Rowdy League Trades
 
-Updated 2026-12-28T22:46:35.385299+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 16.
+Updated 2026-12-29T07:27:04.934504+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 16.
 
 Player production includes bench points and continues after subsequent trades or drops. Each trade is a separate counterfactual: received minus sent over the same weeks. Repeated players can appear in multiple trades. This is a production leaderboard, not a complete dynasty-value ranking. Picks and FAAB remain listed but unvalued.
 
@@ -8,16 +8,16 @@ Player production includes bench points and continues after subsequent trades or
 
 | Rank | Manager | Team | Trade +/- | Scored | Total trades | Unvalued assets |
 |---:|---|---|---:|---:|---:|---|
-| 1 | TheRealNoodleMan | Gibbs of War | +282.32 | 8 | 8 | Yes |
+| 1 | TheRealNoodleMan | Gibbs of War | +276.82 | 8 | 8 | Yes |
 | 2 | RollnWithJesus | Breach & Touchdown | +210.48 | 6 | 6 | Yes |
-| 3 | therealbulker | MidnightClub Rice Edition | +133.10 | 7 | 8 | Yes |
-| 4 | oneyjb | Bower's Inside Story | +132.08 | 7 | 7 | Yes |
+| 3 | oneyjb | Bower's Inside Story | +137.58 | 7 | 7 | Yes |
+| 4 | therealbulker | MidnightClub Rice Edition | +133.10 | 7 | 8 | Yes |
 | 5 | DiscipleJack | JEFFERSON'S CREED | +101.50 | 1 | 1 | No |
-| 6 | lfain20 | Mortal Kombat: DARTside | +41.48 | 5 | 5 | Yes |
-| 7 | AfootCoronet56 | Suicide Squad (the game) | +32.26 | 6 | 6 | Yes |
-| 8 | krunky | Grand Theft Aubrey | -73.78 | 10 | 10 | Yes |
+| 6 | AfootCoronet56 | Suicide Squad (the game) | +45.26 | 6 | 6 | Yes |
+| 7 | lfain20 | Mortal Kombat: DARTside | +28.58 | 5 | 5 | Yes |
+| 8 | krunky | Grand Theft Aubrey | -60.88 | 10 | 10 | Yes |
 | 9 | SethLL | Red Dead Zachdemption | -92.48 | 7 | 7 | Yes |
-| 10 | Potatomain | The Lost Cause Fallacy | -234.44 | 6 | 6 | Yes |
+| 10 | Potatomain | The Lost Cause Fallacy | -247.44 | 6 | 6 | Yes |
 | 11 | Dawg2003 | The Windhelm Nords  | -262.92 | 7 | 7 | Yes |
 | 12 | JabneyTheKing | Josh Jacobs: Most Wanted | -269.60 | 11 | 12 | Yes |
 
@@ -36,8 +36,8 @@ First scoring week: **1**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| TheRealNoodleMan / Gibbs of War | Rome Odunze (160.00), Ashton Jeanty (218.10), Davante Adams (87.00), Jake Ferguson (54.60) | Sam LaPorta (136.70), Makai Lemon (93.70), Terry McLaurin (38.50), De'Von Achane (21.10) | 519.70 | 290.00 | +229.70 | scored |
-| JabneyTheKing / Josh Jacobs: Most Wanted | Sam LaPorta (136.70), Terry McLaurin (38.50), De'Von Achane (21.10), Jaxon Smith-Njigba (327.46) | Kenyon Sadiq (91.20), Davante Adams (87.00), Ja'Marr Chase (238.20), Jake Ferguson (54.60), Chris Olave (207.80) | 523.76 | 678.80 | -155.04 | scored |
+| TheRealNoodleMan / Gibbs of War | Rome Odunze (160.00), Ashton Jeanty (218.10), Davante Adams (87.00), Jake Ferguson (54.60) | Sam LaPorta (142.20), Makai Lemon (93.70), Terry McLaurin (38.50), De'Von Achane (21.10) | 519.70 | 295.50 | +224.20 | scored |
+| JabneyTheKing / Josh Jacobs: Most Wanted | Sam LaPorta (142.20), Terry McLaurin (38.50), De'Von Achane (21.10), Jaxon Smith-Njigba (327.46) | Kenyon Sadiq (91.20), Davante Adams (87.00), Ja'Marr Chase (238.20), Jake Ferguson (54.60), Chris Olave (207.80) | 529.26 | 678.80 | -149.54 | scored |
 | AfootCoronet56 / Suicide Squad (the game) | Makai Lemon (93.70), Kenyon Sadiq (91.20), Ja'Marr Chase (238.20), Chris Olave (207.80) | Rome Odunze (160.00), Ashton Jeanty (218.10), Jaxon Smith-Njigba (327.46) | 630.90 | 705.56 | -74.66 | scored |
 
 JabneyTheKing picks received: 2027 round 4 (original roster 5). Value not included in points.
@@ -90,8 +90,8 @@ First scoring week: **4**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| AfootCoronet56 / Suicide Squad (the game) | Saquon Barkley (85.40), Jameson Williams (151.50) | Aaron Jones Sr. (120.30), Chris Olave (150.80) | 236.90 | 271.10 | -34.20 | scored |
-| Potatomain / The Lost Cause Fallacy | Aaron Jones Sr. (120.30), Chris Olave (150.80) | Saquon Barkley (85.40), Jameson Williams (151.50) | 271.10 | 236.90 | +34.20 | scored |
+| AfootCoronet56 / Suicide Squad (the game) | Saquon Barkley (85.40), Jameson Williams (164.50) | Aaron Jones Sr. (120.30), Chris Olave (150.80) | 249.90 | 271.10 | -21.20 | scored |
+| Potatomain / The Lost Cause Fallacy | Aaron Jones Sr. (120.30), Chris Olave (150.80) | Saquon Barkley (85.40), Jameson Williams (164.50) | 271.10 | 249.90 | +21.20 | scored |
 
 ### Trade 1410837390251110400
 
@@ -99,8 +99,8 @@ First scoring week: **4**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| krunky / Grand Theft Aubrey | Colston Loveland (91.50), Amon-Ra St. Brown (151.10) | Denzel Boston (73.90), Chase Brown (119.30) | 242.60 | 193.20 | +49.40 | scored |
-| lfain20 / Mortal Kombat: DARTside | Denzel Boston (73.90), Chase Brown (119.30) | Colston Loveland (91.50), Amon-Ra St. Brown (151.10) | 193.20 | 242.60 | -49.40 | scored |
+| krunky / Grand Theft Aubrey | Colston Loveland (91.50), Amon-Ra St. Brown (164.00) | Denzel Boston (73.90), Chase Brown (119.30) | 255.50 | 193.20 | +62.30 | scored |
+| lfain20 / Mortal Kombat: DARTside | Denzel Boston (73.90), Chase Brown (119.30) | Colston Loveland (91.50), Amon-Ra St. Brown (164.00) | 193.20 | 255.50 | -62.30 | scored |
 
 ### Trade 1411406607744577536
 
@@ -179,8 +179,8 @@ First scoring week: **5**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| JabneyTheKing / Josh Jacobs: Most Wanted | Harold Fannin Jr. (135.90), Travis Etienne Jr. (67.30) | Sam LaPorta (79.90), Jadarian Price (29.30) | 203.20 | 109.20 | +94.00 | scored |
-| oneyjb / Bower's Inside Story | Sam LaPorta (79.90), Jadarian Price (29.30) | Harold Fannin Jr. (135.90), Travis Etienne Jr. (67.30) | 109.20 | 203.20 | -94.00 | scored |
+| JabneyTheKing / Josh Jacobs: Most Wanted | Harold Fannin Jr. (135.90), Travis Etienne Jr. (67.30) | Sam LaPorta (85.40), Jadarian Price (29.30) | 203.20 | 114.70 | +88.50 | scored |
+| oneyjb / Bower's Inside Story | Sam LaPorta (85.40), Jadarian Price (29.30) | Harold Fannin Jr. (135.90), Travis Etienne Jr. (67.30) | 114.70 | 203.20 | -88.50 | scored |
 
 ### Trade 1415258274609045504
 
@@ -590,7 +590,3 @@ krunky picks sent: 2027 round 10 (original roster 9). Value not included in poin
 SethLL picks received: 2027 round 10 (original roster 9). Value not included in points.
 
 SethLL picks sent: 2027 round 9 (original roster 10). Value not included in points.
-
-
-Week 16 is PARTIAL: available points only; totals are recalculated on every refresh, never appended.
-

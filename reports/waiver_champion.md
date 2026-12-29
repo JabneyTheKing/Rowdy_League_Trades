@@ -1,16 +1,16 @@
 # Waiver Champion
 
-Updated 2026-12-28T22:46:35.385299+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 16.
+Updated 2026-12-29T07:27:04.934504+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 16.
 
 Ranked by net roster improvement from successful waiver claims. When a claim also drops a player, net improvement is pickup production minus dropped-player production over the pickup's ownership window. Standalone drops are ignored. Bench points count; free-agent adds are excluded.
 
 | Rank | Manager | Team | Net waiver improvement | Claims | FAAB spent | Best transaction |
 |---:|---|---|---:|---:|---:|---|
 | 1 | JabneyTheKing | Josh Jacobs: Most Wanted | 236.60 | 8 | $100 | Braelon Allen (128.60) |
-| 2 | DiscipleJack | JEFFERSON'S CREED | 157.58 | 6 | $28 | Dalton Schultz (109.40) |
-| 3 | krunky | Grand Theft Aubrey | 157.04 | 15 | $120 | Anthony Richardson Sr. (81.24) |
-| 4 | Potatomain | The Lost Cause Fallacy | 122.40 | 7 | $95 | Alvin Kamara (80.90) |
-| 5 | Dawg2003 | The Windhelm Nords  | 118.10 | 4 | $45 | Emmett Johnson (67.60) |
+| 2 | krunky | Grand Theft Aubrey | 158.44 | 15 | $120 | Anthony Richardson Sr. (81.24) |
+| 3 | DiscipleJack | JEFFERSON'S CREED | 145.80 | 6 | $28 | Dalton Schultz (109.40) |
+| 4 | Dawg2003 | The Windhelm Nords  | 118.10 | 4 | $45 | Emmett Johnson (67.60) |
+| 5 | Potatomain | The Lost Cause Fallacy | 116.60 | 7 | $95 | Alvin Kamara (80.90) |
 | 6 | lfain20 | Mortal Kombat: DARTside | 114.12 | 4 | $85 | Emanuel Wilson (62.30) |
 | 7 | TheRealNoodleMan | Gibbs of War | 65.56 | 14 | $100 | Matthew Stafford (56.16) |
 | 8 | AfootCoronet56 | Suicide Squad (the game) | 64.20 | 13 | $48 | Ryan Flournoy (35.60) |
@@ -36,10 +36,9 @@ Ranked by net roster improvement from successful waiver claims. When a claim als
 | oneyjb | Pat Bryant | Austin Ekeler | $0 | 14–16 | 55.90 | 14.80 | +41.10 | scored |
 | JabneyTheKing | C.J. Stroud | Jaylen Wright | $0 | 6–7 | 40.50 | 0.80 | +39.70 | scored |
 | AfootCoronet56 | Ryan Flournoy | Dameon Pierce | $0 | 8–11 | 35.60 | 0.00 | +35.60 | scored |
-| Potatomain | Marvin Harrison Jr. | Tyrone Tracy Jr. | $31 | 4–16 | 79.50 | 44.00 | +35.50 | scored |
 | lfain20 | Jameis Winston | Ted Hurst III | $23 | 5–7 | 40.62 | 5.50 | +35.12 | scored |
+| Potatomain | Marvin Harrison Jr. | Tyrone Tracy Jr. | $31 | 4–16 | 79.50 | 49.80 | +29.70 | scored |
 | AfootCoronet56 | Elic Ayomanor | Will Shipley | $0 | 14–16 | 27.60 | 1.70 | +25.90 | scored |
-| DiscipleJack | C.J. Stroud | J.J. McCarthy | $12 | 12–16 | 76.58 | 51.30 | +25.28 | scored |
 | TheRealNoodleMan | Sean Tucker | Eli Raridon | $38 | 15–16 | 41.70 | 16.50 | +25.20 | scored |
 | AfootCoronet56 | Dameon Pierce | Will Shipley | $15 | 6–7 | 24.30 | 0.00 | +24.30 | scored |
 | krunky | Ollie Gordon II | Marvin Harrison Jr. | $25 | 4–6 | 31.80 | 7.70 | +24.10 | scored |
@@ -56,6 +55,7 @@ Ranked by net roster improvement from successful waiver claims. When a claim als
 | therealbulker | Sam Darnold | Terrance Ferguson | $14 | 4–4 | 14.32 | 0.00 | +14.32 | scored |
 | RollnWithJesus | Ollie Gordon II | Dawson Knox | $74 | 15–16 | 14.30 | 0.00 | +14.30 | scored |
 | Potatomain | DeMario Douglas | — | $13 | 9–11 | 13.60 | 0.00 | +13.60 | scored |
+| DiscipleJack | C.J. Stroud | J.J. McCarthy | $12 | 12–16 | 76.58 | 63.08 | +13.50 | scored |
 | lfain20 | Kendrick Bourne | Roman Wilson | $10 | 6–8 | 13.00 | 0.00 | +13.00 | scored |
 | AfootCoronet56 | Chad Ryland | New York Jets | $2 | 8–8 | 9.00 | -3.00 | +12.00 | scored |
 | oneyjb | C.J. Stroud | Justin Herbert | $0 | 4–4 | 23.08 | 11.56 | +11.52 | scored |
@@ -111,9 +111,9 @@ Ranked by net roster improvement from successful waiver claims. When a claim als
 | AfootCoronet56 | Xavier Worthy | Konata Mumpfield | $0 | 9–10 | 7.80 | 12.60 | -4.80 | scored |
 | krunky | Omar Cooper Jr. | Kyler Murray | $23 | 7–9 | 29.80 | 34.80 | -5.00 | scored |
 | TheRealNoodleMan | Makai Lemon | Ryan Flournoy | $10 | 8–13 | 35.80 | 40.90 | -5.10 | scored |
+| krunky | Malachi Fields | Ryan Flournoy | $0 | 13–16 | 5.80 | 11.00 | -5.20 | scored |
 | therealbulker | Michael Mayer | Sam Darnold | $21 | 5–6 | 17.70 | 23.32 | -5.62 | scored |
 | AfootCoronet56 | New York Giants | Chicago Bears | $0 | 12–13 | 11.00 | 17.00 | -6.00 | scored |
-| krunky | Malachi Fields | Ryan Flournoy | $0 | 13–16 | 4.40 | 11.00 | -6.60 | scored |
 | TheRealNoodleMan | Eli Raridon | Makai Lemon | $5 | 14–14 | 0.00 | 6.70 | -6.70 | scored |
 | SethLL | Cincinnati Bengals | Los Angeles Rams | $10 | 7–16 | 67.00 | 74.00 | -7.00 | scored |
 | therealbulker | Cam Little | Chase McLaughlin | $1 | 5–6 | 17.00 | 24.00 | -7.00 | scored |
@@ -131,7 +131,3 @@ Ranked by net roster improvement from successful waiver claims. When a claim als
 | AfootCoronet56 | Mark Andrews | T.J. Hockenson | $5 | 6–16 | 54.70 | 111.60 | -56.90 | scored |
 | oneyjb | Tyler Allgeier | C.J. Stroud | $5 | 5–10 | 54.90 | 119.24 | -64.34 | scored |
 | oneyjb | Kaelon Black | Emmett Johnson | $26 | 8–16 | 49.40 | 115.30 | -65.90 | scored |
-
-
-Week 16 is PARTIAL: available points only; totals are recalculated on every refresh, never appended.
-

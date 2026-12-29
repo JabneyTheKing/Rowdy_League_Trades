@@ -2,7 +2,7 @@
 
 Use rostered players with recorded game participation first. Fill remaining legal slots with a temporary waiver estimate: the mean of the five highest-scoring available players at that position that week (fewer if fewer exist). Availability is reconstructed from the draft and completed league transactions: unowned at the first NFL game's calendar-day start, clear of the league's drop-to-waiver delay, and not acquired by any team during that NFL week. Exclude players already in the hypothetical roster. Multiple replacement slots use distinct candidates from that sample, each valued at the sample mean; a sample player cannot cover two slots. Use actual league scoring, not top-12/24 starter averages. Replacements do not persist to future weeks or count as real transactions. This is a hindsight, optimistic pickup assumption, not guaranteed claim success or a forecast. Nonparticipation can reflect injury, bye or another absence; no injury diagnosis is inferred. No auto-upgrade for a participating starter who scored poorly. Partial weeks get no replacement estimates until complete. All roster scenarios use this same rule. No cap/FAAB constraints or changes to other managers' choices are simulated.
 
-Updated 2026-12-28T22:46:35.385299+00:00. Through Week 16.
+Updated 2026-12-29T07:27:04.934504+00:00. Through Week 16.
 
 The samples below belong to each hypothetical roster; they are not real claims. All source pool candidates are stored in data/report.json.
 
@@ -94,6 +94,8 @@ The samples below belong to each hypothetical roster; they are not real claims. 
 | Krunky | team_impact | 14 | trades_only | DEF | 12.60 | Indianapolis Colts (19.00), Los Angeles Chargers (15.00), New England Patriots (12.00), Baltimore Ravens (10.00), Philadelphia Eagles (7.00) |
 | Krunky | team_impact | 15 | drafted | DEF | 6.80 | Atlanta Falcons (10.00), Los Angeles Rams (7.00), Arizona Cardinals (6.00), Tennessee Titans (6.00), Indianapolis Colts (5.00) |
 | Krunky | team_impact | 15 | trades_only | DEF | 6.80 | Atlanta Falcons (10.00), Los Angeles Rams (7.00), Arizona Cardinals (6.00), Tennessee Titans (6.00), Indianapolis Colts (5.00) |
+| Krunky | team_impact | 16 | drafted | DEF | 10.20 | Carolina Panthers (18.00), Las Vegas Raiders (14.00), Chicago Bears (7.00), Jacksonville Jaguars (6.00), Tennessee Titans (6.00) |
+| Krunky | team_impact | 16 | trades_only | DEF | 10.20 | Carolina Panthers (18.00), Las Vegas Raiders (14.00), Chicago Bears (7.00), Jacksonville Jaguars (6.00), Tennessee Titans (6.00) |
 | Gibbs Of War | team_impact | 6 | drafted | RB | 9.48 | Jawhar Jordan (11.50), Zonovan Knight (10.80), Pierre Strong (9.20), George Holani (8.00), Audric Estime (7.90) |
 | Gibbs Of War | team_impact | 6 | drafted | TE | 13.36 | Tommy Tremble (20.60), Foster Moreau (14.70), Josh Cuevas (14.40), Nate Boerkircher (8.80), Noah Gray (8.30) |
 | Gibbs Of War | team_impact | 6 | drafted | K | 16.40 | Chad Ryland (19.00), Joey Slye (18.00), Chris Boswell (17.00), Jason Sanders (15.00), Daniel Carlson (13.00) |
@@ -127,6 +129,8 @@ The samples below belong to each hypothetical roster; they are not real claims. 
 | Gibbs Of War | team_impact | 14 | trades_only | K | 12.00 | Brandon McManus (13.00), Daniel Carlson (13.00), Andy Borregales (12.00), Andre Szmyt (11.00), Ryan Fitzgerald (11.00) |
 | Gibbs Of War | team_impact | 15 | drafted | K | 10.00 | Andy Borregales (14.00), Ryan Fitzgerald (10.00), Tyler Loop (9.00), Wil Lutz (9.00), Justin Tucker (8.00) |
 | Gibbs Of War | team_impact | 15 | trades_only | K | 10.00 | Andy Borregales (14.00), Ryan Fitzgerald (10.00), Tyler Loop (9.00), Wil Lutz (9.00), Justin Tucker (8.00) |
+| Gibbs Of War | team_impact | 16 | drafted | K | 13.20 | Chad Ryland (14.00), Tyler Loop (14.00), Charlie Smyth (13.00), Wil Lutz (13.00), Jake Moody (12.00) |
+| Gibbs Of War | team_impact | 16 | trades_only | K | 13.20 | Chad Ryland (14.00), Tyler Loop (14.00), Charlie Smyth (13.00), Wil Lutz (13.00), Jake Moody (12.00) |
 | Jabney | injury_adjusted | 4 | trades_only | FLEX | 15.76 | Tyquan Thornton (25.60), Darius Cooper (16.80), Jahan Dotson (12.40), Malachi Fields (12.20), Rashid Shaheed (11.80) |
 | Jabney | injury_adjusted | 6 | drafted | RB | 9.48 | Jawhar Jordan (11.50), Zonovan Knight (10.80), Pierre Strong (9.20), George Holani (8.00), Audric Estime (7.90) |
 | Jabney | injury_adjusted | 6 | trades_only | FLEX | 13.36 | Tommy Tremble (20.60), Foster Moreau (14.70), Josh Cuevas (14.40), Nate Boerkircher (8.80), Noah Gray (8.30) |
@@ -190,6 +194,8 @@ The samples below belong to each hypothetical roster; they are not real claims. 
 | Krunky | injury_adjusted | 14 | trades_only | DEF | 12.60 | Indianapolis Colts (19.00), Los Angeles Chargers (15.00), New England Patriots (12.00), Baltimore Ravens (10.00), Philadelphia Eagles (7.00) |
 | Krunky | injury_adjusted | 15 | drafted | DEF | 6.80 | Atlanta Falcons (10.00), Los Angeles Rams (7.00), Arizona Cardinals (6.00), Tennessee Titans (6.00), Indianapolis Colts (5.00) |
 | Krunky | injury_adjusted | 15 | trades_only | DEF | 6.80 | Atlanta Falcons (10.00), Los Angeles Rams (7.00), Arizona Cardinals (6.00), Tennessee Titans (6.00), Indianapolis Colts (5.00) |
+| Krunky | injury_adjusted | 16 | drafted | DEF | 10.20 | Carolina Panthers (18.00), Las Vegas Raiders (14.00), Chicago Bears (7.00), Jacksonville Jaguars (6.00), Tennessee Titans (6.00) |
+| Krunky | injury_adjusted | 16 | trades_only | DEF | 10.20 | Carolina Panthers (18.00), Las Vegas Raiders (14.00), Chicago Bears (7.00), Jacksonville Jaguars (6.00), Tennessee Titans (6.00) |
 | Gibbs Of War | injury_adjusted | 6 | drafted | RB | 9.48 | Jawhar Jordan (11.50), Zonovan Knight (10.80), Pierre Strong (9.20), George Holani (8.00), Audric Estime (7.90) |
 | Gibbs Of War | injury_adjusted | 6 | drafted | TE | 13.36 | Tommy Tremble (20.60), Foster Moreau (14.70), Josh Cuevas (14.40), Nate Boerkircher (8.80), Noah Gray (8.30) |
 | Gibbs Of War | injury_adjusted | 6 | drafted | K | 16.40 | Chad Ryland (19.00), Joey Slye (18.00), Chris Boswell (17.00), Jason Sanders (15.00), Daniel Carlson (13.00) |
@@ -219,3 +225,5 @@ The samples below belong to each hypothetical roster; they are not real claims. 
 | Gibbs Of War | injury_adjusted | 14 | trades_only | K | 12.00 | Brandon McManus (13.00), Daniel Carlson (13.00), Andy Borregales (12.00), Andre Szmyt (11.00), Ryan Fitzgerald (11.00) |
 | Gibbs Of War | injury_adjusted | 15 | drafted | K | 10.00 | Andy Borregales (14.00), Ryan Fitzgerald (10.00), Tyler Loop (9.00), Wil Lutz (9.00), Justin Tucker (8.00) |
 | Gibbs Of War | injury_adjusted | 15 | trades_only | K | 10.00 | Andy Borregales (14.00), Ryan Fitzgerald (10.00), Tyler Loop (9.00), Wil Lutz (9.00), Justin Tucker (8.00) |
+| Gibbs Of War | injury_adjusted | 16 | drafted | K | 13.20 | Chad Ryland (14.00), Tyler Loop (14.00), Charlie Smyth (13.00), Wil Lutz (13.00), Jake Moody (12.00) |
+| Gibbs Of War | injury_adjusted | 16 | trades_only | K | 13.20 | Chad Ryland (14.00), Tyler Loop (14.00), Charlie Smyth (13.00), Wil Lutz (13.00), Jake Moody (12.00) |
