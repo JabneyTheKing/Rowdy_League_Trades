@@ -1,6 +1,6 @@
 # Jabney — Injury-Adjusted Team Impact
 
-Updated 2026-12-29T07:27:04.934504+00:00; through Week 16.
+Updated 2026-12-29T20:12:19.974507+00:00; through Week 16.
 ## Temporary waiver coverage
 
 Use rostered players with recorded game participation first. Fill remaining legal slots with a temporary waiver estimate: the mean of the five highest-scoring available players at that position that week (fewer if fewer exist). Availability is reconstructed from the draft and completed league transactions: unowned at the first NFL game's calendar-day start, clear of the league's drop-to-waiver delay, and not acquired by any team during that NFL week. Exclude players already in the hypothetical roster. Multiple replacement slots use distinct candidates from that sample, each valued at the sample mean; a sample player cannot cover two slots. Use actual league scoring, not top-12/24 starter averages. Replacements do not persist to future weeks or count as real transactions. This is a hindsight, optimistic pickup assumption, not guaranteed claim success or a forecast. Nonparticipation can reflect injury, bye or another absence; no injury diagnosis is inferred. No auto-upgrade for a participating starter who scored poorly. Partial weeks get no replacement estimates until complete. All roster scenarios use this same rule. No cap/FAAB constraints or changes to other managers' choices are simulated.
@@ -60,7 +60,7 @@ Wire impact = wire-only minus draft. Trade impact = all-moves minus wire-only, i
 | 15 | Jadarian Price | 0.00 | 5.90 | W1: 6.80, W2: 4.50, W3: 0.70, W8: 4.70, W9: 9.80, W10: 10.90, W12: 3.90 | [Injured reserve: first four team games after placement](https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAJAAAAAAAOsCY=) |
 | 16 | Davante Adams | 0.00 | 14.50 | W1: 4.10, W2: 35.50, W3: 17.20, W4: 5.20, W5: 19.60, W6: 5.40 | [Hamstring](https://www.nfl.com/injuries/league/2026/reg16) |
 | 16 | Jadarian Price | 0.00 | 5.90 | W1: 6.80, W2: 4.50, W3: 0.70, W8: 4.70, W9: 9.80, W10: 10.90, W12: 3.90 | [Injured reserve: first four team games after placement](https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAJAAAAAAAOsCY=) |
-| 16 | Jake Ferguson | 0.00 | 5.56 | W1: 2.60, W2: 20.30, W3: 9.30, W4: 4.10, W5: 4.90, W6: 3.30, W7: 0.00, W8: 0.00 | [Injured reserve: first four team games after placement](https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAAVAAAAAAAOtLw=) |
+| 16 | Jake Ferguson | 0.00 | 5.56 | W1: 2.60, W2: 20.30, W3: 9.30, W4: 4.10, W5: 4.90, W6: 3.30, W7: 0.00, W8: 0.00 | [Injured reserve: first four team games after placement](https://www.nfl.com/transactions/league/reserve-list/2026/12?after=AAAH6gAAAAwAAAARAAAAAAAOs0Q=) |
 
 ## Confirmed absences without enough baseline data
 
@@ -72,40 +72,40 @@ Wire impact = wire-only minus draft. Trade impact = all-moves minus wire-only, i
 ## Other zero-participation games left unchanged
 
 These are not classified as injuries; they may be healthy scratches or other absences.
-- Week 1: Josh Jacobs.
 - Week 1: Zach Charbonnet.
-- Week 2: Josh Jacobs.
+- Week 1: Josh Jacobs.
 - Week 2: Zach Charbonnet.
-- Week 3: Josh Jacobs.
-- Week 3: Zach Charbonnet.
+- Week 2: Josh Jacobs.
 - Week 3: Omar Cooper Jr..
-- Week 4: Josh Jacobs.
+- Week 3: Zach Charbonnet.
+- Week 3: Josh Jacobs.
 - Week 4: Omar Cooper Jr..
-- Week 5: Josh Jacobs.
+- Week 4: Josh Jacobs.
 - Week 5: Omar Cooper Jr..
+- Week 5: Josh Jacobs.
 - Week 6: Josh Jacobs.
 - Week 9: De'Von Achane.
 - Week 9: Travis Etienne Jr..
 - Week 10: De'Von Achane.
 - Week 11: De'Von Achane.
-- Week 12: De'Von Achane.
 - Week 12: Davante Adams.
-- Week 13: De'Von Achane.
-- Week 13: Daniel Jones.
+- Week 12: De'Von Achane.
 - Week 13: Davante Adams.
-- Week 14: Joe Mixon.
-- Week 14: De'Von Achane.
-- Week 14: Daniel Jones.
+- Week 13: Daniel Jones.
+- Week 13: De'Von Achane.
 - Week 14: Davante Adams.
 - Week 14: Tyler Loop.
-- Week 15: Joe Mixon.
-- Week 15: De'Von Achane.
-- Week 15: Daniel Jones.
-- Week 15: Puka Nacua.
+- Week 14: Daniel Jones.
+- Week 14: De'Von Achane.
+- Week 14: Joe Mixon.
 - Week 15: Davante Adams.
+- Week 15: Daniel Jones.
+- Week 15: De'Von Achane.
+- Week 15: Puka Nacua.
 - Week 15: Lamar Jackson.
-- Week 16: De'Von Achane.
+- Week 15: Joe Mixon.
 - Week 16: A.J. Brown.
+- Week 16: De'Von Achane.
 - Week 16: Puka Nacua.
 - Week 16: Lamar Jackson.
 
