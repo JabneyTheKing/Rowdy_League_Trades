@@ -1,13 +1,13 @@
 # Waiver Champion
 
-Updated 2026-12-30T06:53:09.929683+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 16.
+Updated 2026-12-30T19:45:04.490210+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 16.
 
 Ranked by net roster improvement from successful waiver claims. When a claim also drops a player, net improvement is pickup production minus dropped-player production over the pickup's ownership window. Standalone drops are ignored. Bench points count; free-agent adds are excluded.
 
 | Rank | Manager | Team | Net waiver improvement | Claims | FAAB spent | Best transaction |
 |---:|---|---|---:|---:|---:|---|
 | 1 | JabneyTheKing | Josh Jacobs: Most Wanted | 236.60 | 8 | $100 | Braelon Allen (128.60) |
-| 2 | krunky | Grand Theft Aubrey | 158.44 | 15 | $120 | Anthony Richardson Sr. (81.24) |
+| 2 | krunky | Grand Theft Aubrey | 158.44 | 17 | $120 | Anthony Richardson Sr. (81.24) |
 | 3 | DiscipleJack | JEFFERSON'S CREED | 145.80 | 6 | $28 | Dalton Schultz (109.40) |
 | 4 | Dawg2003 | The Windhelm Nords  | 118.10 | 4 | $45 | Emmett Johnson (67.60) |
 | 5 | Potatomain | The Lost Cause Fallacy | 116.60 | 7 | $95 | Alvin Kamara (80.90) |
@@ -87,6 +87,8 @@ Ranked by net roster improvement from successful waiver claims. When a claim als
 | krunky | Xavier Hutchinson | Zonovan Knight | $13 | No completed week | 0.00 | 0.00 | +0.00 | scored |
 | krunky | Brandon Aiyuk | — | $0 | 12–16 | 0.00 | 0.00 | +0.00 | scored |
 | krunky | Ryan Flournoy | Elic Ayomanor | $0 | No completed week | 0.00 | 0.00 | +0.00 | scored |
+| krunky | Tyrone Tracy Jr. | Brian Robinson Jr. | $0 | No completed week | 0.00 | 0.00 | +0.00 | pending |
+| krunky | Konata Mumpfield | Adonai Mitchell | $0 | No completed week | 0.00 | 0.00 | +0.00 | pending |
 | oneyjb | Jack Bech | Pat Bryant | $10 | No completed week | 0.00 | 0.00 | +0.00 | scored |
 | Potatomain | Cade Otton | Chase McLaughlin | $11 | No completed week | 0.00 | 0.00 | +0.00 | scored |
 | SethLL | Carson Wentz | Chicago Bears | $2 | No completed week | 0.00 | 0.00 | +0.00 | scored |

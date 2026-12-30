@@ -1,6 +1,6 @@
 # Rebuild King
 
-Updated 2026-12-30T06:53:09.929683+00:00. Season 2026; scored through Week 16. Only moves whose first eligible scoring week is Week 2 or later are included.
+Updated 2026-12-30T19:45:04.490210+00:00. Season 2026; scored through Week 16. Only moves whose first eligible scoring week is Week 2 or later are included.
 
 Rebuild King Score = post-Week-1 trade +/- + net waiver improvement + net free-agent improvement. Add/drop transactions subtract the dropped player's production over the added player's ownership window; standalone drops are ignored.
 
@@ -151,6 +151,8 @@ Rebuild King Score = post-Week-1 trade +/- + net waiver improvement + net free-a
 | therealbulker | Colby Parkinson | — | No completed week | 0.00 | 0.00 | +0.00 | scored |
 | therealbulker | Adonai Mitchell | Tyreek Hill | 9–9 | 0.00 | 0.00 | +0.00 | scored |
 | TheRealNoodleMan | Aaron Rodgers | Michael Pittman Jr. | No completed week | 0.00 | 0.00 | +0.00 | scored |
+| TheRealNoodleMan | Buffalo Bills | Los Angeles Chargers | No completed week | 0.00 | 0.00 | +0.00 | pending |
+| TheRealNoodleMan | Tyler Bass | Chase McLaughlin | No completed week | 0.00 | 0.00 | +0.00 | pending |
 | DiscipleJack | Harrison Wallace III | Chris Godwin Jr. | 16–16 | 7.00 | 7.30 | -0.30 | scored |
 | krunky | Zonovan Knight | Wan'Dale Robinson | 10–10 | 1.90 | 2.50 | -0.60 | scored |
 | Dawg2003 | Darnell Washington | Courtland Sutton | 7–12 | 26.50 | 27.20 | -0.70 | scored |
