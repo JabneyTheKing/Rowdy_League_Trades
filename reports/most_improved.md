@@ -1,6 +1,6 @@
 # Most Improved
 
-Updated 2026-12-30T19:45:04.490210+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 16.
+Updated 2026-12-31T06:55:33.099137+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 16.
 
 Most Improved Score = trade +/- + net waiver improvement + net free-agent improvement. For an add/drop transaction, acquisition improvement is added-player production minus dropped-player production over the added player's ownership window. Standalone drops are ignored. Bench points count. All components use the same August 23 transaction cutoff.
 
@@ -152,6 +152,8 @@ Most Improved Score = trade +/- + net waiver improvement + net free-agent improv
 | krunky | Michael Penix Jr. | — | No completed week | 0.00 | 0.00 | +0.00 | scored |
 | krunky | Atlanta Falcons | Dallas Cowboys | No completed week | 0.00 | 0.00 | +0.00 | scored |
 | krunky | Brian Robinson Jr. | Brandon Aiyuk | No completed week | 0.00 | 0.00 | +0.00 | pending |
+| krunky | De'Von Achane | Tyrone Tracy Jr. | No completed week | 0.00 | 0.00 | +0.00 | pending |
+| krunky | Kansas City Chiefs | Tampa Bay Buccaneers | No completed week | 0.00 | 0.00 | +0.00 | pending |
 | lfain20 | Isiah Pacheco | — | No completed week | 0.00 | 0.00 | +0.00 | scored |
 | lfain20 | Kenny Gainwell | — | No completed week | 0.00 | 0.00 | +0.00 | scored |
 | lfain20 | Isaiah Williams | Jauan Jennings | No completed week | 0.00 | 0.00 | +0.00 | scored |
@@ -167,6 +169,7 @@ Most Improved Score = trade +/- + net waiver improvement + net free-agent improv
 | Potatomain | AJ Barner | — | No completed week | 0.00 | 0.00 | +0.00 | scored |
 | RollnWithJesus | Chris Boswell | Jason Myers | 11–15 | 41.00 | 41.00 | +0.00 | scored |
 | SethLL | Jacksonville Jaguars | Zach Wilson | No completed week | 0.00 | 0.00 | +0.00 | scored |
+| SethLL | Zach Wilson | Washington Commanders | No completed week | 0.00 | 0.00 | +0.00 | pending |
 | therealbulker | Malik Willis | Cam Ward | No completed week | 0.00 | 0.00 | +0.00 | scored |
 | therealbulker | Tyreek Hill | Joe Flacco | 4–8 | 0.00 | 0.00 | +0.00 | scored |
 | therealbulker | Cyrus Allen | Keaton Mitchell | No completed week | 0.00 | 0.00 | +0.00 | scored |
