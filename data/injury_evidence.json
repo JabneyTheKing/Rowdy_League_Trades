@@ -2876,7 +2876,7 @@
     },
     "2026-12": {
       "complete": false,
-      "fetched_at": "2027-01-01T07:19:47.676215+00:00",
+      "fetched_at": "2027-01-01T20:09:18.683251+00:00",
       "rows": [
         {
           "date": "2026-12-01",
@@ -3725,7 +3725,7 @@
     },
     "2027-01": {
       "complete": false,
-      "fetched_at": "2027-01-01T07:19:43.335723+00:00",
+      "fetched_at": "2027-01-01T20:09:16.114470+00:00",
       "rows": [],
       "sources": [
         "https://www.nfl.com/transactions/league/reserve-list/2027/1"
@@ -3733,7 +3733,7 @@
     }
   },
   "season": "2026",
-  "updated_at": "2027-01-01T07:19:47.676641+00:00",
+  "updated_at": "2027-01-01T20:09:18.683976+00:00",
   "weekly": {
     "1": {
       "complete": true,
@@ -21776,7 +21776,7 @@
     },
     "17": {
       "complete": false,
-      "fetched_at": "2027-01-01T07:19:43.215465+00:00",
+      "fetched_at": "2027-01-01T20:09:16.046990+00:00",
       "rows": [
         {
           "injury": "Neck",
@@ -22328,14 +22328,14 @@
           "injury": "",
           "name": "Irvin Charles",
           "position": "WR",
-          "practice": "Did Not Participate In Practice",
+          "practice": "Limited Participation in Practice",
           "status": ""
         },
         {
           "injury": "",
           "name": "Derick Hall",
           "position": "LB",
-          "practice": "Limited Participation in Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
@@ -22349,7 +22349,7 @@
           "injury": "",
           "name": "Josh Jobe",
           "position": "CB",
-          "practice": "Limited Participation in Practice",
+          "practice": "Did Not Participate In Practice",
           "status": ""
         },
         {
@@ -22391,7 +22391,7 @@
           "injury": "",
           "name": "Jaxon Smith-Njigba",
           "position": "WR",
-          "practice": "Did Not Participate In Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
@@ -22405,7 +22405,7 @@
           "injury": "",
           "name": "Emanuel Wilson",
           "position": "RB",
-          "practice": "Limited Participation in Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
@@ -22647,6 +22647,13 @@
           "status": ""
         },
         {
+          "injury": "Concussion",
+          "name": "Graham Barton",
+          "position": "C",
+          "practice": "Did Not Participate In Practice",
+          "status": "Out"
+        },
+        {
           "injury": "",
           "name": "Yaya Diaby",
           "position": "LB",
@@ -22661,18 +22668,18 @@
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Ankle, Not injury related - personal matter",
           "name": "Bucky Irving",
           "position": "RB",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Out"
         },
         {
-          "injury": "",
+          "injury": "Ankle",
           "name": "Cody Mauch",
           "position": "G",
-          "practice": "Limited Participation in Practice",
-          "status": ""
+          "practice": "Did Not Participate In Practice",
+          "status": "Questionable"
         },
         {
           "injury": "",
@@ -22682,11 +22689,18 @@
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Concussion",
           "name": "Jacob Parrish",
           "position": "CB",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Out"
+        },
+        {
+          "injury": "Knee",
+          "name": "A'Shawn Robinson",
+          "position": "DT",
+          "practice": "Limited Participation in Practice",
+          "status": "Questionable"
         },
         {
           "injury": "",
@@ -22694,6 +22708,13 @@
           "position": "LB",
           "practice": "Full Participation in Practice",
           "status": ""
+        },
+        {
+          "injury": "Toe",
+          "name": "Elijah Simmons",
+          "position": "DT",
+          "practice": "Full Participation in Practice",
+          "status": "Questionable"
         },
         {
           "injury": "",
@@ -23770,36 +23791,36 @@
           "injury": "",
           "name": "Garrett Bradbury",
           "position": "C",
-          "practice": "Limited Participation in Practice",
-          "status": ""
-        },
-        {
-          "injury": "",
-          "name": "Coby Bryant",
-          "position": "S",
           "practice": "Full Participation in Practice",
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Knee",
+          "name": "Coby Bryant",
+          "position": "S",
+          "practice": "Full Participation in Practice",
+          "status": "Questionable"
+        },
+        {
+          "injury": "Hamstring",
           "name": "Kyler Gordon",
           "position": "CB",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Out"
         },
         {
           "injury": "",
           "name": "Jonah Jackson",
           "position": "G",
-          "practice": "Did Not Participate In Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Hamstring",
           "name": "Buddy Johnson",
           "position": "LB",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Out"
         },
         {
           "injury": "",
@@ -23812,50 +23833,50 @@
           "injury": "",
           "name": "Cam Lewis",
           "position": "S",
-          "practice": "Did Not Participate In Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Knee",
           "name": "Kyle Monangai",
           "position": "RB",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Out"
         },
         {
           "injury": "",
           "name": "Clark Phillips III",
           "position": "CB",
-          "practice": "Limited Participation in Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "kidney",
           "name": "Sam Roush",
           "position": "TE",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Out"
         },
         {
-          "injury": "",
+          "injury": "Thumb",
           "name": "Zavier Scott",
           "position": "RB",
           "practice": "Full Participation in Practice",
-          "status": ""
+          "status": "Questionable"
         },
         {
           "injury": "",
           "name": "Dillon Thieneman",
           "position": "S",
-          "practice": "Limited Participation in Practice",
+          "practice": "Full Participation in Practice",
           "status": ""
         },
         {
-          "injury": "",
+          "injury": "Back",
           "name": "Darnell Wright",
           "position": "T",
           "practice": "Did Not Participate In Practice",
-          "status": ""
+          "status": "Questionable"
         },
         {
           "injury": "",
