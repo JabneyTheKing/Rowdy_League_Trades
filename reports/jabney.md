@@ -1,6 +1,6 @@
 # Rowdy League Trades
 
-Updated 2026-12-31T19:59:58.835229+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 16.
+Updated 2027-01-01T07:19:10.505548+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 17.
 
 Player production includes bench points and continues after subsequent trades or drops. Each trade is a separate counterfactual: received minus sent over the same weeks. Repeated players can appear in multiple trades. This is a production leaderboard, not a complete dynasty-value ranking. Picks and FAAB remain listed but unvalued.
 
@@ -14,7 +14,7 @@ First scoring week: **1**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| JabneyTheKing / Josh Jacobs: Most Wanted | Sam LaPorta (142.20), Terry McLaurin (38.50), De'Von Achane (21.10), Jaxon Smith-Njigba (327.46) | Kenyon Sadiq (91.20), Davante Adams (87.00), Ja'Marr Chase (238.20), Jake Ferguson (54.60), Chris Olave (207.80) | 529.26 | 678.80 | -149.54 | scored |
+| JabneyTheKing / Josh Jacobs: Most Wanted | Sam LaPorta (142.20), Terry McLaurin (38.50), De'Von Achane (21.10), Jaxon Smith-Njigba (327.46) | Kenyon Sadiq (91.20), Davante Adams (87.00), Ja'Marr Chase (280.70), Jake Ferguson (54.60), Chris Olave (207.80) | 529.26 | 721.30 | -192.04 | scored |
 
 JabneyTheKing picks received: 2027 round 4 (original roster 5). Value not included in points.
 
@@ -42,7 +42,7 @@ First scoring week: **5**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| JabneyTheKing / Josh Jacobs: Most Wanted | Ja'Marr Chase (188.50) | Josh Allen (252.76), Terry McLaurin (13.40) | 188.50 | 266.16 | -77.66 | scored |
+| JabneyTheKing / Josh Jacobs: Most Wanted | Ja'Marr Chase (231.00) | Josh Allen (252.76), Terry McLaurin (13.40) | 231.00 | 266.16 | -35.16 | scored |
 
 ### Trade 1414473604535480320
 
@@ -102,7 +102,7 @@ First scoring week: **11**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| JabneyTheKing / Josh Jacobs: Most Wanted | — | Ja'Marr Chase (76.40) | 0.00 | 76.40 | -76.40 | scored |
+| JabneyTheKing / Josh Jacobs: Most Wanted | — | Ja'Marr Chase (118.90) | 0.00 | 118.90 | -118.90 | scored |
 
 JabneyTheKing picks received: 2027 round 1 (original roster 5). Value not included in points.
 
@@ -129,3 +129,7 @@ First scoring week: **11**
 JabneyTheKing picks received: 2027 round 3 (original roster 12). Value not included in points.
 
 JabneyTheKing picks sent: 2027 round 16 (original roster 7). Value not included in points.
+
+
+Week 17 is PARTIAL: available points only; totals are recalculated on every refresh, never appended.
+

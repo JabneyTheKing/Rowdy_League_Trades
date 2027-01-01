@@ -1,6 +1,6 @@
 # Rowdy League Trades
 
-Updated 2026-12-31T19:59:58.835229+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 16.
+Updated 2027-01-01T07:19:10.505548+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 17.
 
 Player production includes bench points and continues after subsequent trades or drops. Each trade is a separate counterfactual: received minus sent over the same weeks. Repeated players can appear in multiple trades. This is a production leaderboard, not a complete dynasty-value ranking. Picks and FAAB remain listed but unvalued.
 
@@ -28,7 +28,7 @@ First scoring week: **4**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| krunky / Grand Theft Aubrey | Colston Loveland (91.50), Amon-Ra St. Brown (164.00) | Denzel Boston (73.90), Chase Brown (119.30) | 255.50 | 193.20 | +62.30 | scored |
+| krunky / Grand Theft Aubrey | Colston Loveland (91.50), Amon-Ra St. Brown (164.00) | Denzel Boston (73.90), Chase Brown (126.00) | 255.50 | 199.90 | +55.60 | scored |
 
 ### Trade 1413043102498734080
 
@@ -111,3 +111,7 @@ First scoring week: **12**
 krunky picks received: 2027 round 9 (original roster 10). Value not included in points.
 
 krunky picks sent: 2027 round 10 (original roster 9). Value not included in points.
+
+
+Week 17 is PARTIAL: available points only; totals are recalculated on every refresh, never appended.
+

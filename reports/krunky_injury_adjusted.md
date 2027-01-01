@@ -1,6 +1,6 @@
 # Krunky — Injury-Adjusted Team Impact
 
-Updated 2026-12-31T19:59:58.835229+00:00; through Week 16.
+Updated 2027-01-01T07:19:10.505548+00:00; through Week 17.
 ## Temporary waiver coverage
 
 Use rostered players with recorded game participation first. Fill remaining legal slots with a temporary waiver estimate: the mean of the five highest-scoring available players at that position that week (fewer if fewer exist). Availability is reconstructed from the draft and completed league transactions: unowned at the first NFL game's calendar-day start, clear of the league's drop-to-waiver delay, and not acquired by any team during that NFL week. Exclude players already in the hypothetical roster. Multiple replacement slots use distinct candidates from that sample, each valued at the sample mean; a sample player cannot cover two slots. Use actual league scoring, not top-12/24 starter averages. Replacements do not persist to future weeks or count as real transactions. This is a hindsight, optimistic pickup assumption, not guaranteed claim success or a forecast. Nonparticipation can reflect injury, bye or another absence; no injury diagnosis is inferred. No auto-upgrade for a participating starter who scored poorly. Partial weeks get no replacement estimates until complete. All roster scenarios use this same rule. No cap/FAAB constraints or changes to other managers' choices are simulated.
@@ -16,9 +16,9 @@ Wire impact = wire-only minus draft. Trade impact = all-moves minus wire-only, i
 
 | Metric | Actual | Injury-adjusted estimate | Adjustment |
 |---|---:|---:|---:|
-| Trade Impact | +91.40 | +91.40 | +0.00 |
+| Trade Impact | +84.70 | +84.70 | +0.00 |
 | Wire Impact | +4.77 | +4.77 | +0.00 |
-| Total Impact | +96.17 | +96.17 | +0.00 |
+| Total Impact | +89.47 | +89.47 | +0.00 |
 
 ## Estimated absences
 
@@ -56,32 +56,32 @@ These are not classified as injuries; they may be healthy scratches or other abs
 - Week 10: Jayden Higgins.
 - Week 10: James Conner.
 - Week 11: Kendre Miller.
-- Week 11: James Conner.
 - Week 11: Jayden Higgins.
+- Week 11: James Conner.
 - Week 12: Kendre Miller.
+- Week 12: Jayden Higgins.
 - Week 12: Brandon Aiyuk.
 - Week 12: Kyler Murray.
-- Week 12: Jayden Higgins.
 - Week 12: James Conner.
+- Week 13: Jayden Higgins.
 - Week 13: Brandon Aiyuk.
 - Week 13: Kyler Murray.
-- Week 13: Jayden Higgins.
 - Week 13: James Conner.
+- Week 14: Jayden Higgins.
 - Week 14: Brandon Aiyuk.
 - Week 14: Kyler Murray.
-- Week 14: Jayden Higgins.
 - Week 15: Kendre Miller.
-- Week 15: Brandon Aiyuk.
-- Week 15: Kyler Murray.
 - Week 15: Jayden Higgins.
-- Week 15: Wan'Dale Robinson.
-- Week 15: James Conner.
+- Week 15: Brandon Aiyuk.
 - Week 15: Ollie Gordon II.
+- Week 15: Wan'Dale Robinson.
+- Week 15: Kyler Murray.
+- Week 15: James Conner.
 - Week 16: Kendre Miller.
-- Week 16: Brandon Aiyuk.
-- Week 16: Kyler Murray.
 - Week 16: Jayden Higgins.
+- Week 16: Brandon Aiyuk.
 - Week 16: Wan'Dale Robinson.
+- Week 16: Kyler Murray.
 - Week 16: James Conner.
 
 ## Weekly impact
@@ -104,6 +104,7 @@ These are not classified as injuries; they may be healthy scratches or other abs
 | 14 | +20.02 | +20.02 | +32.72 | +32.72 |
 | 15 | -0.80 | -0.80 | +6.40 | +6.40 |
 | 16 | +8.20 | +8.20 | +24.72 | +24.72 |
+| 17 | -6.70 | -6.70 | -6.70 | -6.70 |
 
 ## Week 1 adjusted optimal lineups
 
@@ -345,7 +346,23 @@ These are not classified as injuries; they may be healthy scratches or other abs
 | K | Matt Gay | 10.00 | Matt Gay | 10.00 |
 | DEF | Tampa Bay Buccaneers | 10.00 | Tampa Bay Buccaneers | 10.00 |
 
+## Week 17 adjusted optimal lineups
+
+| Slot | Wire-only player | Points | All-moves player | Points |
+|---|---|---:|---|---:|
+| QB | Caleb Williams | 0.00 | Caleb Williams | 0.00 |
+| RB | Ollie Gordon II | 0.00 | James Conner | 0.00 |
+| RB | Chase Brown | 6.70 | D'Andre Swift | 0.00 |
+| WR | Malik Nabers | 0.00 | Malik Nabers | 0.00 |
+| WR | Jalen Coker | 0.00 | Jalen Coker | 0.00 |
+| TE | Travis Kelce | 0.00 | Colston Loveland | 0.00 |
+| FLEX | Jayden Higgins | 0.00 | Jayden Higgins | 0.00 |
+| FLEX | Emeka Egbuka | 0.00 | Konata Mumpfield | 0.00 |
+| K | Matt Gay | 0.00 | Matt Gay | 0.00 |
+| DEF | Kansas City Chiefs | 0.00 | Kansas City Chiefs | 0.00 |
+
 ## Source health
 
 Archived NFL injury reports and reserve transactions: `data/injury_evidence.json`.
 - Reserve archive pagination incomplete; retained verified rows only
+- https://www.nfl.com/transactions/league/reserve-list/2027/1: Missing reserve transaction table; https://www.nfl.com/transactions/league/reserve-list/2027/1: Missing reserve transaction table; Reserve archive pagination incomplete; retained verified rows only

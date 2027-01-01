@@ -1,6 +1,6 @@
 # Rowdy League Trades
 
-Updated 2026-12-31T19:59:58.835229+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 16.
+Updated 2027-01-01T07:19:10.505548+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 17.
 
 Player production includes bench points and continues after subsequent trades or drops. Each trade is a separate counterfactual: received minus sent over the same weeks. Repeated players can appear in multiple trades. This is a production leaderboard, not a complete dynasty-value ranking. Picks and FAAB remain listed but unvalued.
 
@@ -10,16 +10,16 @@ Player production includes bench points and continues after subsequent trades or
 |---:|---|---|---:|---:|---:|---|
 | 1 | TheRealNoodleMan | Gibbs of War | +276.82 | 8 | 8 | Yes |
 | 2 | RollnWithJesus | Breach & Touchdown | +210.48 | 6 | 6 | Yes |
-| 3 | oneyjb | Bower's Inside Story | +137.58 | 7 | 7 | Yes |
-| 4 | therealbulker | MidnightClub Rice Edition | +133.10 | 7 | 8 | Yes |
+| 3 | therealbulker | MidnightClub Rice Edition | +170.90 | 7 | 8 | Yes |
+| 4 | oneyjb | Bower's Inside Story | +137.58 | 7 | 7 | Yes |
 | 5 | DiscipleJack | JEFFERSON'S CREED | +101.50 | 1 | 1 | No |
-| 6 | AfootCoronet56 | Suicide Squad (the game) | +45.26 | 6 | 6 | Yes |
-| 7 | lfain20 | Mortal Kombat: DARTside | +28.58 | 5 | 5 | Yes |
-| 8 | krunky | Grand Theft Aubrey | -60.88 | 10 | 10 | Yes |
+| 6 | AfootCoronet56 | Suicide Squad (the game) | +87.76 | 6 | 6 | Yes |
+| 7 | lfain20 | Mortal Kombat: DARTside | +11.58 | 5 | 5 | Yes |
+| 8 | krunky | Grand Theft Aubrey | -67.58 | 10 | 10 | Yes |
 | 9 | SethLL | Red Dead Zachdemption | -92.48 | 7 | 7 | Yes |
-| 10 | Potatomain | The Lost Cause Fallacy | -247.44 | 6 | 6 | Yes |
+| 10 | Potatomain | The Lost Cause Fallacy | -261.54 | 6 | 6 | Yes |
 | 11 | Dawg2003 | The Windhelm Nords  | -262.92 | 7 | 7 | Yes |
-| 12 | JabneyTheKing | Josh Jacobs: Most Wanted | -269.60 | 11 | 12 | Yes |
+| 12 | JabneyTheKing | Josh Jacobs: Most Wanted | -312.10 | 11 | 12 | Yes |
 
 ### Trade 1397438171741986816
 
@@ -37,8 +37,8 @@ First scoring week: **1**
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
 | TheRealNoodleMan / Gibbs of War | Rome Odunze (160.00), Ashton Jeanty (218.10), Davante Adams (87.00), Jake Ferguson (54.60) | Sam LaPorta (142.20), Makai Lemon (93.70), Terry McLaurin (38.50), De'Von Achane (21.10) | 519.70 | 295.50 | +224.20 | scored |
-| JabneyTheKing / Josh Jacobs: Most Wanted | Sam LaPorta (142.20), Terry McLaurin (38.50), De'Von Achane (21.10), Jaxon Smith-Njigba (327.46) | Kenyon Sadiq (91.20), Davante Adams (87.00), Ja'Marr Chase (238.20), Jake Ferguson (54.60), Chris Olave (207.80) | 529.26 | 678.80 | -149.54 | scored |
-| AfootCoronet56 / Suicide Squad (the game) | Makai Lemon (93.70), Kenyon Sadiq (91.20), Ja'Marr Chase (238.20), Chris Olave (207.80) | Rome Odunze (160.00), Ashton Jeanty (218.10), Jaxon Smith-Njigba (327.46) | 630.90 | 705.56 | -74.66 | scored |
+| JabneyTheKing / Josh Jacobs: Most Wanted | Sam LaPorta (142.20), Terry McLaurin (38.50), De'Von Achane (21.10), Jaxon Smith-Njigba (327.46) | Kenyon Sadiq (91.20), Davante Adams (87.00), Ja'Marr Chase (280.70), Jake Ferguson (54.60), Chris Olave (207.80) | 529.26 | 721.30 | -192.04 | scored |
+| AfootCoronet56 / Suicide Squad (the game) | Makai Lemon (93.70), Kenyon Sadiq (91.20), Ja'Marr Chase (280.70), Chris Olave (207.80) | Rome Odunze (160.00), Ashton Jeanty (218.10), Jaxon Smith-Njigba (327.46) | 673.40 | 705.56 | -32.16 | scored |
 
 JabneyTheKing picks received: 2027 round 4 (original roster 5). Value not included in points.
 
@@ -99,8 +99,8 @@ First scoring week: **4**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| krunky / Grand Theft Aubrey | Colston Loveland (91.50), Amon-Ra St. Brown (164.00) | Denzel Boston (73.90), Chase Brown (119.30) | 255.50 | 193.20 | +62.30 | scored |
-| lfain20 / Mortal Kombat: DARTside | Denzel Boston (73.90), Chase Brown (119.30) | Colston Loveland (91.50), Amon-Ra St. Brown (164.00) | 193.20 | 255.50 | -62.30 | scored |
+| krunky / Grand Theft Aubrey | Colston Loveland (91.50), Amon-Ra St. Brown (164.00) | Denzel Boston (73.90), Chase Brown (126.00) | 255.50 | 199.90 | +55.60 | scored |
+| lfain20 / Mortal Kombat: DARTside | Denzel Boston (73.90), Chase Brown (126.00) | Colston Loveland (91.50), Amon-Ra St. Brown (164.00) | 199.90 | 255.50 | -55.60 | scored |
 
 ### Trade 1411406607744577536
 
@@ -170,8 +170,8 @@ First scoring week: **5**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| JabneyTheKing / Josh Jacobs: Most Wanted | Ja'Marr Chase (188.50) | Josh Allen (252.76), Terry McLaurin (13.40) | 188.50 | 266.16 | -77.66 | scored |
-| AfootCoronet56 / Suicide Squad (the game) | Josh Allen (252.76), Terry McLaurin (13.40) | Ja'Marr Chase (188.50) | 266.16 | 188.50 | +77.66 | scored |
+| JabneyTheKing / Josh Jacobs: Most Wanted | Ja'Marr Chase (231.00) | Josh Allen (252.76), Terry McLaurin (13.40) | 231.00 | 266.16 | -35.16 | scored |
+| AfootCoronet56 / Suicide Squad (the game) | Josh Allen (252.76), Terry McLaurin (13.40) | Ja'Marr Chase (231.00) | 266.16 | 231.00 | +35.16 | scored |
 
 ### Trade 1414473604535480320
 
@@ -316,8 +316,8 @@ First scoring week: **7**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| lfain20 / Mortal Kombat: DARTside | Cam Little (111.00), Omarion Hampton (89.10) | Evan McPherson (91.00), Chase Brown (100.20) | 200.10 | 191.20 | +8.90 | scored |
-| therealbulker / MidnightClub Rice Edition | Evan McPherson (91.00), Chase Brown (100.20) | Cam Little (111.00), Omarion Hampton (89.10) | 191.20 | 200.10 | -8.90 | scored |
+| lfain20 / Mortal Kombat: DARTside | Cam Little (111.00), Omarion Hampton (89.10) | Evan McPherson (108.00), Chase Brown (106.90) | 200.10 | 214.90 | -14.80 | scored |
+| therealbulker / MidnightClub Rice Edition | Evan McPherson (108.00), Chase Brown (106.90) | Cam Little (111.00), Omarion Hampton (89.10) | 214.90 | 200.10 | +14.80 | scored |
 
 lfain20 picks received: 2027 round 3 (original roster 7). Value not included in points.
 
@@ -333,8 +333,8 @@ First scoring week: **7**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| Potatomain / The Lost Cause Fallacy | Christian Watson (122.56) | Tee Higgins (125.90), Jaylen Warren (77.20) | 122.56 | 203.10 | -80.54 | scored |
-| therealbulker / MidnightClub Rice Edition | Tee Higgins (125.90), Jaylen Warren (77.20) | Christian Watson (122.56) | 203.10 | 122.56 | +80.54 | scored |
+| Potatomain / The Lost Cause Fallacy | Christian Watson (122.56) | Tee Higgins (140.00), Jaylen Warren (77.20) | 122.56 | 217.20 | -94.64 | scored |
+| therealbulker / MidnightClub Rice Edition | Tee Higgins (140.00), Jaylen Warren (77.20) | Christian Watson (122.56) | 217.20 | 122.56 | +94.64 | scored |
 
 Potatomain picks received: 2027 round 12 (original roster 7), 2027 round 5 (original roster 7). Value not included in points.
 
@@ -482,8 +482,8 @@ First scoring week: **11**
 
 | Manager / Team | Received | Sent | Points in | Points out | +/- | Status |
 |---|---|---|---:|---:|---:|---|
-| JabneyTheKing / Josh Jacobs: Most Wanted | — | Ja'Marr Chase (76.40) | 0.00 | 76.40 | -76.40 | scored |
-| AfootCoronet56 / Suicide Squad (the game) | Ja'Marr Chase (76.40) | — | 76.40 | 0.00 | +76.40 | scored |
+| JabneyTheKing / Josh Jacobs: Most Wanted | — | Ja'Marr Chase (118.90) | 0.00 | 118.90 | -118.90 | scored |
+| AfootCoronet56 / Suicide Squad (the game) | Ja'Marr Chase (118.90) | — | 118.90 | 0.00 | +118.90 | scored |
 
 JabneyTheKing picks received: 2027 round 1 (original roster 5). Value not included in points.
 
@@ -590,3 +590,7 @@ krunky picks sent: 2027 round 10 (original roster 9). Value not included in poin
 SethLL picks received: 2027 round 10 (original roster 9). Value not included in points.
 
 SethLL picks sent: 2027 round 9 (original roster 10). Value not included in points.
+
+
+Week 17 is PARTIAL: available points only; totals are recalculated on every refresh, never appended.
+

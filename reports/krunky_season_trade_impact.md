@@ -1,8 +1,8 @@
 # How Krunky’s trades have impacted the season
 
-Updated 2026-12-31T19:59:58.835229+00:00. Through Week 16 (complete).
+Updated 2027-01-01T07:19:10.505548+00:00. Through Week 17 (partial).
 
-Under the stated lineup and waiver assumptions, Krunky’s trades have **added 91.40 potential starting-lineup points** compared with making the recorded waiver/free-agent moves without making the trades. This is a comparison of weekly optimal lineups, not simply all points received minus all points sent. A bench upgrade earns nothing unless it changes a legal starting lineup.
+Under the stated lineup and waiver assumptions, Krunky’s trades have **added 84.70 potential starting-lineup points** compared with making the recorded waiver/free-agent moves without making the trades. This is a comparison of weekly optimal lineups, not simply all points received minus all points sent. A bench upgrade earns nothing unless it changes a legal starting lineup.
 
 ## We do not assume he leaves bye or injury holes at zero
 
@@ -14,16 +14,16 @@ The drafted roster is a starting inventory, not a requirement to field unavailab
 
 | Roster scenario | Season-to-date optimal points, including temporary cover |
 |---|---:|
-| Original drafted team | 2235.93 |
+| Original drafted team | 2242.63 |
 | Draft plus eligible trades only | 2388.67 |
-| Draft plus recorded waiver/free-agent moves only | 2240.70 |
+| Draft plus recorded waiver/free-agent moves only | 2247.40 |
 | Team after all eligible moves | 2332.10 |
 
-**Trade impact with wire moves held fixed: +91.40.** All moves minus wire-only is the main measure of how trading changed the team’s available starting production.
+**Trade impact with wire moves held fixed: +84.70.** All moves minus wire-only is the main measure of how trading changed the team’s available starting production.
 
-**Trades considered without wire moves: +152.74.** This answers a different question: how did trades change the original draft, with temporary waiver coverage allowed on both sides?
+**Trades considered without wire moves: +146.04.** This answers a different question: how did trades change the original draft, with temporary waiver coverage allowed on both sides?
 
-**Wire baseline impact: +4.77.** This is wire-only minus the covered draft baseline. Together with the main trade impact, it equals **+96.17 total improvement**.
+**Wire baseline impact: +4.77.** This is wire-only minus the covered draft baseline. Together with the main trade impact, it equals **+89.47 total improvement**.
 
 The trade/wire interaction is **-61.34**, already included in the main trade impact. It measures how the value of trading changes when the recorded wire moves are also available; it must not be added again.
 
@@ -47,12 +47,13 @@ The trade/wire interaction is **-61.34**, already included in the main trade imp
 | 14 | 156.18 | 168.88 | 188.90 | +20.02 |
 | 15 | 141.04 | 148.24 | 147.44 | -0.80 |
 | 16 | 125.20 | 141.72 | 149.92 | +8.20 |
+| 17 | 6.70 | 6.70 | 0.00 | -6.70 |
 
 The highest weekly trading impact was Week 6 (+26.76); the lowest was Week 5 (-25.08).
 
 ## Injury-adjusted sensitivity
 
-With the separately documented injury estimates, the trade-impact figure is **+91.40**, a change of **+0.00**. The same waiver cover applies, but a player restored by a supported injury estimate can fill the slot instead. Injury credit and waiver cover are never both assigned to the same slot. This remains a limited estimate: unverified injuries and insufficient earlier baselines are not invented.
+With the separately documented injury estimates, the trade-impact figure is **+84.70**, a change of **+0.00**. The same waiver cover applies, but a player restored by a supported injury estimate can fill the slot instead. Injury credit and waiver cover are never both assigned to the same slot. This remains a limited estimate: unverified injuries and insufficient earlier baselines are not invented.
 
 ## What this does and does not establish
 

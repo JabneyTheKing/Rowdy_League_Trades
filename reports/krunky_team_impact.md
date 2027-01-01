@@ -1,6 +1,6 @@
 # Krunky — Team Impact
 
-Updated 2026-12-31T19:59:58.835229+00:00. Through Week 16 (complete).
+Updated 2027-01-01T07:19:10.505548+00:00. Through Week 17 (PARTIAL).
 ## Temporary waiver coverage
 
 Use rostered players with recorded game participation first. Fill remaining legal slots with a temporary waiver estimate: the mean of the five highest-scoring available players at that position that week (fewer if fewer exist). Availability is reconstructed from the draft and completed league transactions: unowned at the first NFL game's calendar-day start, clear of the league's drop-to-waiver delay, and not acquired by any team during that NFL week. Exclude players already in the hypothetical roster. Multiple replacement slots use distinct candidates from that sample, each valued at the sample mean; a sample player cannot cover two slots. Use actual league scoring, not top-12/24 starter averages. Replacements do not persist to future weeks or count as real transactions. This is a hindsight, optimistic pickup assumption, not guaranteed claim success or a forecast. Nonparticipation can reflect injury, bye or another absence; no injury diagnosis is inferred. No auto-upgrade for a participating starter who scored poorly. Partial weeks get no replacement estimates until complete. All roster scenarios use this same rule. No cap/FAAB constraints or changes to other managers' choices are simulated.
@@ -14,17 +14,17 @@ Each week optimizes the legal starting lineup for four roster scenarios, using t
 
 | Scenario | Cumulative optimal points |
 |---|---:|
-| Original draft | 2235.93 |
+| Original draft | 2242.63 |
 | Draft + trades only | 2388.67 |
-| Draft + waiver / FA moves only | 2240.70 |
+| Draft + waiver / FA moves only | 2247.40 |
 | All moves (weekly team) | 2332.10 |
 
 | Attribution | Improvement |
 |---|---:|
 | Waiver / FA baseline impact | +4.77 |
-| Trade impact with wire moves held fixed | +91.40 |
-| **Total improvement** | **+96.17** |
-| Trades-only effect (reference, not additive) | +152.74 |
+| Trade impact with wire moves held fixed | +84.70 |
+| **Total improvement** | **+89.47** |
+| Trades-only effect (reference, not additive) | +146.04 |
 | Trade / wire interaction (included in trade impact) | -61.34 |
 
 | Week | Draft | Trades only | Wire only | All moves | Wire impact | Trade impact | Total gain |
@@ -45,6 +45,7 @@ Each week optimizes the legal starting lineup for four roster scenarios, using t
 | 14 | 156.18 | 177.88 | 168.88 | 188.90 | 12.70 | 20.02 | 32.72 |
 | 15 | 141.04 | 148.14 | 148.24 | 147.44 | 7.20 | -0.80 | 6.40 |
 | 16 | 125.20 | 140.00 | 141.72 | 149.92 | 16.52 | 8.20 | 24.72 |
+| 17 | 6.70 | 0.00 | 6.70 | 0.00 | 0.00 | -6.70 | -6.70 |
 
 ## Current roster inventory
 
@@ -278,3 +279,17 @@ Replaying completed eligible moves from the draft matches this live roster.
 | FLEX | DJ Moore | 12.50 | Jaxon Smith-Njigba | 22.70 |
 | K | Matt Gay | 10.00 | Matt Gay | 10.00 |
 | DEF | Tampa Bay Buccaneers | 10.00 | Tampa Bay Buccaneers | 10.00 |
+## Week 17 — lineup with and without trades
+
+| Slot | Wire-only player | Points | All-moves player | Points |
+|---|---|---:|---|---:|
+| QB | Caleb Williams | 0.00 | Caleb Williams | 0.00 |
+| RB | Ollie Gordon II | 0.00 | James Conner | 0.00 |
+| RB | Chase Brown | 6.70 | D'Andre Swift | 0.00 |
+| WR | Malik Nabers | 0.00 | Malik Nabers | 0.00 |
+| WR | Jalen Coker | 0.00 | Jalen Coker | 0.00 |
+| TE | Travis Kelce | 0.00 | Colston Loveland | 0.00 |
+| FLEX | Jayden Higgins | 0.00 | Jayden Higgins | 0.00 |
+| FLEX | Emeka Egbuka | 0.00 | Konata Mumpfield | 0.00 |
+| K | Matt Gay | 0.00 | Matt Gay | 0.00 |
+| DEF | Kansas City Chiefs | 0.00 | Kansas City Chiefs | 0.00 |
