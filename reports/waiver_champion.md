@@ -1,6 +1,6 @@
 # Waiver Champion
 
-Updated 2027-01-02T06:50:12.494895+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 17.
+Updated 2027-01-02T18:36:22.298349+00:00. Season 2026; tracking transactions from 2026-08-23; scored through Week 17.
 
 Ranked by net roster improvement from successful waiver claims. When a claim also drops a player, net improvement is pickup production minus dropped-player production over the pickup's ownership window. Standalone drops are ignored. Bench points count; free-agent adds are excluded.
 
